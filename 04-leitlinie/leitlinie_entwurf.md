@@ -3,14 +3,13 @@ titel: "Vitamin D: Prävention, Testung und Indikationsgruppen mit gestörtem Vi
 klasse: "Fassung 1.0; systematisch recherchiert, evidenzbasiert graduiert; formell keine S2e-Leitlinie (KI-gestützt erstellt, nicht verabschiedet, nicht AWMF-registriert)"
 version: "Fassung 1.0"
 stand: "2026-12-03"
-eingefroren: "2026-12-03"
 evidenzbasis: "ES2024 (Demay et al., JCEM 2024; PMID 38828931) + systematische PubMed-Recherche 12/2023–10/2026"
 ---
 
 # Vitamin D: Prävention, Testung und hausärztliche Versorgung bei Indikationsgruppen – Fassung 1.0
 
-> **Status: Fassung 1.0, eingefroren am 03.12.2026. Formell ist keine S2e-Leitlinie erreicht.**
-> - **Was diese Fassung ist:** eine systematisch recherchierte (PubMed), KI-gestützt erstellte Leitlinie. Die tragenden Studien der A- und B-Empfehlungen sind, soweit beschaffbar, im Volltext geprüft und formal bewertet (AMSTAR-2, RoB 2); für jede Empfehlung liegt eine EtD-Tabelle als Entwurf vor. Die Fassung ist eingefroren: Änderungen gibt es nur noch aufgrund von Rückmeldungen aus der Konsultation.
+> **Status: Fassung 1.0, Stand 03.12.2026. Formell ist keine S2e-Leitlinie erreicht.**
+> - **Was diese Fassung ist:** eine systematisch recherchierte (PubMed), KI-gestützt erstellte Leitlinie. Die tragenden Studien der A- und B-Empfehlungen sind, soweit beschaffbar, im Volltext geprüft und formal bewertet (AMSTAR-2, RoB 2); für jede Empfehlung liegt eine EtD-Tabelle als Entwurf vor. Rückmeldungen, Korrekturen und Ergänzungen sind ausdrücklich erwünscht (Kap. 14.1).
 > - **Was für eine formelle S2e-Leitlinie fehlen würde** (Auswahl; vollständige Liste im Leitlinienreport Kap. 5):
 >   1. Anmeldung bei der AWMF (nicht vorgesehen); Leitliniengruppe mit Mandaten der Fachgesellschaften und Patientenvertretung, Interessenerklärungen
 >   2. Prüfung der EtD-Tabellen durch die Gruppe; Werte und Präferenzen mit der Patientenvertretung
@@ -711,7 +710,7 @@ Studiennamen (VITAL, FIND, D2d, MAVIDOS, VITADIAL) bezeichnen einzelne randomisi
 - Diese Fassung 1.0 ist **nicht verabschiedet** und **nicht im AWMF-Register** gelistet. Formell ist keine S2e-Leitlinie erreicht; sie darf nicht als „S2e-Leitlinie“ im Sinne des AWMF-Regelwerks bezeichnet oder zitiert werden. Zitiervorschlag: „Vitamin D: Prävention, Testung und hausärztliche Versorgung bei Indikationsgruppen. Fassung 1.0, Stand 03.12.2026.“
 - Leitlinien sind Entscheidungshilfen. Sie sind rechtlich nicht bindend und entbinden nicht von der ärztlichen Prüfung im Einzelfall. Dosierungen und Anwendungsgebiete sind vor einer Verordnung mit der jeweiligen Fachinformation abzugleichen.
 - Für Teil B gilt zusätzlich: Die Notfall- und Überweisungsgrenzen in Tab. 9.1 sind ein Hinweis; die als „orientierend“ gekennzeichneten (Tab. 9.1a) haben keinen Primärbeleg. Maßgeblich sind die jeweiligen Fachleitlinien.
-- Konsultationsfrist: 6 Wochen ab Veröffentlichung dieser Fassung. Rückmeldungen an: *[Kontaktadresse durch die Herausgebenden einsetzen]*.
+- Rückmeldungen sind erwünscht: als Issue unter https://github.com/dideldei/vitdll/issues oder als Pull Request mit Änderungsvorschlag. Hilfreich sind die betroffene Empfehlung (E-Nummer), der Einwand, die Belege (PMID) und eigene Interessenkonflikte.
 
 ### 14.2 Erklärung zur KI-Unterstützung
 

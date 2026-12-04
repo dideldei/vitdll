@@ -1,6 +1,6 @@
 # Leitlinienreport (Methodenreport) – Fassung 1.0
 
-*Stand 03.12.2026. Gehört zu `leitlinie_entwurf.md` (Fassung 1.0, eingefroren am 03.12.2026). Änderungen: [Versionsgeschichte v0.2–1.0](versionsgeschichte.md) (Originalprotokolle und Gutachten in `_archiv/prozess_v0.2-v0.8.zip`), [Qualitätskontrolle 1.0](aenderungsprotokoll_qk_1.0.md).*
+*Stand 03.12.2026. Gehört zu `leitlinie_entwurf.md` (Fassung 1.0, Stand 03.12.2026). Änderungen: [Versionsgeschichte v0.2–1.0](versionsgeschichte.md) (Originalprotokolle und Gutachten in `_archiv/prozess_v0.2-v0.8.zip`), [Qualitätskontrolle 1.0](aenderungsprotokoll_qk_1.0.md).*
 
 ## 0 Zielklasse und Verfahren (v0.7)
 

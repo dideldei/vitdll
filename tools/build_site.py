@@ -21,7 +21,7 @@ root = Path(sys.argv[1])
 PUBLIC = "--public" in sys.argv
 site = root / ("site_public" if PUBLIC else "site")
 site.mkdir(exist_ok=True)
-STAND = "Fassung 1.0 · formell keine S2e-Leitlinie · nicht verabschiedet · nicht im AWMF-Register · eingefroren am 03.12.2026"
+STAND = "Fassung 1.0 · formell keine S2e-Leitlinie · nicht verabschiedet · nicht im AWMF-Register"
 
 # (Datei, Quelle, Titel, Bereich, Beschreibung)
 PAGES = [
@@ -34,7 +34,7 @@ PAGES = [
     ("etd.html", "04-leitlinie/etd_tabellen.md", "EtD-Tabellen", "methodik",
      "Abwägung je Empfehlung, Evidenzprofile, AMSTAR-2- und RoB-2-Bewertung (Entwurf)"),
     ("versionen.html", "04-leitlinie/versionsgeschichte.md", "Versionsgeschichte", "methodik",
-     "Änderungen von v0.2 bis zur eingefrorenen Fassung 1.0"),
+     "Änderungen von v0.2 bis zur Fassung 1.0"),
     ("gutachten-antwort.html", "04-leitlinie/stellungnahme_gutachten_2026-12-03.md", "Stellungnahme zum Gutachten", "methodik",
      "Entscheidung zu jedem Punkt des Gutachtens vom 03.12.2026"),
     ("zweitscreening.html", "02-recherche/zweitscreening_bericht.md", "KI-Zweitsichtung", "methodik",

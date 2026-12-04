@@ -1,10 +1,14 @@
 # Vitamin D: Prävention, Testung und hausärztliche Versorgung bei Indikationsgruppen
 
-**Fassung 1.0 · eingefroren am 03.12.2026 · nicht verabschiedet · nicht im AWMF-Register · formell keine S2e-Leitlinie**
+**Fassung 1.0 · Stand 03.12.2026 · nicht verabschiedet · nicht im AWMF-Register · formell keine S2e-Leitlinie**
 
 Eine systematisch recherchierte, evidenzbasiert graduierte und KI-gestützt erstellte Leitlinie für die hausärztliche Praxis. Grade und Evidenzsicherheit beruhen nur auf geprüfter Primärliteratur; bei gleichwertiger Evidenz gilt die Option mit dem geringsten Eingriff.
 
 > **Wichtiger Hinweis:** Leitlinien sind Entscheidungshilfen. Sie sind rechtlich nicht bindend und entbinden nicht von der ärztlichen Prüfung im Einzelfall. Dosierungen und Anwendungsgebiete sind vor einer Verordnung mit der jeweiligen Fachinformation abzugleichen. Einzelheiten zu Status, Haftung und KI-Unterstützung: [Leitlinie, Kap. 14](04-leitlinie/leitlinie_entwurf.md#14-hinweise-zur-nutzung).
+
+## Rückmeldungen erwünscht
+
+Korrekturen, Einwände und Ergänzungen bitte als [Issue](https://github.com/dideldei/vitdll/issues) oder als Pull Request mit Änderungsvorschlag. Hilfreich sind die betroffene Empfehlung (E-Nummer), der Einwand, die Belege (PMID) und eigene Interessenkonflikte. Grade ändern sich nur auf Grundlage von Primärliteratur.
 
 ## Dokumente
 

@@ -2,7 +2,7 @@
 
 Für die Arbeit am Projekt. Der Einstieg für Leserinnen und Leser ist die [README](README.md).
 
-Stand 03.12.2026 (abends). **Fassung 1.0 eingefroren am 03.12.2026**; Änderungen nur noch über Rückmeldungen aus der Konsultation (Regeln in Leitlinienreport Kap. 6; abgeschlossene To-do-Liste in `_archiv/qk_1.0_arbeitsdateien.zip`).
+Stand 03.12.2026. **Fassung 1.0**; Änderungen über Issues und Pull Requests (Regeln in Leitlinienreport Kap. 6; abgeschlossene To-do-Liste in `_archiv/qk_1.0_arbeitsdateien.zip`).
 
 ## Aktive Dokumente
 
