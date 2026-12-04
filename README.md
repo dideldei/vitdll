@@ -1,56 +1,55 @@
-# Vitamin D – Leitlinienprojekt (Fassung 1.0; formell keine S2e-Leitlinie)
+# Vitamin D: Prävention, Testung und hausärztliche Versorgung bei Indikationsgruppen
 
-Stand 03.12.2026 (abends). **Fassung 1.0 eingefroren am 03.12.2026**; Änderungen nur noch über Rückmeldungen aus der Konsultation (Regeln in Leitlinienreport Kap. 6; abgeschlossene To-do-Liste in `_archiv/qk_1.0_arbeitsdateien.zip`).
+**Fassung 1.0 · eingefroren am 03.12.2026 · nicht verabschiedet · nicht im AWMF-Register · formell keine S2e-Leitlinie**
 
-## Aktive Dokumente
+Eine systematisch recherchierte, evidenzbasiert graduierte und KI-gestützt erstellte Leitlinie für die hausärztliche Praxis. Grade und Evidenzsicherheit beruhen nur auf geprüfter Primärliteratur; bei gleichwertiger Evidenz gilt die Option mit dem geringsten Eingriff.
 
-| Ordner | Inhalt | Rolle |
-| --- | --- | --- |
-| `04-leitlinie/` | **Leitlinie** (`leitlinie_entwurf.md`), Leitlinienreport, Literaturverzeichnis, EtD-Tabellen (Entwurf), QK-Protokoll 1.0, Versionsgeschichte, Stellungnahme zum Gutachten vom 03.12.2026 | Hauptdokumente |
-| `09-veroeffentlichung/` | Kitteltasche, Patienteninformation, `pdf/` (drei PDFs), `qk/` (mechanische QK, Praxistest mit 14 Fällen) | Veröffentlichung |
-| `03-evidenz/` | Evidenzsynthesen und **COI-Register** (Prävention, Indikationsgruppen, ergänzende Analysen) mit Würdigungen | Evidenzbasis |
-| `06-risikogruppen/`, `07-testindikation/`, `08-referenzwerte/` | Evidenzberichte, auf die die Leitlinie verweist | Evidenzbasis |
-| `01-endocrine-society-2024/` | Quelle ES2024: Volltext mit IDs, Empfehlungsliste (`index.md`), Literatur; Rohdaten für `build_index.py` | Quelle |
-| `02-recherche/` | Suchstrategien, Rohtreffer, Screening-Entscheidungen, KI-Zweitsichtung (`zweitscreening/`, Bericht `zweitscreening_bericht.md`). Rohtreffer und Screening liegen als `.jsonl.gz` vor (auch `07-testindikation/treffer.jsonl.gz`); die Skripte lesen sie direkt, für `screen.py` vorher mit `gunzip -k` entpacken | Nachvollziehbarkeit |
-| `10-volltexte/` | Verlags-PDFs der im Volltext geprüften Studien, Zuordnung in `INDEX.md`. **Nicht zur Weitergabe** (Urheberrecht) | Prüfunterlagen |
-| `tools/` | Skripte (siehe unten) | Werkzeuge |
-| `.impeccable/` | Gestaltungswerkzeug: Auftrag der Website (`surfaces/`), Design-Tokens (`design.json`), Detektor-Ausnahmen (`config.json`) | Werkzeug |
-| `site/`, `site_public/` | generierte Website (intern bzw. öffentliche Auswahl); nicht von Hand bearbeiten | generiert |
-| `_archiv/` | `prozess_v0.2-v0.8.zip`: Änderungsprotokolle v0.4–v0.8, vier KI-Gutachten, Suchstrategie-Entwurf Indikationen. `qk_1.0_arbeitsdateien.zip`: QK-Zwischenberichte (Widersprüche, Zahlen, Begriffe), abgeschlossene To-do-Liste bis zur Konsultation, Eingabestapel der KI-Zweitsichtung (reproduzierbar mit `tools/zweitscreening.py . ziehen`). `website_redesign_2026-12-04.zip`: Prüf-Screenshots und Arbeitsentwurf der Website-Neugestaltung. Zusammenfassung in `04-leitlinie/versionsgeschichte.md` | Archiv |
+> **Wichtiger Hinweis:** Leitlinien sind Entscheidungshilfen. Sie sind rechtlich nicht bindend und entbinden nicht von der ärztlichen Prüfung im Einzelfall. Dosierungen und Anwendungsgebiete sind vor einer Verordnung mit der jeweiligen Fachinformation abzugleichen. Einzelheiten zu Status, Haftung und KI-Unterstützung: [Leitlinie, Kap. 14](04-leitlinie/leitlinie_entwurf.md#14-hinweise-zur-nutzung).
 
-## Bauen
+## Dokumente
 
-```bash
-uv run -q --no-project --with markdown python tools/build_literatur.py .   # Literaturverzeichnis
-python tools/qk_grenzwerte.py .                                            # Tab. 9.1 gegen Belegdatei prüfen, Tab. 9.1a schreiben
-python tools/qk_rob.py .                                                   # AMSTAR-2/RoB 2 aus Belegdatei, Kap. 1a der EtD-Tabellen schreiben
-python tools/qk_mechanisch.py .                                            # mechanische QK (prüft Tab. 9.1 und RoB-Bewertung mit)
-python tools/zweitscreening.py . auswerten                                 # KI-Zweitsichtung: Kappa, Abweichungen, Klärung prüfen
-uv run -q --no-project --with markdown python tools/build_site.py .        # site/
-uv run -q --no-project --with markdown python tools/build_site.py . --public   # site_public/
-```
+| Dokument | Für wen | Lesen | PDF |
+| --- | --- | --- | --- |
+| **Leitlinie** – 44 Empfehlungen; Teil A Prävention, Testung, Absetzen; Teil B Indikationsgruppen | Ärztinnen und Ärzte | [Leitlinie](04-leitlinie/leitlinie_entwurf.md) | [PDF](09-veroeffentlichung/pdf/vitamin-d-leitlinie.pdf) |
+| **Kitteltasche** – zwei Seiten zum Ausdrucken: Dosen, Testanlässe, Warnzeichen | Praxis | [Kitteltasche](09-veroeffentlichung/kitteltasche.md) | [PDF](09-veroeffentlichung/pdf/vitamin-d-kitteltasche.pdf) |
+| **Patienteninformation** – zwei Seiten in einfacher Sprache | Patientinnen und Patienten | [Patienteninformation](09-veroeffentlichung/patienteninformation.md) | [PDF](09-veroeffentlichung/pdf/vitamin-d-patienteninfo.pdf) |
+| **Literatur** – alle zitierten Publikationen mit Quelle und COI-Einstufung | alle | [Literaturverzeichnis](04-leitlinie/literaturverzeichnis.md) | – |
 
-PDFs: `site_public/leitlinie.html`, `kitteltasche.html`, `patienteninfo.html` mit Edge headless (`--print-to-pdf`) nach `09-veroeffentlichung/pdf/` drucken (Kitteltasche und Patienteninformation müssen je 2 Seiten bleiben), danach `build_site.py` erneut ausführen: Es kopiert die PDFs nach `site*/pdf/`.
+## Die Leitlinie in Kürze
 
-Website: `index.html` ist die Startseite mit den vier Kerndokumenten, `methodik.html` die Übersicht über alle weiteren Unterlagen. Gestaltung (Regelwerk-Satz): `DESIGN.md`, Produktrahmen: `PRODUCT.md`.
+Die fünf Kernsätze stehen am Anfang der [Leitlinie](04-leitlinie/leitlinie_entwurf.md#die-leitlinie-in-fünf-sätzen), die Kernantworten nach Grad in [Kap. 3](04-leitlinie/leitlinie_entwurf.md#3-kernantworten-kurzfassung-teil-a).
 
-## Recherche reproduzieren
+## Methodik und Evidenz
 
-```bash
-python -I tools/pubmed.py fetch 02-recherche/suchanfragen.json 02-recherche/treffer_roh.jsonl   # neuer Abruf; der archivierte Stand liegt als .jsonl.gz vor
-python -I tools/screen.py 02-recherche/treffer_roh.jsonl 02-recherche/screening.jsonl
-python -I tools/coi.py 02-recherche/screening.jsonl 02-recherche/screening_entscheidungen.json 03-evidenz
-```
+**Methodik**
+- [Leitlinienreport](04-leitlinie/leitlinienreport.md) – Suche, PRISMA-Fluss, Umgang mit Interessenkonflikten, Gültigkeit, KI-Unterstützung, offene Punkte
+- [EtD-Tabellen](04-leitlinie/etd_tabellen.md) – Abwägung je Empfehlung, Evidenzprofile, AMSTAR-2- und RoB-2-Bewertung
+- [Versionsgeschichte](04-leitlinie/versionsgeschichte.md) · [Stellungnahme zum Gutachten](04-leitlinie/stellungnahme_gutachten_2026-12-03.md) · [KI-Zweitsichtung des Screenings](02-recherche/zweitscreening_bericht.md)
 
-Hinweis: `coi.py` erzeugt die COI-Register neu aus PubMed. Manuelle Würdigungen und Volltextprüfungen stehen in `coi_wuerdigung.json`; die Register-Markdowns enthalten zusätzlich händische Nachträge (Stand 03.12.2026). Vor einem Neulauf sichern.
+**Evidenz**
+- [Evidenzsynthese Prävention (Teil A)](03-evidenz/evidenzsynthese.md) · [Evidenzsynthese Indikationsgruppen (Teil B)](03-evidenz/indikationen/evidenzsynthese_indikationen.md)
+- [Risikogruppen](06-risikogruppen/risikogruppen_analyse.md) · [Testindikation](07-testindikation/testindikation_analyse.md) · [Referenzwerte](08-referenzwerte/referenzwerte_analyse.md)
 
-## Repository und Website
+**Interessenkonflikte der Primärstudien**
+- [COI-Register Prävention](03-evidenz/coi_register.md) · [Indikationsgruppen](03-evidenz/indikationen/coi_register.md) · [ergänzende Analysen](03-evidenz/ergaenzend/coi_register.md)
 
-Die Website (`site_public/`) wird bei jedem Push auf `main` über GitHub Pages veröffentlicht (`.github/workflows/pages.yml`); sie wird lokal gebaut und eingecheckt, der Workflow lädt sie nur hoch.
+**Qualitätssicherung**
+- [Protokoll der Qualitätskontrolle 1.0](04-leitlinie/aenderungsprotokoll_qk_1.0.md) · [Praxistest mit 14 Fällen](09-veroeffentlichung/qk/praxistest_2026-12-03.md) · [Automatische Prüfung](09-veroeffentlichung/qk/qk_mechanisch.md)
 
-Nicht im Repository (siehe `.gitignore`):
-- **Urheberrechtlich geschützt:** Verlags-PDFs (`10-volltexte/`) und der kopierte Volltext der Endocrine-Society-Leitlinie (`01-endocrine-society-2024/volltext*.md`, `chunks.jsonl`, `refs_raw.txt`).
-- **Rohdaten mit PubMed-Abstracts** (`02-recherche/treffer_*`, `screening*.jsonl.gz`, `07-testindikation/treffer.jsonl.gz`): mit `tools/pubmed.py` aus den Suchanfragen neu abrufbar. `build_literatur.py` und `qk_mechanisch.py` brauchen diese Dateien und laufen deshalb nur in der lokalen Arbeitskopie.
-- **Archiv und interne Website** (`_archiv/`, `site/`).
+## Ordner
 
-Lizenz der Leitlinieninhalte: CC BY-NC-ND 4.0. Eine Lizenz für die Skripte ist noch nicht festgelegt.
+| Ordner | Inhalt |
+| --- | --- |
+| [`04-leitlinie/`](04-leitlinie/) | Leitlinie, Report, EtD-Tabellen, Literatur, QK-Protokoll, Versionsgeschichte |
+| [`09-veroeffentlichung/`](09-veroeffentlichung/) | Kitteltasche, Patienteninformation, PDFs, Prüfberichte |
+| [`03-evidenz/`](03-evidenz/) | Evidenzsynthesen, COI-Register, RoB-Bewertung |
+| [`06-risikogruppen/`](06-risikogruppen/), [`07-testindikation/`](07-testindikation/), [`08-referenzwerte/`](08-referenzwerte/) | ergänzende Evidenzberichte |
+| [`02-recherche/`](02-recherche/) | Suchanfragen, Screening-Entscheidungen, KI-Zweitsichtung |
+| [`01-endocrine-society-2024/`](01-endocrine-society-2024/) | Empfehlungsindex und Literatur der Ausgangsleitlinie ES2024 |
+| [`tools/`](tools/) | Skripte für Recherche, Prüfung und PDF-Erzeugung |
+
+Wie die Dokumente gebaut und geprüft werden und was nicht im Repository liegt: [Arbeitshinweise](ARBEITSHINWEISE.md).
+
+## Lizenz
+
+Leitlinieninhalte: [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.de). Zitiervorschlag: „Vitamin D: Prävention, Testung und hausärztliche Versorgung bei Indikationsgruppen. Fassung 1.0, Stand 03.12.2026.“ Für die Skripte ist noch keine Lizenz festgelegt.

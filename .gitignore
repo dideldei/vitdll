@@ -14,3 +14,8 @@ site/
 .impeccable/hook.cache.json
 __pycache__/
 *.pyc
+# Website wird nicht veröffentlicht (nur lokal erzeugt); Gestaltungswerkzeug
+site_public/
+PRODUCT.md
+DESIGN.md
+.impeccable/
