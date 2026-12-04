@@ -1,0 +1,375 @@
+{
+ "_hinweis": "Klärung jeder Abweichung zwischen Erst- und KI-Zweitsichtung (03.12.2026) nach Regel 1 der To-do-Liste: Aufnahme nur, wenn ein Grad, eine Sicherheitsaussage oder eine Zahl der Leitlinie falsch würde. Kategorien: S = nur Surrogat/Biomarker ohne Endpunkt; G = außerhalb des Geltungsbereichs (Population, Intervention, Design); B = bestätigt eine bestehende Aussage; E = Erstentscheidung beibehalten (Arbeit ist eingeschlossen und wird verwendet).",
+ "klaerung": {
+  "F1-F4:37308074": {
+   "kat": "S",
+   "grund": "Zweitsichtung ein (F3-TEST); kein Endpunkt, der einen Grad, eine Sicherheitsaussage oder Zahl ändert",
+   "aufnahme": false
+  },
+  "F1-F4:37976630": {
+   "kat": "G",
+   "grund": "Zweitsichtung ein (F1-CA); kein Endpunkt, der einen Grad, eine Sicherheitsaussage oder Zahl ändert",
+   "aufnahme": false
+  },
+  "F1-F4:38160221": {
+   "kat": "S",
+   "grund": "Zweitsichtung ein (F2-DOS); kein Endpunkt, der einen Grad, eine Sicherheitsaussage oder Zahl ändert",
+   "aufnahme": false
+  },
+  "F1-F4:38206398": {
+   "kat": "G",
+   "grund": "Zweitsichtung ein (F1-DM); kein Endpunkt, der einen Grad, eine Sicherheitsaussage oder Zahl ändert",
+   "aufnahme": false
+  },
+  "F1-F4:38467003": {
+   "kat": "E",
+   "grund": "Erstentscheidung Einschluss beibehalten; Zweitsichtung: E4",
+   "aufnahme": false
+  },
+  "F1-F4:38552276": {
+   "kat": "G",
+   "grund": "faktorielles RCT Testosteron + Vitamin D bei hypogonadalen Männern; Population mit Erkrankung",
+   "aufnahme": false
+  },
+  "F1-F4:38814276": {
+   "kat": "G",
+   "grund": "Umbrella-Review Risikofaktoren Nephrolithiasis (Assoziation), keine Dosisaussage",
+   "aufnahme": false
+  },
+  "F1-F4:38999892": {
+   "kat": "S",
+   "grund": "Zweitsichtung ein (F2-DOS); kein Endpunkt, der einen Grad, eine Sicherheitsaussage oder Zahl ändert",
+   "aufnahme": false
+  },
+  "F1-F4:39136085": {
+   "kat": "B",
+   "grund": "SR Pflegeheim-Infekte: Vitamin-D-Effekt aus einer Hochdosis-Studie; ändert weder E7 noch E8, Infekt-MA 39993397 bereits berücksichtigt",
+   "aufnahme": false
+  },
+  "F1-F4:39421597": {
+   "kat": "B",
+   "grund": "MA Prädiabetes: RR 0,90, entspricht 40818820; E6 unverändert",
+   "aufnahme": false
+  },
+  "F1-F4:39450108": {
+   "kat": "B",
+   "grund": "MA Depression Ältere: kein signifikanter Effekt (SMD −0,10), bestätigt E4",
+   "aufnahme": false
+  },
+  "F1-F4:39599585": {
+   "kat": "S",
+   "grund": "Calcifediol-RCT, Endpunkt 25(OH)D; E11b begründet mit fehlenden Endpunktdaten, unverändert",
+   "aufnahme": false
+  },
+  "F1-F4:40270966": {
+   "kat": "G",
+   "grund": "Zweitsichtung ein (F1-T1D); kein Endpunkt, der einen Grad, eine Sicherheitsaussage oder Zahl ändert",
+   "aufnahme": false
+  },
+  "F1-F4:40499784": {
+   "kat": "S",
+   "grund": "Zweitsichtung ein (F2-DOS); kein Endpunkt, der einen Grad, eine Sicherheitsaussage oder Zahl ändert",
+   "aufnahme": false
+  },
+  "F1-F4:40582869": {
+   "kat": "S",
+   "grund": "Zweitsichtung ein (F2-DOS); kein Endpunkt, der einen Grad, eine Sicherheitsaussage oder Zahl ändert",
+   "aufnahme": false
+  },
+  "F1-F4:40684074": {
+   "kat": "E",
+   "grund": "in E42 verwendet (Gabe ohne Indikation); Zweitsichtung E2",
+   "aufnahme": false
+  },
+  "F1-F4:40871642": {
+   "kat": "E",
+   "grund": "in E12/E42 verwendet (Sicherheit); Zweitsichtung E2",
+   "aufnahme": false
+  },
+  "F1-F4:41129483": {
+   "kat": "B",
+   "grund": "SR mütterliche Gabe, Kindergesundheit; Langzeitnutzen bereits als unsicher bewertet (E9)",
+   "aufnahme": false
+  },
+  "F1-F4:41302641": {
+   "kat": "G",
+   "grund": "Zweitsichtung ein (F1-MUSK); kein Endpunkt, der einen Grad, eine Sicherheitsaussage oder Zahl ändert",
+   "aufnahme": false
+  },
+  "F1-F4:41382333": {
+   "kat": "E",
+   "grund": "Erstentscheidung Einschluss beibehalten; Zweitsichtung: E4",
+   "aufnahme": false
+  },
+  "F1-F4:41502833": {
+   "kat": "S",
+   "grund": "Zweitsichtung ein (F3-TEST); kein Endpunkt, der einen Grad, eine Sicherheitsaussage oder Zahl ändert",
+   "aufnahme": false
+  },
+  "F1-F4:41541626": {
+   "kat": "S",
+   "grund": "Calcifediol vs. D3, Endpunkt 25(OH)D; E11b unverändert",
+   "aufnahme": false
+  },
+  "F1-F4:41689927": {
+   "kat": "S",
+   "grund": "Zweitsichtung ein (F2-DOS); kein Endpunkt, der einen Grad, eine Sicherheitsaussage oder Zahl ändert",
+   "aufnahme": false
+  },
+  "F1-F4:41720868": {
+   "kat": "S",
+   "grund": "Zweitsichtung ein (F1); kein Endpunkt, der einen Grad, eine Sicherheitsaussage oder Zahl ändert",
+   "aufnahme": false
+  },
+  "F1-F4:41731803": {
+   "kat": "S",
+   "grund": "Zweitsichtung ein (F2-DOS); kein Endpunkt, der einen Grad, eine Sicherheitsaussage oder Zahl ändert",
+   "aufnahme": false
+  },
+  "F1-F4:41892496": {
+   "kat": "E",
+   "grund": "Erstentscheidung Einschluss beibehalten; Zweitsichtung: E4",
+   "aufnahme": false
+  },
+  "F1-F4:41910786": {
+   "kat": "S",
+   "grund": "Zweitsichtung ein (F3-TEST); kein Endpunkt, der einen Grad, eine Sicherheitsaussage oder Zahl ändert",
+   "aufnahme": false
+  },
+  "F1-F4:41978289": {
+   "kat": "B",
+   "grund": "bereits in Tab. 7.0b zitiert (Rekruten)",
+   "aufnahme": false
+  },
+  "F1-F4:42156552": {
+   "kat": "E",
+   "grund": "Erstentscheidung Einschluss beibehalten; Zweitsichtung: E2",
+   "aufnahme": false
+  },
+  "F1-F4:42261719": {
+   "kat": "S",
+   "grund": "Zweitsichtung ein (F1); kein Endpunkt, der einen Grad, eine Sicherheitsaussage oder Zahl ändert",
+   "aufnahme": false
+  },
+  "F1-F4:42324182": {
+   "kat": "G",
+   "grund": "Zweitsichtung ein (LL); kein Endpunkt, der einen Grad, eine Sicherheitsaussage oder Zahl ändert",
+   "aufnahme": false
+  },
+  "F1-F4:42367170": {
+   "kat": "S",
+   "grund": "Zweitsichtung ein (F2-DOS); kein Endpunkt, der einen Grad, eine Sicherheitsaussage oder Zahl ändert",
+   "aufnahme": false
+  },
+  "F1-F4:42451125": {
+   "kat": "G",
+   "grund": "Zweitsichtung ein (LL); kein Endpunkt, der einen Grad, eine Sicherheitsaussage oder Zahl ändert",
+   "aufnahme": false
+  },
+  "F1-F4:42588083": {
+   "kat": "S",
+   "grund": "Zweitsichtung ein (F1); kein Endpunkt, der einen Grad, eine Sicherheitsaussage oder Zahl ändert",
+   "aufnahme": false
+  },
+  "F1-F4:42659412": {
+   "kat": "S",
+   "grund": "Zweitsichtung ein (F2-DOS); kein Endpunkt, der einen Grad, eine Sicherheitsaussage oder Zahl ändert",
+   "aufnahme": false
+  },
+  "F1-F4:42716471": {
+   "kat": "S",
+   "grund": "Zweitsichtung ein (F2-DOS); kein Endpunkt, der einen Grad, eine Sicherheitsaussage oder Zahl ändert",
+   "aufnahme": false
+  },
+  "F1-F4:42746921": {
+   "kat": "G",
+   "grund": "Frühgeborene; E1 gilt nur für Reifgeborene",
+   "aufnahme": false
+  },
+  "F1-F4:42817826": {
+   "kat": "S",
+   "grund": "Zweitsichtung ein (F2-DOS); kein Endpunkt, der einen Grad, eine Sicherheitsaussage oder Zahl ändert",
+   "aufnahme": false
+  },
+  "F5:37408329": {
+   "kat": "S",
+   "grund": "Zweitsichtung ein (I3); kein Endpunkt, der einen Grad, eine Sicherheitsaussage oder Zahl ändert",
+   "aufnahme": false
+  },
+  "F5:38378358": {
+   "kat": "S",
+   "grund": "Zweitsichtung ein (I4); kein Endpunkt, der einen Grad, eine Sicherheitsaussage oder Zahl ändert",
+   "aufnahme": false
+  },
+  "F5:38396280": {
+   "kat": "S",
+   "grund": "Zweitsichtung ein (I2); kein Endpunkt, der einen Grad, eine Sicherheitsaussage oder Zahl ändert",
+   "aufnahme": false
+  },
+  "F5:38435430": {
+   "kat": "S",
+   "grund": "Zweitsichtung ein (I1); kein Endpunkt, der einen Grad, eine Sicherheitsaussage oder Zahl ändert",
+   "aufnahme": false
+  },
+  "F5:38477199": {
+   "kat": "S",
+   "grund": "Zweitsichtung ein (I2); kein Endpunkt, der einen Grad, eine Sicherheitsaussage oder Zahl ändert",
+   "aufnahme": false
+  },
+  "F5:38594090": {
+   "kat": "B",
+   "grund": "MA Knochendichte nach RYGB/Sleeve, stützt E20a/E21",
+   "aufnahme": false
+  },
+  "F5:39160464": {
+   "kat": "S",
+   "grund": "Zweitsichtung ein (I3); kein Endpunkt, der einen Grad, eine Sicherheitsaussage oder Zahl ändert",
+   "aufnahme": false
+  },
+  "F5:39397040": {
+   "kat": "S",
+   "grund": "Zweitsichtung ein (I3); kein Endpunkt, der einen Grad, eine Sicherheitsaussage oder Zahl ändert",
+   "aufnahme": false
+  },
+  "F5:39599636": {
+   "kat": "S",
+   "grund": "Zweitsichtung ein (I1); kein Endpunkt, der einen Grad, eine Sicherheitsaussage oder Zahl ändert",
+   "aufnahme": false
+  },
+  "F5:39833519": {
+   "kat": "S",
+   "grund": "Zweitsichtung ein (I1); kein Endpunkt, der einen Grad, eine Sicherheitsaussage oder Zahl ändert",
+   "aufnahme": false
+  },
+  "F5:39882304": {
+   "kat": "S",
+   "grund": "Zweitsichtung ein (I4); kein Endpunkt, der einen Grad, eine Sicherheitsaussage oder Zahl ändert",
+   "aufnahme": false
+  },
+  "F5:40040862": {
+   "kat": "E",
+   "grund": "Erstentscheidung Einschluss beibehalten; Zweitsichtung: A3",
+   "aufnahme": false
+  },
+  "F5:41085842": {
+   "kat": "B",
+   "grund": "Osteomalazie nach Bariatrie, stützt E20a",
+   "aufnahme": false
+  },
+  "F5:41125947": {
+   "kat": "E",
+   "grund": "Erstentscheidung Einschluss beibehalten; Zweitsichtung: A3",
+   "aufnahme": false
+  },
+  "F5:41137448": {
+   "kat": "G",
+   "grund": "XLH; hereditäre Formen sind Spezialversorgung (Hinweis Kap. 9.8)",
+   "aufnahme": false
+  },
+  "F5:41712492": {
+   "kat": "S",
+   "grund": "Zweitsichtung ein (I5); kein Endpunkt, der einen Grad, eine Sicherheitsaussage oder Zahl ändert",
+   "aufnahme": false
+  },
+  "F5:41845396": {
+   "kat": "B",
+   "grund": "Knochendichte nach Bariatrie, stützt E20a",
+   "aufnahme": false
+  },
+  "F5:42700010": {
+   "kat": "E",
+   "grund": "Erstentscheidung Einschluss beibehalten; Zweitsichtung: A2",
+   "aufnahme": false
+  },
+  "F5:42746921": {
+   "kat": "G",
+   "grund": "Frühgeborene; E1 gilt nur für Reifgeborene",
+   "aufnahme": false
+  },
+  "F5:42749567": {
+   "kat": "B",
+   "grund": "bereits gezielt ergänzt und in E27 verwendet",
+   "aufnahme": false
+  },
+  "F5-U:38179878": {
+   "kat": "S",
+   "grund": "Zweitsichtung ein (I1); kein Endpunkt, der einen Grad, eine Sicherheitsaussage oder Zahl ändert",
+   "aufnahme": false
+  },
+  "F5-U:38922369": {
+   "kat": "S",
+   "grund": "Zweitsichtung ein (I5); kein Endpunkt, der einen Grad, eine Sicherheitsaussage oder Zahl ändert",
+   "aufnahme": false
+  },
+  "F5-U:39438412": {
+   "kat": "S",
+   "grund": "Zweitsichtung ein (I2); kein Endpunkt, der einen Grad, eine Sicherheitsaussage oder Zahl ändert",
+   "aufnahme": false
+  },
+  "F5-U:39586905": {
+   "kat": "S",
+   "grund": "Zweitsichtung ein (I5); kein Endpunkt, der einen Grad, eine Sicherheitsaussage oder Zahl ändert",
+   "aufnahme": false
+  },
+  "F5-U:39613653": {
+   "kat": "B",
+   "grund": "PTH-gestütztes Vorgehen nach Thyreoidektomie, stützt die selektive Option in E32",
+   "aufnahme": false
+  },
+  "F5-U:39636417": {
+   "kat": "S",
+   "grund": "Zweitsichtung ein (I5); kein Endpunkt, der einen Grad, eine Sicherheitsaussage oder Zahl ändert",
+   "aufnahme": false
+  },
+  "F5-U:39752967": {
+   "kat": "B",
+   "grund": "PTH-gestütztes Protokoll nach Thyreoidektomie, stützt E32",
+   "aufnahme": false
+  },
+  "F5-U:39765200": {
+   "kat": "B",
+   "grund": "Denosumab-Hypokalzämie bei Männern, stützt E33",
+   "aufnahme": false
+  },
+  "F5-U:40362670": {
+   "kat": "S",
+   "grund": "Zweitsichtung ein (I5); kein Endpunkt, der einen Grad, eine Sicherheitsaussage oder Zahl ändert",
+   "aufnahme": false
+  },
+  "F5-U:40633692": {
+   "kat": "B",
+   "grund": "PTH-gestützte Ca-/Calcitriol-Gabe nach Thyreoidektomie, stützt E32",
+   "aufnahme": false
+  },
+  "F5-U:40985090": {
+   "kat": "B",
+   "grund": "präoperative Vitamin-D-Gabe ohne Effekt auf Hypokalzämie nach Thyreoidektomie; vereinbar mit E32 (keine routinemäßige präoperative Bestimmung)",
+   "aufnahme": false
+  },
+  "F5-U:41243114": {
+   "kat": "B",
+   "grund": "Rachitis bei Ernährungsunsicherheit (Nunavut), stützt E3a",
+   "aufnahme": false
+  },
+  "F5-U:41704483": {
+   "kat": "B",
+   "grund": "schwere Hypokalzämie bei Kindern, Ursachenprofil; stützt E29/E34",
+   "aufnahme": false
+  },
+  "F5-U:41763939": {
+   "kat": "S",
+   "grund": "Zweitsichtung ein (I3); kein Endpunkt, der einen Grad, eine Sicherheitsaussage oder Zahl ändert",
+   "aufnahme": false
+  },
+  "F5-U:42336710": {
+   "kat": "B",
+   "grund": "Hyperkalzämie unter aktiven Analoga nach Thyreoidektomie, stützt E17",
+   "aufnahme": false
+  },
+  "F5-U:42384099": {
+   "kat": "S",
+   "grund": "Zweitsichtung ein (I1); kein Endpunkt, der einen Grad, eine Sicherheitsaussage oder Zahl ändert",
+   "aufnahme": false
+  }
+ }
+}

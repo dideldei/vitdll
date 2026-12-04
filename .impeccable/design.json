@@ -1,0 +1,378 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T18:00:00Z",
+  "title": "Design System: Vitamin-D-Leitlinie",
+  "extensions": {
+    "colorMeta": {
+      "link": {
+        "role": "primary",
+        "displayName": "Tintenblau",
+        "canonical": "#1b3d63",
+        "tonalRamp": [
+          "#0c2340",
+          "#1b3d63",
+          "#2e5584",
+          "#4a70a0",
+          "#7592bb",
+          "#a5b8d3",
+          "#d6e0ea",
+          "#eef2f7"
+        ]
+      },
+      "link-h": {
+        "role": "primary",
+        "displayName": "Tiefes Tintenblau",
+        "canonical": "#0c2340",
+        "tonalRamp": [
+          "#0c2340",
+          "#1b3d63",
+          "#2e5584",
+          "#4a70a0",
+          "#7592bb",
+          "#a5b8d3",
+          "#d6e0ea",
+          "#eef2f7"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Papierweiß",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#151515",
+          "#2a2a29",
+          "#4b4b48",
+          "#6e6e6a",
+          "#959590",
+          "#cdcdc8",
+          "#e6e6e1",
+          "#f6f6f3"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Druckschwarz",
+        "canonical": "#151515",
+        "tonalRamp": [
+          "#151515",
+          "#2a2a29",
+          "#4b4b48",
+          "#6e6e6a",
+          "#959590",
+          "#cdcdc8",
+          "#e6e6e1",
+          "#f6f6f3"
+        ]
+      },
+      "ink2": {
+        "role": "neutral",
+        "displayName": "Grauschwarz",
+        "canonical": "#4b4b48",
+        "tonalRamp": [
+          "#151515",
+          "#2a2a29",
+          "#4b4b48",
+          "#6e6e6a",
+          "#959590",
+          "#cdcdc8",
+          "#e6e6e1",
+          "#f6f6f3"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Linie",
+        "canonical": "#cdcdc8",
+        "tonalRamp": [
+          "#151515",
+          "#2a2a29",
+          "#4b4b48",
+          "#6e6e6a",
+          "#959590",
+          "#cdcdc8",
+          "#e6e6e1",
+          "#f6f6f3"
+        ]
+      },
+      "rule2": {
+        "role": "neutral",
+        "displayName": "Feine Linie",
+        "canonical": "#e6e6e1",
+        "tonalRamp": [
+          "#151515",
+          "#2a2a29",
+          "#4b4b48",
+          "#6e6e6a",
+          "#959590",
+          "#cdcdc8",
+          "#e6e6e1",
+          "#f6f6f3"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Nur der Titel auf dem Titelblatt der Startseite."
+      },
+      "subtitle": {
+        "displayName": "Untertitel",
+        "purpose": "Untertitel des Titelblatts, höchstens 34ch."
+      },
+      "headline": {
+        "displayName": "Dokumenttitel",
+        "purpose": "h1 einer Dokumentseite; weitere h1 (Teilwechsel) bei 1,6rem mit doppelter Linie."
+      },
+      "section": {
+        "displayName": "Abschnittstitel",
+        "purpose": "Abschnittstitel auf Start- und Übersichtsseite, mit Linie darüber."
+      },
+      "title": {
+        "displayName": "Titel",
+        "purpose": "h2 in Dokumenten, stets mit schwarzer Haarlinie darüber."
+      },
+      "subtitle-small": {
+        "displayName": "Unterabschnitt",
+        "purpose": "h3 in Dokumenten."
+      },
+      "body": {
+        "displayName": "Lesetext",
+        "purpose": "Serifen-Lesetext in 40rem Satzbreite."
+      },
+      "label": {
+        "displayName": "Marginalie",
+        "purpose": "Navigation, Status, PDF-Hinweis, Lesewege."
+      },
+      "margin-number": {
+        "displayName": "Randnummer",
+        "purpose": "Empfehlungsnummern in der Randspalte, Tabellenziffern."
+      },
+      "table": {
+        "displayName": "Tabelle",
+        "purpose": "Alle Tabellen, Tabellenziffern, Kopf 600."
+      },
+      "toc": {
+        "displayName": "Verzeichnis",
+        "purpose": "Inhaltsverzeichnis am Rand und Fuß."
+      },
+      "mono": {
+        "displayName": "Mono",
+        "purpose": "Code im Text (0,86em) und das vorformatierte Algorithmus-Schema; System-Stack ui-monospace."
+      },
+      "decision": {
+        "displayName": "Systemschriften (Entscheidung)",
+        "purpose": "Alle Rollen nutzen System-Stacks (Serife, system-ui, ui-monospace). Selbst gehostete Webfonts vom Nutzer am 04.12.2026 abgelehnt („Nein, Systemschrift“); nicht als Drift behandeln. Kitteltasche und Patienteninformation im Grotesk-Stack für 2-seitigen Druck."
+      }
+    },
+    "shadows": [],
+    "rules": [
+      {
+        "name": "hairline-fine",
+        "value": "1px solid var(--rule2)",
+        "purpose": "Tabellen- und Verzeichniszeilen, Führungslinie des Inhaltsverzeichnisses."
+      },
+      {
+        "name": "hairline",
+        "value": "1px solid var(--rule)",
+        "purpose": "Zwischen Registereinträgen; unter Empfehlungs-, Zitat- und Codeblöcken."
+      },
+      {
+        "name": "hairline-ink",
+        "value": "1px solid var(--ink)",
+        "purpose": "Über Abschnitten (h2), Registern, Empfehlungen; unter dem Kopf; über dem Fuß. Über vorformatiertem Text."
+      },
+      {
+        "name": "table-rule",
+        "value": "1.5px solid var(--ink)",
+        "purpose": "Über und unter Tabellenköpfen."
+      },
+      {
+        "name": "quote-rule",
+        "value": "2px solid var(--ink)",
+        "purpose": "Über Zitatblöcken (unten 1px rule); am Bildschirm und im Druck, ohne Füllung."
+      },
+      {
+        "name": "double-rule",
+        "value": "3px double var(--ink)",
+        "purpose": "Abschluss des Titelblatts und Teilwechsel innerhalb eines Dokuments."
+      },
+      {
+        "name": "focus-ring",
+        "value": "outline: 2px solid var(--link); outline-offset: 3px",
+        "purpose": "Fokus aller interaktiven Elemente."
+      }
+    ],
+    "motion": [
+      {
+        "name": "toc-chevron",
+        "value": "transform .15s ease-out",
+        "purpose": "Einzige Bewegung: der per CSS gezeichnete Winkel des mobilen Inhaltsverzeichnisses dreht beim Öffnen von -45° auf 45°. Unter prefers-reduced-motion: reduce entfällt jede Transition."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "toc-collapse",
+        "value": "68rem",
+        "purpose": "Darunter Randverzeichnis als aufklappbares Inhaltsverzeichnis; Startseite einspaltig."
+      },
+      {
+        "name": "narrow",
+        "value": "44rem",
+        "purpose": "Darunter kein klebender Kopf, keine Randspalte, Randnummer als umrandete Marke, Register einspaltig."
+      },
+      {
+        "name": "print",
+        "value": "@media print, @page margin 11mm",
+        "purpose": "Ohne Kopf, Fuß und Verzeichnisse; Kurzfassungen mit verdichteten Druckgraden auf je zwei Seiten."
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Verweis",
+      "kind": "custom",
+      "refersTo": "link",
+      "description": "Einziger Träger von Farbe: Verweise in Tintenblau mit dünner Unterstreichung.",
+      "html": "<p class=\"ds-text\">Siehe <a class=\"ds-link\" href=\"#\">Leitlinienreport</a>, Abschnitt 4.</p>",
+      "css": ".ds-text { font: 1.0625rem/1.58 Charter, 'Bitstream Charter', 'Sitka Text', Cambria, Georgia, serif; color: var(--ink, #151515); } .ds-link { color: var(--link, #1b3d63); text-decoration-thickness: .06em; text-underline-offset: .18em; } .ds-link:hover { color: var(--link-h, #0c2340); text-decoration-thickness: .1em; } .ds-link:focus-visible { outline: 2px solid var(--link, #1b3d63); outline-offset: 3px; border-radius: 1px; }"
+    },
+    {
+      "name": "Hauptnavigation",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "Kopf mit Wortmarke und Grotesk-Navigation; aktuelle Seite schwarz mit 2px-Linie.",
+      "html": "<header class=\"ds-kopf\"><a class=\"ds-marke\" href=\"#\">Vitamin D<span>Leitlinie · Fassung 1.0</span></a><nav class=\"ds-nav\"><a href=\"#\" aria-current=\"page\">Leitlinie</a><a href=\"#\">Kitteltasche</a><a href=\"#\">Patienteninformation</a><a href=\"#\">Literatur</a><a href=\"#\">Methodik und Evidenz</a></nav></header>",
+      "css": ".ds-kopf { display: flex; flex-wrap: wrap; align-items: baseline; gap: .35rem 2rem; padding: .7rem 1.25rem .65rem; background: var(--paper, #fff); border-bottom: 1px solid var(--ink, #151515); } .ds-marke { font: 700 1.05rem/1.2 Charter, Cambria, Georgia, serif; color: var(--ink, #151515); text-decoration: none; margin-right: auto; } .ds-marke span { font: 400 .8rem system-ui, 'Segoe UI', Arial, sans-serif; color: var(--ink2, #4b4b48); margin-left: .6rem; } .ds-nav { display: flex; flex-wrap: wrap; gap: .2rem 1.35rem; font: 500 .875rem/1.4 system-ui, 'Segoe UI', Arial, sans-serif; } .ds-nav a { color: var(--ink2, #4b4b48); text-decoration: none; padding: .15rem 0; border-bottom: 2px solid transparent; } .ds-nav a:hover { color: var(--ink, #151515); border-bottom-color: var(--rule, #cdcdc8); } .ds-nav a[aria-current] { color: var(--ink, #151515); border-bottom-color: var(--ink, #151515); } .ds-nav a:focus-visible { outline: 2px solid var(--link, #1b3d63); outline-offset: 3px; }"
+    },
+    {
+      "name": "Dokumentregister",
+      "kind": "custom",
+      "refersTo": "register-entry",
+      "description": "Linierte Dokumentliste der Startseite mit Lesewegen rechts.",
+      "html": "<ul class=\"ds-register\"><li><h3><a href=\"#\">Leitlinie</a></h3><p class=\"ds-beschr\">Langfassung mit allen Empfehlungen: Teil A Prävention, Testung und Absetzen; Teil B Indikationsgruppen</p><p class=\"ds-wege\"><a href=\"#\">Im Browser lesen</a><a href=\"#\">PDF <small>812 kB</small></a></p></li><li><h3><a href=\"#\">Kitteltasche</a></h3><p class=\"ds-beschr\">Zwei Seiten zum Ausdrucken für die Praxis</p><p class=\"ds-wege\"><a href=\"#\">Im Browser lesen</a></p></li></ul>",
+      "css": ".ds-register { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--ink, #151515); max-width: 52rem; font-family: Charter, Cambria, Georgia, serif; } .ds-register li { display: grid; grid-template-columns: minmax(0,1fr) auto; gap: .3rem 2rem; align-items: baseline; padding: 1rem 0 1.05rem; border-bottom: 1px solid var(--rule, #cdcdc8); } .ds-register h3 { font: 700 1.2rem/1.2 Charter, Cambria, Georgia, serif; margin: 0; } .ds-register h3 a { color: var(--ink, #151515); text-decoration: none; } .ds-register h3 a:hover { text-decoration: underline; } .ds-beschr { grid-column: 1; margin: .2rem 0 0; color: var(--ink2, #4b4b48); font-size: 1rem; } .ds-wege { grid-column: 2; grid-row: 1/3; display: flex; gap: 1.1rem; margin: 0; font: 600 .875rem/1.3 system-ui, 'Segoe UI', Arial, sans-serif; white-space: nowrap; align-self: center; } .ds-wege a { color: var(--link, #1b3d63); padding: .45rem 0; } .ds-wege a:hover { color: var(--link-h, #0c2340); } .ds-wege a:focus-visible { outline: 2px solid var(--link, #1b3d63); outline-offset: 3px; } .ds-wege small { font-weight: 400; color: var(--ink2, #4b4b48); }"
+    },
+    {
+      "name": "Empfehlungsblock mit Randnummer",
+      "kind": "custom",
+      "refersTo": "recommendation-block",
+      "description": "Empfehlung zwischen schwarzer Ober- und grauer Unterlinie, Nummer links in der Randspalte.",
+      "html": "<div class=\"ds-satz\"><blockquote class=\"ds-empf\"><p class=\"ds-empf-kopf\"><a class=\"ds-rn\" href=\"#E1\">E1</a><strong>E1 ⇑</strong> Beispieltext einer Empfehlung in der Satzspalte.</p></blockquote></div>",
+      "css": ".ds-satz { padding-left: 4.25rem; max-width: 44.25rem; font: 1.0625rem/1.58 Charter, Cambria, Georgia, serif; color: var(--ink, #151515); } .ds-empf { position: relative; margin: 1.2rem 0; padding: .85rem 0 .8rem; background: none; border-top: 1px solid var(--ink, #151515); border-bottom: 1px solid var(--rule, #cdcdc8); } .ds-empf-kopf { position: relative; margin: 0; } .ds-rn { position: absolute; left: -4.25rem; top: .12rem; width: 3.35rem; text-align: right; font: 700 .875rem/1.2 system-ui, 'Segoe UI', Arial, sans-serif; font-variant-numeric: tabular-nums; color: var(--ink, #151515); text-decoration: none; } .ds-rn:hover { text-decoration: underline; } .ds-rn:focus-visible { outline: 2px solid var(--link, #1b3d63); outline-offset: 3px; }"
+    },
+    {
+      "name": "Regelwerk-Tabelle",
+      "kind": "custom",
+      "refersTo": "table-cell",
+      "description": "Grotesk mit Tabellenziffern, Kopf zwischen 1,5px-Linien, Abschluss schwarz.",
+      "html": "<table class=\"ds-tab\"><thead><tr><th>Gruppe</th><th>Dosis (I.E./Tag)</th><th>Test</th></tr></thead><tbody><tr><td>Säuglinge</td><td>400</td><td>nein</td></tr><tr><td>Risikoprofil</td><td>800</td><td>nein</td></tr></tbody></table>",
+      "css": ".ds-tab { border-collapse: collapse; width: 100%; font: .84rem/1.42 system-ui, 'Segoe UI', Arial, sans-serif; font-variant-numeric: tabular-nums; color: var(--ink, #151515); } .ds-tab th, .ds-tab td { padding: .42rem .6rem; text-align: left; vertical-align: top; border-bottom: 1px solid var(--rule2, #e6e6e1); } .ds-tab thead th { border-top: 1.5px solid var(--ink, #151515); border-bottom: 1.5px solid var(--ink, #151515); font-weight: 600; background: none; } .ds-tab tbody tr:last-child td { border-bottom: 1px solid var(--ink, #151515); }"
+    },
+    {
+      "name": "Randverzeichnis",
+      "kind": "nav",
+      "refersTo": "toc-link",
+      "description": "Inhaltsverzeichnis am Rand an feiner Führungslinie; aktueller Abschnitt schwarz und fett.",
+      "html": "<nav class=\"ds-toc\"><h2>Inhalt</h2><ol><li><a href=\"#\">Einleitung</a></li><li><a href=\"#\" aria-current=\"location\">Teil A: Prävention</a></li><li><a href=\"#\">Teil B: Indikationsgruppen</a></li></ol></nav>",
+      "css": ".ds-toc { width: 14.5rem; font: .8125rem/1.4 system-ui, 'Segoe UI', Arial, sans-serif; } .ds-toc h2 { font: 700 .875rem Charter, Cambria, Georgia, serif; color: var(--ink, #151515); margin: 0 0 .6rem; } .ds-toc ol { list-style: none; margin: 0; padding: 0; } .ds-toc a { display: block; color: var(--ink2, #4b4b48); text-decoration: none; padding: .18rem 0 .18rem .6rem; border-left: 1px solid var(--rule2, #e6e6e1); } .ds-toc a:hover { color: var(--ink, #151515); border-left-color: var(--ink2, #4b4b48); } .ds-toc a[aria-current] { color: var(--ink, #151515); font-weight: 600; border-left: 2px solid var(--ink, #151515); padding-left: calc(.6rem - 1px); } .ds-toc a:focus-visible { outline: 2px solid var(--link, #1b3d63); outline-offset: 3px; }"
+    },
+    {
+      "name": "Titelblatt",
+      "kind": "custom",
+      "refersTo": "display",
+      "description": "Titel, Untertitel und Statuszeile der Startseite, abgeschlossen mit doppelter Linie.",
+      "html": "<div class=\"ds-titelblatt\"><h1>Vitamin D</h1><p class=\"ds-untertitel\">Prävention, Testung und hausärztliche Versorgung bei Indikationsgruppen</p><p class=\"ds-status\">Fassung 1.0 · nicht verabschiedet</p></div>",
+      "css": ".ds-titelblatt { padding: 1rem 0 2rem; border-bottom: 3px double var(--ink, #151515); color: var(--ink, #151515); } .ds-titelblatt h1 { font: 700 clamp(2.6rem, 1.6rem + 4vw, 4.4rem)/1 Charter, Cambria, Georgia, serif; letter-spacing: -.025em; margin: 0 0 .9rem; } .ds-untertitel { font: 400 clamp(1.2rem, 1rem + .8vw, 1.55rem)/1.3 Charter, Cambria, Georgia, serif; margin: 0 0 1.1rem; max-width: 34ch; text-wrap: balance; } .ds-status { font: 500 .875rem/1.5 system-ui, 'Segoe UI', Arial, sans-serif; color: var(--ink2, #4b4b48); margin: 0; }"
+    },
+    {
+      "name": "Zitatblock",
+      "kind": "custom",
+      "refersTo": "quote-block",
+      "description": "Zitat ohne Füllung zwischen 2px-Linie in Druckschwarz und grauer 1px-Linie.",
+      "html": "<blockquote class=\"ds-zitat\"><p>Die Leitlinie ersetzt nicht die ärztliche Entscheidung im Einzelfall.</p></blockquote>",
+      "css": ".ds-zitat { margin: 1.3rem 0; padding: .75rem 0 .7rem; border-top: 2px solid var(--ink, #151515); border-bottom: 1px solid var(--rule, #cdcdc8); background: none; font: 1.0625rem/1.58 Charter, Cambria, Georgia, serif; color: var(--ink, #151515); } .ds-zitat p { margin: .3rem 0; } .ds-zitat > :first-child { margin-top: 0; } .ds-zitat > :last-child { margin-bottom: 0; }"
+    },
+    {
+      "name": "Codeblock / Schema",
+      "kind": "custom",
+      "refersTo": "code-block",
+      "description": "Vorformatierter Text in Mono, ohne Füllung, zwischen schwarzer und grauer Linie.",
+      "html": "<pre class=\"ds-pre\"><code>Risikoprofil?\n ├─ ja  → 800 I.E./Tag\n └─ nein → keine Gabe</code></pre>",
+      "css": ".ds-pre { margin: 0; padding: .8rem 0; border-top: 1px solid var(--ink, #151515); border-bottom: 1px solid var(--rule, #cdcdc8); overflow-x: auto; font: .82rem/1.4 ui-monospace, 'Cascadia Mono', Consolas, monospace; color: var(--ink, #151515); background: none; } .ds-pre code { font: inherit; background: none; padding: 0; } .ds-pre:focus-visible { outline: 2px solid var(--link, #1b3d63); outline-offset: 3px; }"
+    },
+    {
+      "name": "Mobiles Inhaltsverzeichnis",
+      "kind": "nav",
+      "refersTo": "toc-link",
+      "description": "Aufklappbares Verzeichnis mit gezeichnetem Winkel; einzige Bewegung im System.",
+      "html": "<details class=\"ds-toc-mobil\"><summary>Inhalt dieser Seite</summary><ol><li><a href=\"#\">Teil A: Prävention</a></li><li><a href=\"#\">Teil B: Indikationsgruppen</a></li></ol></details>",
+      "css": ".ds-toc-mobil { border-top: 1px solid var(--ink, #151515); border-bottom: 1px solid var(--rule, #cdcdc8); font: .875rem/1.4 system-ui, 'Segoe UI', Arial, sans-serif; } .ds-toc-mobil summary { cursor: pointer; padding: .7rem 0; font-weight: 600; list-style: none; display: flex; align-items: center; gap: .6rem; color: var(--ink, #151515); } .ds-toc-mobil summary::-webkit-details-marker { display: none; } .ds-toc-mobil summary::before { content: ''; width: .45rem; height: .45rem; border-right: 1.5px solid var(--ink, #151515); border-bottom: 1.5px solid var(--ink, #151515); transform: rotate(-45deg); transition: transform .15s ease-out; } .ds-toc-mobil[open] summary::before { transform: rotate(45deg); } .ds-toc-mobil summary:focus-visible { outline: 2px solid var(--link, #1b3d63); outline-offset: 3px; } .ds-toc-mobil ol { list-style: none; margin: 0 0 .8rem; padding: 0; } .ds-toc-mobil a { display: block; padding: .3rem 0; color: var(--ink2, #4b4b48); } @media (prefers-reduced-motion: reduce) { .ds-toc-mobil summary::before { transition: none; } }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Das gedruckte Regelwerk",
+    "overview": "Die Website setzt die Leitlinie wie einen gedruckten Gesetzeskommentar: ein Titelblatt mit großem Titel, Untertitel und Statuszeile, ein liniertes Dokumentregister, darunter eine schmale Satzspalte mit Randnummern für die Empfehlungen. Gestaltet wird mit Satzmitteln, nicht mit Oberflächen: Schriftgrad, Schriftschnitt, Linienstärke und Weißraum tragen die gesamte Ordnung. Es gibt keinen Hero, kein Kachelraster, keine Farbflächen, keine Bilder.\n\nDie Seite ist dicht und ruhig, für das Nachschlagen in der Praxis gebaut und für den Druck gleichwertig ausgelegt. Papierweiß und tiefschwarze Druckfarbe bestimmen jede Seite; ein einziges dunkles Tintenblau markiert ausschließlich Verweise. Eine Serifen-Satzschrift trägt Text und Überschriften, eine kleine Grotesk den Apparat am Rand: Navigation, Randnummern, Tabellen, Inhaltsverzeichnis, Statusangaben.\n\nAlle Schriften sind bewusst Systemschriften: ein Serifen-Stack für den Text, system-ui für den Apparat, ui-monospace für Code. Selbst gehostete Webfonts hat der Nutzer am 04.12.2026 ausdrücklich abgelehnt („Nein, Systemschrift“); das ist eine Entscheidung, keine Abweichung, und wird bei späterer Arbeit nicht als Drift behandelt. Es werden keine externen Ressourcen geladen. Die zwei Kurzfassungen (Kitteltasche, Patienteninformation) setzen vollständig im Grotesk-Stack, weil sie auf je zwei Druckseiten passen müssen.",
+    "keyCharacteristics": [
+      "Papierweiß, Druckschwarz, ein Tintenblau nur für Verweise",
+      "Serife für Lesetext und Überschriften, Grotesk nur für den Randapparat",
+      "Haarlinien in abgestufter Stärke statt Kästen, Karten, Schatten oder Flächen",
+      "Systemschriften als Entscheidung, keine Webfonts",
+      "Empfehlungsnummern (E1, E2, E3a …) als Randnummern links der Satzspalte",
+      "Tabellen im Regelwerk-Satz mit Tabellenziffern und schwarzen Kopf- und Fußlinien",
+      "Druck als gleichrangiger Ausgabeweg"
+    ],
+    "rules": [
+      {
+        "name": "The One Ink Rule",
+        "body": "Tintenblau bedeutet „Verweis“ und nichts sonst. Wer eine Hervorhebung, einen Status oder eine Rubrik einfärben will, nimmt stattdessen Schnitt, Grad oder Linie.",
+        "section": "colors"
+      },
+      {
+        "name": "The No Surface Rule",
+        "body": "Keine Farbflächen, keine getönten Gründe, keine Banner, keine farbigen Kästen. Zitate, Code und Empfehlungen stehen auf Papierweiß und werden nur durch Linien abgesetzt.",
+        "section": "colors"
+      },
+      {
+        "name": "The Serif Carries the Text Rule",
+        "body": "Lesetext und Überschriften stehen in der Serife; die Grotesk ist dem Apparat vorbehalten (Navigation, Randnummern, Tabellen, Verzeichnisangaben, Status, Fuß). Einzige Ausnahme sind die Kurzfassungen Kitteltasche und Patienteninformation, die ganz in der Grotesk gesetzt werden.",
+        "section": "typography"
+      },
+      {
+        "name": "The System Type Rule",
+        "body": "Text und Oberfläche verwenden ausschließlich die System-Stacks (Serife, system-ui, ui-monospace). Keine Webfonts, auch keine selbst gehosteten: vom Nutzer am 04.12.2026 so entschieden.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tabular Figures Rule",
+        "body": "Wo Zahlen untereinander oder nebeneinander verglichen werden (Tabellen, Randnummern), stehen Tabellenziffern.",
+        "section": "typography"
+      },
+      {
+        "name": "The Margin Number Rule",
+        "body": "Empfehlungsnummern stehen in der Randspalte, rechtsbündig, links neben dem ersten Satz der Empfehlung, und sind Sprungmarken (#E1). Sie wandern nie in eine Überschrift oder ein Etikett über dem Text.",
+        "section": "layout"
+      },
+      {
+        "name": "The Hairline Rule",
+        "body": "Gliederung entsteht durch Linien, deren Stärke die Ebene anzeigt, nie durch Kästen, Karten oder Schatten. Je höher die Ebene, desto schwärzer oder doppelter die Linie.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do gliedere mit der Linienskala: feine Linie für Zeilen, schwarze Linie für Abschnitte, doppelte Linie für Titelblatt und Teilwechsel.",
+      "Do setze Lesetext in der Serife auf 40rem Satzbreite und alles Gezählte oder Randständige in der kleinen Grotesk.",
+      "Do stelle Empfehlungsnummern als Randnummern in die 4,25rem-Randspalte und mache sie zu Sprungmarken.",
+      "Do setze Tabellen mit Tabellenziffern und schwarzer Kopf- und Abschlusslinie.",
+      "Do zeige den Status (Fassung 1.0, nicht verabschiedet) im Kopf und im Fuß jeder Seite.",
+      "Do prüfe jede neue Seite im Druck; die Kurzfassungen müssen bei je zwei Seiten bleiben."
+    ],
+    "donts": [
+      "Don't verwende Tintenblau für etwas anderes als Verweise, Fokus und Auswahl.",
+      "Don't baue Hero-Bereiche, Kachelraster, Karten oder Farbflächen; die Startseite ist ein Titelblatt mit Register.",
+      "Don't setze Schatten, Rundungen oder Verläufe, und keine Bewegung außer dem Winkel des mobilen Inhaltsverzeichnisses.",
+      "Don't lade Schriften, Skripte oder Bilder von fremden Servern, und führe keine selbst gehosteten Webfonts ein (Nutzerentscheidung vom 04.12.2026).",
+      "Don't unterlege Zitate, Code oder Hinweise mit getöntem Grund; abgesetzt wird mit Linien.",
+      "Don't setze Lesetext der Langfassung in der Grotesk; serifenlos sind nur die Kurzfassungen."
+    ]
+  }
+}

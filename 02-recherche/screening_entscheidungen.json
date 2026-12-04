@@ -1,0 +1,527 @@
+{
+ "_legende": {
+  "fragen": {
+   "F1-MORT": "Gesamtmortalität / Krebs-Mortalität",
+   "F1-CVD": "Kardiovaskuläre Ereignisse",
+   "F1-FX": "Frakturen / Stürze / Knochen",
+   "F1-INF": "Akute Atemwegsinfekte / Infektionen",
+   "F1-DM": "Prädiabetes / Diabetes-Prävention",
+   "F1-SS": "Schwangerschaft / Stillzeit",
+   "F1-KJ": "Säuglinge, Kinder, Jugendliche",
+   "F1-CA": "Krebsinzidenz",
+   "F1-NEURO": "Depression / Kognition / Demenz",
+   "F1-AI": "Autoimmunerkrankungen",
+   "F1-POP": "Risikogruppen: dunkle Haut, Adipositas, vegane Ernährung, Pflegeheim",
+   "F2-DOS": "Dosis, Intervall (täglich vs. Bolus), Präparat (D3/D2/Calcifediol)",
+   "F3-TEST": "25(OH)D-Testung, Screening, Monitoring, Schwellenwerte, Test-Utilisation",
+   "F4-SAFE": "Sicherheit: Hyperkalzämie, Nierensteine, Hochdosis-Schäden",
+   "KONTEXT-LL": "Andere Leitlinien/Konsensus (nicht Evidenzbasis, nur Abgleich)"
+  },
+  "ausschluss_stufe2": {
+   "E1": "Population mit etablierter Erkrankung/Therapieindikation (außerhalb Präventionsfrage)",
+   "E2": "Nur Assoziation des Serumspiegels/Prävalenz, keine Intervention und keine Testungsfrage",
+   "E3": "Nur Surrogat-/Biomarker-Endpunkte ohne Dosisfrage",
+   "E4": "Vitamin D nicht isolierbar (Multinutrient/Kombiintervention) oder anderes Thema",
+   "E5": "Aktive Analoga (Calcitriol, Alfacalcidol, Doxercalciferol) – nicht Gegenstand",
+   "E6": "Quelle #1 selbst bzw. deren Evidenzbericht (bereits berücksichtigt)",
+   "E7": "Duplikat/inhaltlich überholt durch neuere Version derselben Arbeitsgruppe"
+  }
+ },
+ "einschluss": {
+  "41719624": [
+   "F1-MORT"
+  ],
+  "40616189": [
+   "F1-MORT"
+  ],
+  "39928411": [
+   "F1-MORT"
+  ],
+  "40448712": [
+   "F1-CVD"
+  ],
+  "41183312": [
+   "F1-CVD"
+  ],
+  "40685646": [
+   "F1-CVD"
+  ],
+  "39525782": [
+   "F1-CVD"
+  ],
+  "38315909": [
+   "F1-CVD"
+  ],
+  "37802169": [
+   "F1-CVD"
+  ],
+  "42484779": [
+   "F1-CVD"
+  ],
+  "41599971": [
+   "F1-CVD"
+  ],
+  "42161415": [
+   "F1-FX"
+  ],
+  "38997531": [
+   "F1-FX"
+  ],
+  "38698349": [
+   "F1-FX"
+  ],
+  "40943885": [
+   "F1-FX"
+  ],
+  "42704968": [
+   "F1-FX"
+  ],
+  "41531181": [
+   "F1-FX"
+  ],
+  "40492704": [
+   "F1-FX"
+  ],
+  "38613445": [
+   "F1-FX"
+  ],
+  "38615341": [
+   "F1-FX",
+   "F2-DOS"
+  ],
+  "41892496": [
+   "F1-FX"
+  ],
+  "39593159": [
+   "F1-FX"
+  ],
+  "40832852": [
+   "F1-FX",
+   "F1-POP"
+  ],
+  "38494682": [
+   "F1-FX",
+   "F4-SAFE"
+  ],
+  "38467003": [
+   "F1-FX",
+   "F1-MORT"
+  ],
+  "41063100": [
+   "F1-FX"
+  ],
+  "39565152": [
+   "F1-FX"
+  ],
+  "38048799": [
+   "F1-KJ",
+   "F1-FX"
+  ],
+  "38477739": [
+   "F1-KJ",
+   "F1-FX"
+  ],
+  "39993397": [
+   "F1-INF",
+   "F2-DOS"
+  ],
+  "39143549": [
+   "F1-INF",
+   "F2-DOS"
+  ],
+  "38787821": [
+   "F1-INF"
+  ],
+  "42037591": [
+   "F1-INF",
+   "F1-KJ"
+  ],
+  "41387808": [
+   "F1-INF",
+   "F1-KJ"
+  ],
+  "37428896": [
+   "F1-INF",
+   "F1-KJ",
+   "F2-DOS"
+  ],
+  "39181322": [
+   "F1-INF",
+   "F1-KJ"
+  ],
+  "40310565": [
+   "F1-INF",
+   "F1-KJ"
+  ],
+  "38113446": [
+   "F1-INF"
+  ],
+  "39600723": [
+   "F1-INF"
+  ],
+  "40613553": [
+   "F1-INF"
+  ],
+  "42480239": [
+   "F1-INF",
+   "F2-DOS"
+  ],
+  "42143317": [
+   "F1-INF",
+   "F1-KJ"
+  ],
+  "39301110": [
+   "F1-INF"
+  ],
+  "42721218": [
+   "F1-DM",
+   "F2-DOS"
+  ],
+  "39621103": [
+   "F1-DM"
+  ],
+  "38892495": [
+   "F1-DM"
+  ],
+  "39822434": [
+   "F1-DM"
+  ],
+  "40818820": [
+   "F1-DM"
+  ],
+  "40813680": [
+   "F1-DM"
+  ],
+  "42024385": [
+   "F1-DM"
+  ],
+  "39488682": [
+   "F1-DM"
+  ],
+  "39077939": [
+   "F1-SS"
+  ],
+  "41923026": [
+   "F1-SS"
+  ],
+  "38816412": [
+   "F1-SS"
+  ],
+  "38950419": [
+   "F1-SS"
+  ],
+  "39716171": [
+   "F1-SS"
+  ],
+  "40508834": [
+   "F1-SS"
+  ],
+  "42827236": [
+   "F1-SS"
+  ],
+  "42397815": [
+   "F1-SS"
+  ],
+  "38310218": [
+   "F1-SS"
+  ],
+  "42461330": [
+   "F1-SS",
+   "F3-TEST"
+  ],
+  "38726565": [
+   "F1-SS",
+   "F1-KJ"
+  ],
+  "39306330": [
+   "F1-SS"
+  ],
+  "41802552": [
+   "F1-SS"
+  ],
+  "40549003": [
+   "F1-SS"
+  ],
+  "41438974": [
+   "F1-SS",
+   "F1-KJ"
+  ],
+  "41204244": [
+   "F1-SS",
+   "F1-KJ"
+  ],
+  "40535465": [
+   "F1-SS",
+   "F1-KJ"
+  ],
+  "42149595": [
+   "F1-SS"
+  ],
+  "38072183": [
+   "F1-SS",
+   "F4-SAFE"
+  ],
+  "42829785": [
+   "F1-SS"
+  ],
+  "38201976": [
+   "F1-SS",
+   "F1-POP"
+  ],
+  "41658840": [
+   "F1-SS",
+   "F3-TEST"
+  ],
+  "41665043": [
+   "F1-KJ",
+   "F2-DOS"
+  ],
+  "39279646": [
+   "F1-KJ",
+   "F2-DOS"
+  ],
+  "38685317": [
+   "F1-KJ",
+   "F2-DOS"
+  ],
+  "39345833": [
+   "F1-KJ"
+  ],
+  "39345832": [
+   "F1-KJ"
+  ],
+  "38599800": [
+   "F1-KJ"
+  ],
+  "41887120": [
+   "F1-KJ",
+   "F2-DOS"
+  ],
+  "41071326": [
+   "F1-KJ"
+  ],
+  "41887286": [
+   "F1-KJ"
+  ],
+  "41502896": [
+   "F1-KJ"
+  ],
+  "39428613": [
+   "F1-KJ",
+   "F1-POP"
+  ],
+  "41382333": [
+   "F1-KJ",
+   "F1-POP"
+  ],
+  "42864371": [
+   "F1-KJ",
+   "F1-POP"
+  ],
+  "42770385": [
+   "F1-CA"
+  ],
+  "39178988": [
+   "F1-CA"
+  ],
+  "40037889": [
+   "F1-CA"
+  ],
+  "40732958": [
+   "F1-CA",
+   "F1-MORT"
+  ],
+  "40096917": [
+   "F1-CA"
+  ],
+  "41506003": [
+   "F1-NEURO"
+  ],
+  "39552387": [
+   "F1-NEURO"
+  ],
+  "40243375": [
+   "F1-NEURO"
+  ],
+  "42100929": [
+   "F1-NEURO"
+  ],
+  "37418225": [
+   "F1-NEURO"
+  ],
+  "38272846": [
+   "F1-AI"
+  ],
+  "39717776": [
+   "F1-AI"
+  ],
+  "42815577": [
+   "F1-POP"
+  ],
+  "39432764": [
+   "F1-POP",
+   "F2-DOS"
+  ],
+  "40678321": [
+   "F1-POP",
+   "F2-DOS"
+  ],
+  "42124077": [
+   "F2-DOS"
+  ],
+  "41369768": [
+   "F2-DOS"
+  ],
+  "40973107": [
+   "F2-DOS"
+  ],
+  "38458370": [
+   "F2-DOS"
+  ],
+  "37865222": [
+   "F2-DOS"
+  ],
+  "39385006": [
+   "F2-DOS"
+  ],
+  "38257146": [
+   "F2-DOS",
+   "F4-SAFE"
+  ],
+  "39275206": [
+   "F2-DOS"
+  ],
+  "38141736": [
+   "F2-DOS"
+  ],
+  "42099321": [
+   "F3-TEST"
+  ],
+  "40995634": [
+   "F3-TEST"
+  ],
+  "40806133": [
+   "F3-TEST"
+  ],
+  "42457392": [
+   "F3-TEST"
+  ],
+  "42156552": [
+   "F3-TEST",
+   "F1-POP"
+  ],
+  "40684074": [
+   "F3-TEST",
+   "F4-SAFE"
+  ],
+  "40883815": [
+   "F3-TEST",
+   "KONTEXT-LL"
+  ],
+  "40981191": [
+   "F3-TEST"
+  ],
+  "39892691": [
+   "F3-TEST"
+  ],
+  "42650916": [
+   "F3-TEST"
+  ],
+  "39929761": [
+   "F3-TEST",
+   "F1-KJ"
+  ],
+  "42417878": [
+   "F1-POP"
+  ],
+  "40891477": [
+   "F4-SAFE"
+  ],
+  "38842659": [
+   "F4-SAFE"
+  ],
+  "40871642": [
+   "F4-SAFE",
+   "F3-TEST"
+  ],
+  "40134107": [
+   "KONTEXT-LL"
+  ],
+  "39861407": [
+   "KONTEXT-LL"
+  ],
+  "38676447": [
+   "KONTEXT-LL"
+  ],
+  "42456848": [
+   "KONTEXT-LL"
+  ],
+  "38850469": [
+   "KONTEXT-LL"
+  ],
+  "40181864": [
+   "KONTEXT-LL"
+  ],
+  "38706696": [
+   "KONTEXT-LL"
+  ],
+  "42124073": [
+   "KONTEXT-LL"
+  ],
+  "39389604": [
+   "KONTEXT-LL"
+  ],
+  "39810891": [
+   "KONTEXT-LL"
+  ],
+  "41886256": [
+   "KONTEXT-LL"
+  ],
+  "41435994": [
+   "KONTEXT-LL"
+  ],
+  "39981430": [
+   "KONTEXT-LL"
+  ],
+  "38257163": [
+   "KONTEXT-LL"
+  ],
+  "38350754": [
+   "KONTEXT-LL"
+  ],
+  "42567908": [
+   "F1-FX",
+   "F2-DOS"
+  ],
+  "42145024": [
+   "F4-SAFE",
+   "F3-TEST"
+  ],
+  "40520653": [
+   "F3-TEST"
+  ],
+  "41088073": [
+   "F3-TEST"
+  ],
+  "39398329": [
+   "F1-POP"
+  ],
+  "38702222": [
+   "F4-SAFE",
+   "F1-KJ"
+  ],
+  "39770462": [
+   "F2-DOS"
+  ]
+ },
+ "ausschluss_manuell": {
+  "38828942": "E6",
+  "38828931": "E6",
+  "39672580": "E4",
+  "42564695": "E5",
+  "38362274": "E5",
+  "38785032": "E5",
+  "38437855": "E5"
+ },
+ "_stufe1_korrektur": "v0.4 (Review M9): 48 automatisch wegen 'Design unklar' ausgeschlossene Datensätze manuell gesichtet; 7 nachträglich eingeschlossen, 41 bestätigt ausgeschlossen (Querschnitt/Prävalenz ohne Interventionsbezug, Therapiepopulationen, Methodik)."
+}

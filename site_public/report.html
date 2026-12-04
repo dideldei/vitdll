@@ -1,0 +1,744 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Leitlinienreport – Vitamin-D-Leitlinie</title><meta name="description" content="Vitamin D: Prävention, Testung und hausärztliche Versorgung bei Indikationsgruppen. Fassung 1.0 · formell keine S2e-Leitlinie · nicht verabschiedet · nicht im AWMF-Register · eingefroren am 03.12.2026."><style>
+:root{--paper:#fff;--ink:#151515;--ink2:#4b4b48;--rule:#cdcdc8;--rule2:#e6e6e1;--link:#1b3d63;--link-h:#0c2340;
+--serif:Charter,"Bitstream Charter","Sitka Text",Cambria,"Iowan Old Style","Noto Serif",Georgia,serif;
+--sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;--measure:40rem;--rn:4.25rem}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-padding-top:5.5rem}
+body{margin:0;background:var(--paper);color:var(--ink);font:1.0625rem/1.58 var(--serif);font-kerning:normal;text-rendering:optimizeLegibility}
+::selection{background:#d6e0ea;color:var(--ink)}
+a{color:var(--link);text-decoration-thickness:.06em;text-underline-offset:.18em}a:hover{color:var(--link-h);text-decoration-thickness:.1em}
+:focus-visible{outline:2px solid var(--link);outline-offset:3px}
+.skip{position:absolute;left:1rem;top:-4rem;background:var(--ink);color:#fff;padding:.5rem .9rem;font:600 .9rem var(--sans);z-index:9}.skip:focus{top:.6rem}.skip:hover{color:#fff}
+/* Kopf */
+.kopf{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--ink)}
+.kopf-in{max-width:76rem;margin:auto;padding:.7rem 1.25rem .65rem;display:flex;flex-wrap:wrap;align-items:baseline;gap:.35rem 2rem}
+.marke{font:700 1.05rem/1.2 var(--serif);color:var(--ink);text-decoration:none;letter-spacing:.005em;margin-right:auto}
+.marke span{font:400 .8rem var(--sans);color:var(--ink2);margin-left:.6rem;letter-spacing:0}
+.hauptnav{display:flex;flex-wrap:wrap;gap:.2rem 1.35rem;font:500 .875rem/1.4 var(--sans)}
+.hauptnav a{color:var(--ink2);text-decoration:none;padding:.15rem 0;border-bottom:2px solid transparent}
+.hauptnav a:hover{color:var(--ink);border-bottom-color:var(--rule)}
+.hauptnav a[aria-current]{color:var(--ink);border-bottom-color:var(--ink)}
+/* Seite */
+.seite{max-width:76rem;margin:auto;padding:2.25rem 1.25rem 4rem}
+.mit-toc{display:grid;grid-template-columns:14.5rem minmax(0,1fr);gap:0 2.5rem}
+.toc{position:sticky;top:4.6rem;align-self:start;max-height:calc(100vh - 5.5rem);overflow:auto;font:.8125rem/1.4 var(--sans);padding:.2rem .5rem 1rem 0;scrollbar-width:thin;scrollbar-color:var(--rule) transparent}
+.toc h2{font:700 .875rem var(--serif);color:var(--ink);margin:0 0 .6rem;border:0;padding:0}
+.toc ol{list-style:none;margin:0;padding:0}.toc li{margin:0}.toc ol ol{padding-left:.8rem;margin:.1rem 0 .3rem}
+.toc a{display:block;color:var(--ink2);text-decoration:none;padding:.18rem 0 .18rem .6rem;border-left:1px solid var(--rule2)}
+.toc a:hover{color:var(--ink);border-left-color:var(--ink2)}.toc a[aria-current]{color:var(--ink);font-weight:600;border-left:2px solid var(--ink);padding-left:calc(.6rem - 1px)}
+.toc-mobil{display:none}
+/* Satzspalte mit Randspalte */
+.text{display:grid;grid-template-columns:var(--rn) minmax(0,var(--measure)) minmax(0,1fr);min-width:0}
+.text>*{grid-column:2}.text>.breit,.text>pre{grid-column:2/4}
+.text h1{font:700 2rem/1.15 var(--serif);font-size:clamp(1.75rem,1.2rem + 1.6vw,2.35rem);letter-spacing:-.012em;margin:0 0 1.2rem;text-wrap:balance}
+.text h1:not(:first-of-type){margin-top:3.2rem;padding-top:1rem;border-top:3px double var(--ink);font-size:1.6rem}
+.text>.pdf-hinweis{margin:-.4rem 0 1.6rem;font:500 .875rem/1.4 var(--sans)}
+.text h2{font:700 1.4rem/1.25 var(--serif);margin:2.8rem 0 .8rem;padding-top:.55rem;border-top:1px solid var(--ink);text-wrap:balance}
+.text h3{font:700 1.1rem/1.3 var(--serif);margin:2rem 0 .5rem}
+.text h4{font:600 .95rem var(--sans);margin:1.4rem 0 .4rem}
+.text p,.text ul,.text ol{margin:0 0 .8rem}.text li{margin:.15rem 0}.text li>p{margin:.2rem 0}
+.text strong{font-weight:700}
+blockquote{margin:1.3rem 0;padding:.75rem 0 .7rem;border-top:2px solid var(--ink);border-bottom:1px solid var(--rule)}
+blockquote p{margin:.3rem 0}blockquote>:first-child{margin-top:0}blockquote>:last-child{margin-bottom:0}
+blockquote.empf{position:relative;background:none;padding:.85rem 0 .8rem;border-top:1px solid var(--ink);border-bottom:1px solid var(--rule)}
+blockquote.empf+blockquote.empf{border-top:0;margin-top:-1.2rem}
+.empf-kopf{position:relative}.empf .empf-kopf:not(:first-child){margin-top:1.1rem;padding-top:.8rem;border-top:1px solid var(--rule)}
+.rn{position:absolute;left:calc(-1 * var(--rn));top:.12rem;width:calc(var(--rn) - .9rem);text-align:right;font:700 .875rem/1.2 var(--sans);color:var(--ink);text-decoration:none;font-variant-numeric:tabular-nums}
+.rn:hover{text-decoration:underline}.empf .empf-kopf:not(:first-child) .rn{top:.92rem}
+.breit{overflow-x:auto;margin:1.1rem 0 1.3rem;scrollbar-width:thin;scrollbar-color:var(--rule) transparent}
+table{border-collapse:collapse;width:100%;font:.84rem/1.42 var(--sans);font-variant-numeric:tabular-nums}
+th,td{padding:.42rem .6rem;text-align:left;vertical-align:top;border-bottom:1px solid var(--rule2)}
+thead th{border-bottom:1.5px solid var(--ink);border-top:1.5px solid var(--ink);font-weight:600;background:none}
+tbody tr:last-child td{border-bottom:1px solid var(--ink)}
+code{font:.86em/1.4 ui-monospace,"Cascadia Mono",Consolas,monospace}
+pre{border-top:1px solid var(--ink);border-bottom:1px solid var(--rule);padding:.8rem 0;overflow-x:auto;font-size:.82rem;line-height:1.4}pre code{background:none;padding:0}
+hr{border:0;border-top:1px solid var(--rule);margin:2rem 0}
+/* Fuß */
+.fuss{border-top:1px solid var(--ink);font:.8125rem/1.55 var(--sans);color:var(--ink2)}
+.fuss-in{max-width:76rem;margin:auto;padding:1.2rem 1.25rem 2.5rem;display:flex;flex-wrap:wrap;gap:.4rem 2rem;justify-content:space-between}
+.fuss a{color:var(--ink2)}.fuss p{margin:0}
+/* Startseite und Übersicht */
+.titelblatt{padding:1rem 0 2rem;border-bottom:3px double var(--ink);margin-bottom:2.4rem}
+.titelblatt h1{font:700 4rem/1 var(--serif);font-size:clamp(2.6rem,1.6rem + 4vw,4.4rem);letter-spacing:-.025em;margin:0 0 .9rem}
+.titelblatt .untertitel{font:400 clamp(1.2rem,1rem + .8vw,1.55rem)/1.3 var(--serif);margin:0 0 1.1rem;max-width:34ch;text-wrap:balance}
+.titelblatt .status{font:500 .875rem/1.5 var(--sans);color:var(--ink2);margin:0}
+.register{list-style:none;margin:0 0 2.6rem;padding:0;border-top:1px solid var(--ink);max-width:52rem}
+.register li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.3rem 2rem;align-items:baseline;padding:1rem 0 1.05rem;border-bottom:1px solid var(--rule)}
+.register h3{font:700 1.2rem/1.2 var(--serif);margin:0}.register h3 a{color:var(--ink);text-decoration:none}.register h3 a:hover{text-decoration:underline}
+.register .beschr{grid-column:1;margin:.2rem 0 0;color:var(--ink2)}
+.register .wege{grid-column:2;grid-row:1/3;display:flex;gap:1.1rem;font:600 .875rem/1.3 var(--sans);white-space:nowrap;align-self:center}
+.register .wege a{padding:.45rem 0}
+.register .wege small{font-weight:400;color:var(--ink2)}
+.zweispaltig{display:grid;grid-template-columns:minmax(0,var(--measure)) minmax(0,1fr);gap:0 3.5rem}
+.kernsaetze ol{padding-left:1.3rem;margin:0}.kernsaetze li{margin:0 0 .7rem}
+.verzeichnis h3{font:italic 400 1.05rem var(--serif);color:var(--ink2);margin:1.6rem 0 .35rem}
+.verzeichnis ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule)}
+.verzeichnis li{padding:.5rem 0;border-bottom:1px solid var(--rule2)}
+.verzeichnis li a{font-weight:700}.verzeichnis li span{display:block;font-size:.875rem;color:var(--ink2)}
+.abschnitt-titel{font:700 1.6rem/1.2 var(--serif);margin:0 0 1rem;padding-top:.55rem;border-top:1px solid var(--ink)}.titelblatt+.abschnitt-titel{border-top:0;padding-top:0}
+.hinweis{font:.9375rem/1.5 var(--serif);color:var(--ink2)}
+@media (max-width:68rem){.mit-toc{display:block}.toc{display:none}
+.toc-mobil{display:block;margin:0 0 1.6rem;border-top:1px solid var(--ink);border-bottom:1px solid var(--rule);font:.875rem/1.4 var(--sans)}
+.toc-mobil summary{cursor:pointer;padding:.7rem 0;font-weight:600;list-style:none;display:flex;align-items:center;gap:.6rem}.toc-mobil summary::-webkit-details-marker{display:none}.toc-mobil summary::before{content:"";width:.45rem;height:.45rem;border-right:1.5px solid var(--ink);border-bottom:1.5px solid var(--ink);transform:rotate(-45deg);transition:transform .15s ease-out}.toc-mobil[open] summary::before{transform:rotate(45deg)}
+.toc-mobil ol{list-style:none;margin:0 0 .8rem;padding:0}.toc-mobil ol ol{padding-left:1rem}.toc-mobil a{display:block;padding:.3rem 0;color:var(--ink2)}
+.zweispaltig{display:block}}
+@media (max-width:44rem){.kopf{position:static}.text{display:block}.rn{position:static;display:inline-block;width:auto;margin:0 .5rem .2rem 0;padding:.05rem .4rem;border:1px solid var(--ink);font-size:.8rem}
+.register li{grid-template-columns:1fr}.register .wege{grid-column:1;grid-row:auto;margin-top:.5rem;flex-wrap:wrap}
+.seite{padding-top:1.4rem}.marke span{display:block;margin:.15rem 0 0}}
+/* Kurzfassungen: serifenlos, für den Druck auf je zwei Seiten abgestimmt */
+body.kitteltasche,body.patienteninfo{font-family:var(--sans)}
+body.kitteltasche .text h1,body.kitteltasche .text h2,body.kitteltasche .text h3,body.patienteninfo .text h1,body.patienteninfo .text h2,body.patienteninfo .text h3{font-family:var(--sans)}
+@media print{.kopf,.fuss,.toc,.toc-mobil,.skip,.pdf-hinweis{display:none!important}
+body{background:var(--paper);color:var(--ink);font-size:10.5pt}.seite{max-width:none;padding:0}.mit-toc{display:block}
+.text{display:block}.rn{position:static;display:inline;margin-right:.4em;font-size:inherit;color:var(--ink)}
+.breit{overflow:visible}table{font-size:9pt}blockquote{background:none}a{color:var(--ink);text-decoration:none}
+h2{break-after:avoid}tr,blockquote{break-inside:avoid}pre{font-size:7.5pt;white-space:pre}
+body.kitteltasche{font-size:7.1pt;line-height:1.22}body.kitteltasche table{font-size:6.8pt;margin:.25rem 0}body.kitteltasche td,body.kitteltasche th{padding:1px 3px}body.kitteltasche .text h1{font-size:12pt;margin:0}body.kitteltasche .text h2{font-size:9.5pt;margin:.5rem 0 .2rem;padding-top:.15rem}body.kitteltasche p,body.kitteltasche ol,body.kitteltasche ul{margin:.2rem 0}body.kitteltasche .breit{margin:.25rem 0}
+body.patienteninfo{font-size:9.4pt;line-height:1.35}body.patienteninfo .text h1{font-size:15pt;margin:0 0 .3rem}body.patienteninfo .text h2{font-size:11.5pt;margin:.7rem 0 .2rem;padding-top:.15rem}body.patienteninfo table{font-size:8.8pt}body.patienteninfo td{padding:3px 5px}body.patienteninfo p,body.patienteninfo ul{margin:.25rem 0}body.patienteninfo .breit{margin:.3rem 0}}
+@media print{body.kitteltasche .text h2,body.patienteninfo .text h2{border-top:0;padding-top:0}body.kitteltasche th,body.patienteninfo th{padding:2px 4px}body.patienteninfo th{padding:3px 5px}body.kitteltasche thead th,body.patienteninfo thead th{border-width:1px}body.kitteltasche blockquote,body.patienteninfo blockquote{padding:.3rem .55rem;margin:.35rem 0}body.patienteninfo .text h1{margin-bottom:.2rem}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@page{margin:11mm}
+</style></head><body class="report"><a class="skip" href="#inhalt">Zum Inhalt springen</a><header class="kopf"><div class="kopf-in"><a class="marke" href="index.html">Vitamin D<span>Leitlinie · Fassung 1.0</span></a><nav class="hauptnav" aria-label="Hauptnavigation"><a href="leitlinie.html">Leitlinie</a><a href="kitteltasche.html">Kitteltasche</a><a href="patienteninfo.html">Patienteninformation</a><a href="literatur.html">Literatur</a><a href="methodik.html" aria-current=page>Methodik und Evidenz</a></nav></div></header><div class="seite mit-toc"><nav class="toc" aria-label="Inhalt dieser Seite"><h2>Inhalt</h2><ol><li><a href="#0-zielklasse-und-verfahren-v07">0 Zielklasse und Verfahren (v0.7)</a></li><li><a href="#1-schlusselfragen-pico-und-endpunktpriorisierung">1 Schlüsselfragen (PICO) und Endpunktpriorisierung</a></li><li><a href="#2-vorgehen">2 Vorgehen</a></li><li><a href="#3-fluss-prisma-f1f4">3 Fluss (PRISMA), F1–F4</a></li><li><a href="#3a-erweiterung-f5-indikationsgruppen-v03">3a Erweiterung F5: Indikationsgruppen (v0.3)</a></li><li><a href="#3b-erganzende-gezielte-recherchen-v05-coi-register-v06">3b Ergänzende gezielte Recherchen (v0.5; COI-Register v0.6)</a></li><li><a href="#3c-anschluss-der-evidenz-teil-b-f5-stand-03122026">3c Anschluss der Evidenz Teil B (F5), Stand 03.12.2026</a></li><li><a href="#4-umgang-mit-interessenkonflikten">4 Umgang mit Interessenkonflikten</a></li><li><a href="#5-was-zur-freigabe-noch-fehlt-nach-gutachten-v06-abschnitt-e">5 Was zur Freigabe noch fehlt (nach Gutachten v0.6, Abschnitt e)</a><ol><li><a href="#51-formale-freigabehindernisse-awmf-regelwerk">5.1 Formale Freigabehindernisse (AWMF-Regelwerk)</a></li><li><a href="#52-evidenz-mindestanforderung-vor-verabschiedung">5.2 Evidenz – Mindestanforderung vor Verabschiedung</a></li><li><a href="#53-nachrangig-nach-der-erstveroffentlichung-moglich">5.3 Nachrangig, nach der Erstveröffentlichung möglich</a></li></ol></li><li><a href="#6-gultigkeit-und-aktualisierung">6 Gültigkeit und Aktualisierung</a></li><li><a href="#7-verantwortlichkeiten-und-finanzierung">7 Verantwortlichkeiten und Finanzierung</a></li><li><a href="#8-umgang-mit-ki-unterstutzung">8 Umgang mit KI-Unterstützung</a></li></ol></nav><main id="inhalt" class="text"><details class="toc-mobil"><summary>Inhalt dieser Seite</summary><ol><li><a href="#0-zielklasse-und-verfahren-v07">0 Zielklasse und Verfahren (v0.7)</a></li><li><a href="#1-schlusselfragen-pico-und-endpunktpriorisierung">1 Schlüsselfragen (PICO) und Endpunktpriorisierung</a></li><li><a href="#2-vorgehen">2 Vorgehen</a></li><li><a href="#3-fluss-prisma-f1f4">3 Fluss (PRISMA), F1–F4</a></li><li><a href="#3a-erweiterung-f5-indikationsgruppen-v03">3a Erweiterung F5: Indikationsgruppen (v0.3)</a></li><li><a href="#3b-erganzende-gezielte-recherchen-v05-coi-register-v06">3b Ergänzende gezielte Recherchen (v0.5; COI-Register v0.6)</a></li><li><a href="#3c-anschluss-der-evidenz-teil-b-f5-stand-03122026">3c Anschluss der Evidenz Teil B (F5), Stand 03.12.2026</a></li><li><a href="#4-umgang-mit-interessenkonflikten">4 Umgang mit Interessenkonflikten</a></li><li><a href="#5-was-zur-freigabe-noch-fehlt-nach-gutachten-v06-abschnitt-e">5 Was zur Freigabe noch fehlt (nach Gutachten v0.6, Abschnitt e)</a><ol><li><a href="#51-formale-freigabehindernisse-awmf-regelwerk">5.1 Formale Freigabehindernisse (AWMF-Regelwerk)</a></li><li><a href="#52-evidenz-mindestanforderung-vor-verabschiedung">5.2 Evidenz – Mindestanforderung vor Verabschiedung</a></li><li><a href="#53-nachrangig-nach-der-erstveroffentlichung-moglich">5.3 Nachrangig, nach der Erstveröffentlichung möglich</a></li></ol></li><li><a href="#6-gultigkeit-und-aktualisierung">6 Gültigkeit und Aktualisierung</a></li><li><a href="#7-verantwortlichkeiten-und-finanzierung">7 Verantwortlichkeiten und Finanzierung</a></li><li><a href="#8-umgang-mit-ki-unterstutzung">8 Umgang mit KI-Unterstützung</a></li></ol></details><h1 id="leitlinienreport-methodenreport-fassung-10">Leitlinienreport (Methodenreport) – Fassung 1.0</h1>
+<p><em>Stand 03.12.2026. Gehört zu Leitlinie (Fassung 1.0, eingefroren am 03.12.2026). Änderungen: Versionsgeschichte v0.2–1.0, Qualitätskontrolle 1.0.</em></p>
+<h2 id="0-zielklasse-und-verfahren-v07">0 Zielklasse und Verfahren (v0.7)</h2>
+<p><strong>Entscheidung der Herausgebenden:</strong> Die <strong>gesamte Leitlinie folgt einer einheitlichen Methodik</strong> (systematische Recherche, evidenzbasierte Graduierung). Die S2e-Stufe war dabei ein Hilfskonstrukt für den Prozess; formell ist keine S2e-Leitlinie erreicht (nicht verabschiedet, nicht AWMF-registriert, keine mandatierte Leitliniengruppe). Teil B (Kap. 9, hausärztliche Versorgung bei Indikationsgruppen) bleibt Bestandteil, weil Hausärzte eine fehlende fachärztliche Erreichbarkeit überbrücken müssen.</p>
+<p>Daraus folgt:</p>
+<ul>
+<li>Es gibt <strong>keinen Expertenkonsens (EK)</strong> als Begründung und kein Konsensverfahren. Die Leitliniengruppe verabschiedet das Dokument.</li>
+<li>Jede Empfehlung ist aus der systematisch recherchierten Evidenz und einer dokumentierten EtD-Abwägung graduiert. Starke Empfehlungen bei niedriger Evidenzsicherheit gibt es nur in GRADE-Ausnahmesituationen, ausdrücklich begründet (E1, E8, E11a, E14, E17, E18, E20a, E29, E33, E34, E38).</li>
+<li><strong>Fremdbewertungen</strong> (andere Leitlinien, Fachgesellschaften, Behörden) werden nicht ungeprüft übernommen. Sie sind nicht selten fehlerhaft oder nicht vollständig durch Primärliteratur gedeckt. Grad und Evidenzsicherheit beruhen auf der geprüften Primärliteratur; Fremdbewertungen stehen nur nachrichtlich unter „Deutsche Referenzen“ bzw. „Nachrichtlich“.</li>
+<li><strong>Referenzwerte</strong> (EFSA-UL, Zufuhrwerte von DGE, EFSA und IOM, Schwellen nach IOM) werden als regulatorische Bezugsgrößen verwendet und als solche gekennzeichnet. Sie begründen keinen Empfehlungsgrad und keine Mehrbehandlung.</li>
+<li>Wo die Evidenz keine Empfehlung trägt, steht ein <strong>Statement</strong> oder <strong>Hinweis</strong> ohne Grad (E13, E15, E30, Tab. 9.1).</li>
+<li><strong>Default-Regel Teil B:</strong> Ohne belegten Endpunktnutzen gilt die eingriffsärmste Option, mit <strong>Titrationslogik statt Kalendermonitoring</strong>. Jede Teil-B-Empfehlung nennt in der Evidenzzeile, was belegt ist, was nicht belegt ist und warum diese Intensität gewählt wurde.</li>
+<li>Die <strong>F5-Recherche</strong> hat dasselbe methodische Niveau wie Teil A (offene Punkte 1, 2).</li>
+</ul>
+<p><strong>Umgraduierung der früheren EK-Empfehlungen (Gutachten v0.6, Nachtrag g):</strong></p>
+<div class="breit" tabindex="0" role="region" aria-label="Tabelle">
+<table>
+<thead>
+<tr>
+<th>Empfehlung</th>
+<th>v0.6</th>
+<th>v0.7</th>
+<th>Weg</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>E15</td>
+<td>A, EK</td>
+<td>Statement</td>
+<td>(c)</td>
+</tr>
+<tr>
+<td>E17</td>
+<td>A, EK</td>
+<td>A (EtD: Schaden aktiver Analoga)</td>
+<td>(a)</td>
+</tr>
+<tr>
+<td>E18</td>
+<td>A, EK</td>
+<td>A (EtD: kein Nutzen, Schadenssignale)</td>
+<td>(a)</td>
+</tr>
+<tr>
+<td>E19</td>
+<td>A, EK</td>
+<td>0 (kann; keine OP-Verschiebung)</td>
+<td>(b)</td>
+</tr>
+<tr>
+<td>E20a / E20b</td>
+<td>A EtD / B</td>
+<td>A EtD / B (Titration bis ≥ 50, Reduktion &gt; 125)</td>
+<td>(a)</td>
+</tr>
+<tr>
+<td>E21</td>
+<td>B, EK (jährlich alles)</td>
+<td>B: jährlich Ca, PTH, AP; 25(OH)D nach Titration</td>
+<td>(a) mit Default-Regel</td>
+</tr>
+<tr>
+<td>E22, E23, E25, E28</td>
+<td>B, EK</td>
+<td>0 (kann), Titrationslogik</td>
+<td>(b)</td>
+</tr>
+<tr>
+<td>E26</td>
+<td>B</td>
+<td>B (Testkriterium I, kein Zielwert &gt; 75); seit 03.12.2026 <strong>0</strong></td>
+<td>(a)</td>
+</tr>
+<tr>
+<td>E29</td>
+<td>A</td>
+<td>A, nur bei bestätigter Hypokalzämie (EtD)</td>
+<td>(a)</td>
+</tr>
+<tr>
+<td>E30</td>
+<td>B, Ziel ≥ 50, jährlich</td>
+<td>B, Mangel &lt; 30 ausgleichen, kein Zielwert</td>
+<td>(a)</td>
+</tr>
+<tr>
+<td>E33a / E33b</td>
+<td>A / B, EK</td>
+<td>E33 A; 2-Wochen-Regel und Testung als Hinweis</td>
+<td>(a) + (c)</td>
+</tr>
+<tr>
+<td>E36</td>
+<td>B, EK</td>
+<td>0 (kann)</td>
+<td>(b)</td>
+</tr>
+<tr>
+<td>E37</td>
+<td>A, EK</td>
+<td>0 (kann), begrenzt auf Sarkoidose/aktive granulomatöse Erkrankungen, Spontanurin</td>
+<td>(b)</td>
+</tr>
+<tr>
+<td>E38</td>
+<td>B, EK</td>
+<td>A (EtD: Schadensvermeidung)</td>
+<td>(a)</td>
+</tr>
+<tr>
+<td>E39</td>
+<td>B, EK</td>
+<td>E39a 0 (Erwachsene), E39b B (Kinder)</td>
+<td>(b) bzw. (a)</td>
+</tr>
+<tr>
+<td>E41</td>
+<td>0, EK</td>
+<td>0 (seit 03.12.2026 in Richtung Verzicht)</td>
+<td>(b)</td>
+</tr>
+<tr>
+<td>Tab. 9.1</td>
+<td>EK</td>
+<td>Hinweis ohne Grad; Hyperkalzämie-Notfall erst &gt; 3,5 mmol/l oder bei Symptomen</td>
+<td>(c)</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Prüfung Teil B auf Fremdbewertungen (03.12.2026):</strong> Wo eine Begründung nur auf einer anderen Leitlinie beruhte, wurde sie durch Primärliteratur ersetzt oder als „nachrichtlich“ gekennzeichnet: E20a (Calciumcitrat), E20b (≥ 3.000 IE gestrichen), E21 (Trimenon-Kontrollen → einmal zu Beginn), E26 (KDIGO-Rhythmus → Titrationslogik), E29, E33, E34, E40 (Cochrane 10796394 gezielt ergänzt). Ebenso geprüft: Positivliste Tab. 7.0. Jeder Punkt ist jetzt mit Primärstudien belegt oder an eine Teil-B-Empfehlung gebunden. Gestrichen wurde „Frakturen unter Osteoporosetherapie“ (nur DVO). E14 stützt die Aussage „kein Test-and-treat-RCT“ auf die systematischen Reviews und die eigene Recherche statt auf die ES2024-Empfehlung.</p>
+<p><strong>Prüfung Tab. 7.0b und Kap. 10 (03.12.2026):</strong> Die Negativliste ist mit Primärbelegen ergänzt; sie braucht keinen eigenen Nutzenbeleg, weil E14 gilt. Kap. 10 stellt klar, dass Übereinstimmung kein Beleg ist. Abweichungen von ES2024 R6 und R8 sind jetzt als solche markiert (vorher nur ✔ mit DGE), Teil-B-Abweichungen (KDIGO, ESE, ECTS, ASMBS) ergänzt.</p>
+<p><strong>Prüfung Teil A auf Fremdbewertungen (03.12.2026):</strong> E1 stützt sich jetzt auf ein RCT (38726565), eine Dosis-Meta-Regression (38685317) und die UK-Surveillance statt auf „weltweit konsentierte Praxis“. Nachrichtlich gekennzeichnet: Dosisherkunft in E3b und E5 (DGE/EFSA), BfR/DVO in E6, ES2024 R6 in E7, DVO zu Calcium, ES2024 R11 und BfR in E8, S3 Hautkrebs in E13, die Schwellen 50 und 125 nmol/l in Tab. 7.1. Die Behandlungsdosis bei &lt; 30 nmol/l ist mit Primärdaten begründet statt mit „DVO, ES2024, Konsens“. E16 hat eine Evidenzzeile. Kein Grad geändert.</p>
+<p><strong>Umgraduierung nach Volltext- und Fremdbewertungsprüfung (03.12.2026):</strong> E20b von B auf 0 (Startdosis nur durch eine abgewertete Metaanalyse mit hohem COI gestützt, 37665480); E30 von B zu Statement (keine Primärstudie zur Gruppe); E39b von B auf 0 (kein Nutzenbeleg, wie E39a); E40 von A auf B (Nutzen nur an der Knochendichte, Cochrane 10796394). E9b (Schwangere mit Risikoprofil) von B auf 0.</p>
+<p><strong>Umgraduierung nach der formalen RoB-Bewertung (03.12.2026):</strong> E26 von B auf 0. Die tragende Metaanalyse 42293210 (AMSTAR-2 kritisch niedrig) berücksichtigt das Verzerrungsrisiko der eingeschlossenen RCTs nicht; der PTH-Befund ist damit ⊕◯◯◯ (Surrogat). E26 folgt jetzt wie E22, E23 und E28 der Default-Regel (Entscheidung der Herausgebenden).</p>
+<p><strong>Änderungen nach der EtD-Prüfung (03.12.2026):</strong> E27 widersprach E17 (gleiche Evidenz, A bzw. B für die Mangelbehandlung). E27 regelt jetzt nur noch den routinemäßigen Einsatz aktiver Analoga nach Nierentransplantation (B), belegt mit 40089990, 40993781 (Volltext: 12 von 14 RCTs mit aktiven Analoga) und der gezielt ergänzten Paricalcitol-Metaanalyse 42749567; der Cochrane-Review 31637698 ist als Beleg für fehlenden Endpunktnutzen ergänzt. Die Mangelbehandlung regelt allein E17 (A). E41 bleibt 0, aber in Richtung Verzicht (einzige Wirksamkeitsstudie ohne BMD-Nutzen, 39576658). Der Cochrane-Review 39077939 belegt nach Ausschluss nicht vertrauenswürdiger Studien keinen Nutzen für Präeklampsie oder Gestationsdiabetes (Begründung unter E9b).</p>
+<p>Die EtD-Tabellen je Empfehlung (Nutzen, Schaden, Evidenzsicherheit, Werte, Ressourcen, Umsetzbarkeit, COI, Abwägung) liegen als Entwurf vor: EtD-Tabellen und Evidenzprofile (03.12.2026). Sie sind von der Leitliniengruppe zu prüfen und mit den Empfehlungen zu verabschieden (offener Punkt 6).</p>
+<h2 id="1-schlusselfragen-pico-und-endpunktpriorisierung">1 Schlüsselfragen (PICO) und Endpunktpriorisierung</h2>
+<div class="breit" tabindex="0" role="region" aria-label="Tabelle">
+<table>
+<thead>
+<tr>
+<th>Nr.</th>
+<th>Population</th>
+<th>Intervention / Vergleich</th>
+<th>Kritische Endpunkte</th>
+<th>Wichtige Endpunkte</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>F1</td>
+<td>Säuglinge, Kinder, Jugendliche, Erwachsene &lt; 75, ≥ 75 / Pflegeheim, Schwangere, Prädiabetes, Risikoprofil</td>
+<td>Vitamin D3 empirisch vs. keine Gabe</td>
+<td>Rachitis, Frakturen, Stürze (Pflegeheim), Mortalität, Präeklampsie, Diabetesinzidenz</td>
+<td>Atemwegsinfekte, KV-Ereignisse, Krebs, Geburtsgewicht, Hyperkalzämie</td>
+</tr>
+<tr>
+<td>F2</td>
+<td>wie F1, wenn indiziert</td>
+<td>täglich vs. intermittierend; Dosisstufen; D3 vs. D2 vs. Calcifediol</td>
+<td>Stürze, Frakturen, Hyperkalzämie, Nierensteine</td>
+<td>25(OH)D (<strong>Surrogat, nicht entscheidungstragend</strong>)</td>
+</tr>
+<tr>
+<td>F3</td>
+<td>Personen ohne etablierte Indikation</td>
+<td>25(OH)D-Test (test-and-treat) vs. empirische Gabe vs. nichts</td>
+<td>dieselben wie F1</td>
+<td>Ressourcenverbrauch, Fehlklassifikation, Folgediagnostik</td>
+</tr>
+<tr>
+<td>F4</td>
+<td>alle</td>
+<td>Hochdosis, Bolus</td>
+<td>Stürze, Frakturen, Hyperkalzämie, Toxizität</td>
+<td>Nephrolithiasis</td>
+</tr>
+<tr>
+<td>F5</td>
+<td>Indikationsgruppen (Kap. 9)</td>
+<td>Testung/Monitoring/Supplementierung vs. keine</td>
+<td>Osteomalazie/Rachitis, Hypokalzämie, Frakturen, Hyperkalzämie</td>
+<td>25(OH)D, PTH (Surrogat)</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2 id="2-vorgehen">2 Vorgehen</h2>
+<div class="breit" tabindex="0" role="region" aria-label="Tabelle">
+<table>
+<thead>
+<tr>
+<th>Schritt</th>
+<th>Umsetzung</th>
+<th>Dokument</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Quellleitlinie</td>
+<td>ES2024 (Demay et al., PMID 38828931), Volltext indiziert</td>
+<td><code>../01-endocrine-society-2024/</code></td>
+</tr>
+<tr>
+<td>Stichtag</td>
+<td>Ende der ES2024-Evidenzsuche: Dezember 2023 → Recherche ab <strong>01.12.2023</strong> bis <strong>26.10.2026</strong></td>
+<td></td>
+</tr>
+<tr>
+<td>Datenbank</td>
+<td>PubMed/MEDLINE über NCBI E-Utilities (reproduzierbar)</td>
+<td></td>
+</tr>
+<tr>
+<td>Suchblöcke F1–F4</td>
+<td>A SR/MA Supplementierung · B RCT · C Testung/Screening/Ökonomie · D Sicherheit/Hochdosis · E Leitlinien</td>
+<td><code>suchanfragen.json</code></td>
+</tr>
+<tr>
+<td>Stufe 1</td>
+<td>Ausschluss unterhalb Beobachtungsstudie und Formalia; Datensätze mit „Design unklar“ <strong>manuell nachgesichtet</strong> (v0.4)</td>
+<td></td>
+</tr>
+<tr>
+<td>Stufe 2</td>
+<td>Titel- und Abstract-Sichtung gegen F1–F4; Ausschlusscodes E1–E7</td>
+<td>, <code>screening_ergebnis.jsonl</code></td>
+</tr>
+<tr>
+<td>COI</td>
+<td>vollständige Originaltexte (PubMed, PMC, Verlagsseiten), Einstufung und richtungsabhängige Würdigung</td>
+<td>, <code>coi_wuerdigung.json</code></td>
+</tr>
+<tr>
+<td>Synthese</td>
+<td>narrativ je Frage, GRADE-orientiert, <strong>auf Abstractniveau</strong> (gekennzeichnet)</td>
+<td></td>
+</tr>
+<tr>
+<td>Empfehlungen</td>
+<td>AWMF-Graduierung A/B/0; Ressourcen- und Sicherheitsprinzip als expliziter EtD-Faktor</td>
+<td>Leitlinie</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2 id="3-fluss-prisma-f1f4">3 Fluss (PRISMA), F1–F4</h2>
+<pre><code>Treffer je Block: A 643 · B 540 · C 211 · D 192 · E 55  (Σ 1.641)
+            │  Duplikate entfernt
+            ▼
+Eindeutige Datensätze: 1.389
+            │  Stufe 1: −113
+            │    Formalia/Publikationstyp (Brief, Erratum, Protokoll, Preprint, Retraktion …)  60
+            │    narrativer Review / kein Abstract                                          12
+            │    „Design unklar“ – manuell gesichtet und bestätigt                          41  (7 von 48 zurückgeholt)
+            ▼
+Gesichtet (Titel/Abstract): 1.276
+            │  Stufe 2: −1.129
+            │    E1 Therapie-/Krankheitspopulation  558   (Regel + manuelle Prüfung; 6 zurückgeholt)
+            │    E3 nur Surrogat, kein Dosisbezug    338   (heuristisch codiert)
+            │    E2 nur Assoziation/Prävalenz        120   (heuristisch codiert)
+            │    E4 Kombiintervention/anderes Thema  101   (heuristisch codiert)
+            │    E5 aktive Analoga                    10
+            │    E6 Quelle #1 selbst                   2
+            ▼
+Eingeschlossen: 147 (davon 16 Leitlinie/Konsens nur als Kontext)
+</code></pre>
+<p><em>Hinweis:</em> Die Einschlussentscheidungen erfolgten manuell durch eine Person (KI-gestützt). Die Codes E2–E4 sind heuristisch vergeben. <strong>Offen:</strong> Doppelscreening einer Zufallsstichprobe (≥ 20 % der Stufe-2-Ausschlüsse) mit Kappa (Punkt 1).</p>
+<h2 id="3a-erweiterung-f5-indikationsgruppen-v03">3a Erweiterung F5: Indikationsgruppen (v0.3)</h2>
+<div class="breit" tabindex="0" role="region" aria-label="Tabelle">
+<table>
+<thead>
+<tr>
+<th>Schritt</th>
+<th>Umsetzung</th>
+<th>Dokument</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Suchblöcke</td>
+<td>I1 Malabsorption/Bariatrie/Mukoviszidose · I2 CED/Zöliakie · I3 CKD/Dialyse/NTx/nephrotisches Syndrom · I4 Leber · I5 Parathyreoidea/Hypokalzämie · I6 Rachitis/Osteomalazie · I7 granulomatöse Erkrankungen · I8 Medikamente; Designfilter SR/MA/RCT/Kohorte/Leitlinie</td>
+<td></td>
+</tr>
+<tr>
+<td>Treffer</td>
+<td>I1 144 · I2 70 · I3 169 · I4 33 · I5 235 · I6 91 · I7 17 · I8 114 → <strong>738 eindeutig</strong></td>
+<td><code>treffer_indikationen_roh.jsonl</code></td>
+</tr>
+<tr>
+<td>Stufe 1</td>
+<td>−136 (u. a. 111 „Design unklar“, am 03.12.2026 per KI nachgesichtet: 16 relevant, keine Neuaufnahme) → 602</td>
+<td><code>screening_indikationen.jsonl.gz</code></td>
+</tr>
+<tr>
+<td>Stufe 2</td>
+<td>Titel-Sichtung aller 602 → <strong>115 im Kernset</strong></td>
+<td><code>screening_entscheidungen_indikationen.json</code></td>
+</tr>
+<tr>
+<td>COI</td>
+<td>hoch 6 · moderat 15 · gering 12 · keine 56 · unklar 26</td>
+<td></td>
+</tr>
+<tr>
+<td>Synthese</td>
+<td>je Gruppe I1–I8</td>
+<td></td>
+</tr>
+<tr>
+<td>Empfehlungen</td>
+<td>E17–E41 (Kap. 9), graduiert nach Evidenz und EtD (Umgraduierung siehe Kap. 0)</td>
+<td>Leitlinie</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2 id="3b-erganzende-gezielte-recherchen-v05-coi-register-v06">3b Ergänzende gezielte Recherchen (v0.5; COI-Register v0.6)</h2>
+<div class="breit" tabindex="0" role="region" aria-label="Tabelle">
+<table>
+<thead>
+<tr>
+<th>Analyse</th>
+<th>Fragestellung</th>
+<th>Umfang</th>
+<th>Dokument</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Risikogruppen</td>
+<td>Sind Risikogruppen evidenzbasiert? Getrennt nach (a) Spiegel, (b) Mangelerkrankung, (c) Endpunktnutzen</td>
+<td>17 Gruppen, ~30 verifizierte PMIDs, COI aus PubMed</td>
+<td></td>
+</tr>
+<tr>
+<td>Testindikation</td>
+<td>Wann ändert ein 25(OH)D-Test das Management?</td>
+<td>12 Suchanfragen 2010–10/2026, 580 Treffer, 55 Abstracts, 40 Situationen</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Beide Recherchen sind <strong>gezielt, nicht systematisch</strong>: einfaches Screening, nicht im PRISMA-Fluss. Ihre Ergebnisse sind als Begründung ausgewiesen.</p>
+<ul>
+<li><strong>Suchstrategie Risikogruppen:</strong> Die Abfragen wurden in der Analyse-Session nicht archiviert (Re-Review N-M6). Dokumentiert sind die 27 tragenden PMIDs (, Gruppe R-RISIKO). Eine reproduzierbare Nachrecherche ist offener Punkt 13.</li>
+<li><strong>Suchstrategie Testindikation:</strong> .</li>
+<li><strong>COI (v0.6):</strong> 67 tragende PMIDs aus beiden Analysen sind erfasst in  (Stand 03.12.2026, inzwischen 71 Einträge: hoch 4, moderat 2, gering 10, keine 28, unklar 27). 24256378 (Patent-COI) trägt keine Bewertung mehr; 31949032 wurde abgewertet.</li>
+</ul>
+<h2 id="3c-anschluss-der-evidenz-teil-b-f5-stand-03122026">3c Anschluss der Evidenz Teil B (F5), Stand 03.12.2026</h2>
+<p>Die F5-Recherche beginnt am 01.12.2023, dem Stichtag von ES2024. ES2024 deckt die Indikationsgruppen aber nicht ab; eine Ausgangsleitlinie, an die F5 anschließt, gibt es deshalb nicht (Fremdbewertungen tragen ohnehin keinen Grad, Kap. 0). Die Zeit vor dem Stichtag wird über systematische Reviews erschlossen, die selbst ab Datenbankbeginn suchen. Die Tabelle zeigt je Suchblock die tragenden Reviews mit ihrem Suchzeitraum, die verbleibende Lücke und ob ein Grad an ihr hängt. Suchzeiträume aus Abstract bzw. PMC-Volltext.</p>
+<div class="breit" tabindex="0" role="region" aria-label="Tabelle">
+<table>
+<thead>
+<tr>
+<th>Block</th>
+<th>Empfehlungen</th>
+<th>Tragende Reviews (Suchende)</th>
+<th>Lücke vor 12/2023</th>
+<th>Überlappung</th>
+<th>Hängt ein Grad an der Lücke?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>I1 Malabsorption, Bariatrie, Mukoviszidose</td>
+<td>E19–E22</td>
+<td>37694730 (ab Beginn bis 02/2023), 37665480 (bis 02/2022), Cochrane 39351881 (bis 06/2023; Embase nur bis 2015), 38233891 (bis 03/2022)</td>
+<td>Dosisfrage 03/2022–11/2023, Mukoviszidose 04/2022–11/2023; Kohorten zum Monitoring (E21) vor 12/2023 nicht systematisch erfasst</td>
+<td>keine relevante (verschiedene Eingriffe bzw. Fragen)</td>
+<td>nein: ältere Kohorten liefern dieselbe Befundart (Mangelprävalenz); E20b ist bereits 0</td>
+</tr>
+<tr>
+<td>I2 CED, Zöliakie</td>
+<td>E23–E25</td>
+<td>39742127 (RCTs bis 03/2023), 36579768 (bis 01/2022), 38491474 (01/2000–07/2023), 39959924 (bis 03/2024), 40725540 (bis 04/2024)</td>
+<td>CED-RCTs 04/2023–11/2023</td>
+<td>39742127 und 36579768 teilen wahrscheinlich RCTs (verschiedene Endpunkte: Aktivität bzw. Rezidiv); 39959924 und 40725540 (Prävalenz)</td>
+<td>nein</td>
+</tr>
+<tr>
+<td>I3 CKD, Dialyse, NTx</td>
+<td>E17, E26, E27</td>
+<td>42293210 (bis 03/2025), Umbrella-Review 42528624 (bis 04/2026), 40993781 (ab Beginn bis 09/2023), 42749567 (bis 07/2026), Cochrane 31637698 (bis 05/2019); 42252089 (bis 01/2018, nur indirekt)</td>
+<td>keine für natives D3 bei Dialyse und für NTx; Hb-Frage nur bis 2018 (nicht tragend)</td>
+<td><strong>40993781, 42749567 und 31637698</strong> enthalten überwiegend dieselben Calcitriol-, Alfacalcidol- und Paricalcitol-RCTs; ihre Hyperkalzämie-Befunde sind keine unabhängige Bestätigung (in E17 und E27 vermerkt). 42528624 schließt Reviews ein, die sich mit 42293210 überschneiden können</td>
+<td>nein</td>
+</tr>
+<tr>
+<td>I4 Leber</td>
+<td>E28</td>
+<td>40644459 (46 RCTs, bis 07/2024)</td>
+<td>keine</td>
+<td>–</td>
+<td>nein</td>
+</tr>
+<tr>
+<td>I5 Nebenschilddrüse, Hypokalzämie, perioperativ</td>
+<td>E29, E31–E33</td>
+<td>41744130 (bis 01/2025), 41342520 (bis 12/2024), 42397982 (bis 05/2026)</td>
+<td>Kohorten zur Hypokalzämie unter Denosumab vor 12/2023 nicht systematisch gesucht (nur 31838550 gezielt); Hypoparathyreoidismus ohne Primärstudie (Statement E30)</td>
+<td>41744130 und 41342520: gleiche Population (Vorbehandlung bei pHPT), verschiedene Endpunkte</td>
+<td>nein: E33 stützt sich zusätzlich auf die verbindliche Fachinformation</td>
+</tr>
+<tr>
+<td>I6 Rachitis, Osteomalazie</td>
+<td>E34–E36</td>
+<td>41701309 (RCTs zur Behandlung, bis 04/2025)</td>
+<td>Diagnosestudien vor 12/2023 nur gezielt (33762518, 20724326)</td>
+<td>42693174 (2026) erschien nach dem Suchende von 41701309 und ergänzt es</td>
+<td>nein: E34 beruht auf Testkriterium I</td>
+</tr>
+<tr>
+<td>I7 Granulomatöse Erkrankungen</td>
+<td>E37, E38</td>
+<td>34581546 (Fallberichte, bis 12/2020; überwiegend Malignome, für Sarkoidose indirekt)</td>
+<td>sarkoidosespezifische Literatur vor 12/2023 nicht systematisch erfasst</td>
+<td>–</td>
+<td>nein: E37 ist 0, E38 beruht auf Schadensvermeidung</td>
+</tr>
+<tr>
+<td>I8 Arzneimittel</td>
+<td>E39–E41</td>
+<td>40530090 (Antiepileptika, Suchzeitraum im Abstract nicht angegeben), 39576658 (ART, bis 08/2022), 40040862 (ART, bis 12/2024), Cochrane 10796394 (Glukokortikoide, <strong>nur bis 1996</strong>)</td>
+<td><strong>Glukokortikoide 1996–11/2023</strong> (siehe unten); ART 09/2022–11/2023 durch 40040862 geschlossen</td>
+<td>39576658 und 40040862: verschiedene Fragen</td>
+<td>geprüft, nein (siehe unten)</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Gezielte Nachsuche Glukokortikoide (03.12.2026, PubMed):</strong> Gesucht wurden systematische Reviews und Netzwerkmetaanalysen zu Calcium und Vitamin D bei glukokortikoidinduzierter Osteoporose. Gefunden: 32572480 (NMA, 56 RCTs, Frakturen), 42565501 (NMA im Auftrag der ECTS, bis 12/2025, Knochendichte; mehrere Autoren mit Industriebeziehungen), 31218954 (Ostasien, Bisphosphonate vs. Vitamin D, bis 03/2019). Alle führen Calcium und Vitamin D als Vergleichsarm oder Basistherapie; keine liefert eine neuere placebokontrollierte Schätzung für Calcium plus D3 allein. 10796394 bleibt die einzige direkte Quelle für E40; der Grad (B, Nutzen nur an der Knochendichte) bleibt. 32572480 deutet für Alfacalcidol eine Wirkung auf nichtvertebrale Frakturen an; die Frakturprävention unter Glukokortikoiden ist Aufgabe der spezifischen Osteoporosetherapie (nachrichtlich DVO) und nicht Gegenstand von E40. Die drei Arbeiten tragen keine Empfehlung und sind deshalb nicht im COI-Register.</p>
+<p><strong>Grenzen:</strong> nur PubMed (CENTRAL und Embase: Punkt 10); Überlappungen sind aus den Studienlisten abgeleitet, soweit Volltexte vorlagen (40993781), sonst als wahrscheinlich gekennzeichnet.</p>
+<h2 id="4-umgang-mit-interessenkonflikten">4 Umgang mit Interessenkonflikten</h2>
+<ol>
+<li><strong>Erfassung:</strong> Der COI-Originaltext jeder eingeschlossenen Publikation steht unverändert im Register. Fehlt er in PubMed, wird er aus PMC bzw. von der Verlagsseite ergänzt. Gelingt das nicht, gilt „unklar“.</li>
+<li><strong>Einstufung:</strong><ul>
+<li><strong>hoch</strong>: Hersteller von Vitamin-D-Präparaten oder 25(OH)D-Testanbieter</li>
+<li><strong>moderat</strong>: andere themennahe Industrie oder geringfügige Zuwendungen eines Vitamin-D-Herstellers</li>
+<li><strong>gering</strong>: themenfremd oder öffentliche Förderung</li>
+<li><strong>keine</strong></li>
+</ul>
+</li>
+<li><strong>Würdigung, richtungsabhängig (v0.4, nach Review M8):</strong><ul>
+<li>Abgewertet (eine Evidenzstufe) wird, wenn der Befund <strong>in Richtung des Interesses</strong> weist:</li>
+<li>Hersteller von Präparaten: Nutzen ↑ <strong>oder Schaden ↓</strong> (Sicherheitsaussagen)</li>
+<li>Testanbieter: Testnutzen ↑ <strong>oder Mangelprävalenz ↑</strong></li>
+<li>Befunde gegen die Interessenrichtung werden weder ab- noch aufgewertet (keine „trotz COI“-Aufwertung).</li>
+<li>Konsensuspapiere mit hohem COI dienen nur als Kontext; ihre Zielwerte und Dosen werden nicht übernommen.</li>
+<li>Die Richtung wird nicht nur am Hauptergebnis festgemacht: Ein Sponsor kann auch von Dosis, Vergleichsgruppe, Endpunktwahl oder fehlender Schadenserfassung profitieren. Das wird, soweit Volltext oder Protokoll vorliegen, geprüft; ein Herstellerbezug allein begründet keine Abwertung. Dieselbe Prüftiefe gilt für erwünschte, unerwünschte und neutrale Ergebnisse (ergänzt nach dem Gutachten vom 03.12.2026). Die COI der Primärstudien und die Interessen einer künftigen Leitliniengruppe werden getrennt veröffentlicht.</li>
+</ul>
+</li>
+<li><strong>Ergebnis F1–F4:</strong> hoch 24 · moderat 9 · gering 16 · keine 87 · unklar 11. <strong>F5:</strong> hoch 6 · moderat 15 · gering 12 · keine 56 · unklar 26 (Stand nach Volltextprüfung 03.12.2026).</li>
+<li><strong>Leitliniengruppe:</strong> Interessenerklärungen (AWMF-Formular) sind einzuholen, zu bewerten und zu veröffentlichen.</li>
+</ol>
+<h2 id="5-was-zur-freigabe-noch-fehlt-nach-gutachten-v06-abschnitt-e">5 Was zur Freigabe noch fehlt (nach Gutachten v0.6, Abschnitt e)</h2>
+<h3 id="51-formale-freigabehindernisse-awmf-regelwerk">5.1 Formale Freigabehindernisse (AWMF-Regelwerk)</h3>
+<div class="breit" tabindex="0" role="region" aria-label="Tabelle">
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Punkt</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Anmeldung bei der AWMF</td>
+<td>nicht vorgesehen (Entscheidung der Herausgebenden, 04.12.2026); nur nötig, falls später eine formelle S2e-Leitlinie angestrebt würde</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Leitliniengruppe mit Mandaten (mindestens DEGAM, DGKJ, DGGG, DGIM, DGG, DVO/DGE-Endokrinologie, DGVS, DGfN, DGAV) und <strong>Patientenvertretung</strong></td>
+<td>offen</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Interessenerklärungen der Gruppe (AWMF-Formular), Bewertung und Konsequenzen</td>
+<td>offen</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Verabschiedung durch die Gruppe; externe Begutachtung bzw. öffentliche Konsultation; Verabschiedung durch die Vorstände</td>
+<td>offen</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Methodenreport vollständig: Gültigkeit (Vorschlag 3 Jahre, jährliche Update-Recherche), Verantwortliche, Finanzierung, Umgang mit KI-Unterstützung</td>
+<td>teilweise: Gültigkeit und Aktualisierung (Kap. 6) und Umgang mit KI (Kap. 8) ausformuliert am 03.12.2026; offen: Verantwortliche und Finanzierung (Kap. 7, Platzhalter)</td>
+</tr>
+<tr>
+<td>6</td>
+<td><strong>EtD-Tabelle je Empfehlung</strong> (ersetzt den früheren Punkt „Konsensverfahren Teil B“)</td>
+<td>Entwurf liegt vor (EtD-Tabellen, 03.12.2026; KI-gestützt). Offen: Prüfung und Verabschiedung durch die Gruppe, Werte und Präferenzen mit der Patientenvertretung, alle fünf Prüfhinweise am 03.12.2026 entschieden (E27 und E41 geändert; E3a, E31, E12 bestätigt, Grade bleiben)</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Kitteltaschenversion (Kap. 3 ist die Vorlage) und Patienteninformation; Verständlichkeitstest mit 5–10 Hausarztpraxen</td>
+<td>offen</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h3 id="52-evidenz-mindestanforderung-vor-verabschiedung">5.2 Evidenz – Mindestanforderung vor Verabschiedung</h3>
+<div class="breit" tabindex="0" role="region" aria-label="Tabelle">
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Punkt</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>8</td>
+<td><strong>Volltext-RoB und GRADE-Evidenzprofile</strong> für die tragenden Studien aller A- und B-Empfehlungen (Teil A ca. 25 Arbeiten, vorrangig 39279646, 38698349, 42161415, 40832852, 39993397, 39077939, 40806133; Teil B die in E17–E41 zitierten Kernarbeiten). <strong>Entwurf:</strong> Evidenzprofile der tragenden Studien in EtD-Tabellen Kap. 1 (Domänen aus der Volltextprüfung abgeleitet). <strong>Formale Bewertung erledigt 03.12.2026:</strong> AMSTAR-2 (kritische Domänen) für 16 tragende Reviews, RoB 2 für 4 tragende RCTs, soweit Volltext vorlag; Belegdatei , Gesamturteile und Tabelle per  (EtD-Tabellen Kap. 1a, Konsequenzen Kap. 1b). Ergebnis: 4 Reviews ohne kritische Schwäche, 6 niedrig, 6 kritisch niedrig; RCTs 2 niedrig, 2 einige Bedenken. Ein Entscheidungspunkt (E26). Nicht formal bewertet: Beobachtungsstudien (ROBINS) und Arbeiten ohne Volltext, je mit Grund aufgeführt</td>
+</tr>
+<tr>
+<td>9</td>
+<td><strong>Doppelscreening</strong> einer Zufallsstichprobe (≥ 20 %) mit Kappa für F1–F4 <strong>und F5</strong>; Nachsichtung der <strong>111 „Design unklar“ in F5</strong>. <strong>KI-Zweitsichtung erledigt 03.12.2026</strong> (kein menschliches Doppelscreening): Stichproben 254 (F1–F4) und 120 (F5), Kappa 0,37 bzw. 0,56; alle 111 „Design unklar“ nachgesichtet (16 relevant). 74 Abweichungen einzeln geklärt, <strong>keine Neuaufnahme</strong> nach Regel 1. Bericht , Skript . Ein menschliches Zweitscreening bleibt für die Leitliniengruppe offen</td>
+</tr>
+<tr>
+<td>10</td>
+<td><strong>CENTRAL und Embase</strong> mindestens für die Blöcke A/B und die F5-Blöcke mit Empfehlungen der Grade A oder B. <strong>Entscheidung 03.12.2026:</strong> für die Fassung 1.0 als Limitation dokumentiert (Leitlinie Kap. 14.2); Nachholen durch die Leitliniengruppe mit Institutszugang</td>
+</tr>
+<tr>
+<td>11</td>
+<td><strong>COI unklar</strong> klären: 11 (Teil A), 30 (Teil B), 38 (ergänzende Analysen und gezielte Ergänzungen). <strong>Erledigt 03.12.2026 (ein Durchgang):</strong> Alle 79 in PMC bzw. PubMed geprüft, die 27 zitierten zusätzlich auf der Verlagsseite. 15 geklärt (8 keine, 5 gering, 2 moderat; keine Abwertung nötig). Unklar bleiben 64: 11 (Teil A), 26 (Teil B), 27 (ergänzend); davon 21 zitierte, deren Verlagsseiten gesperrt oder kostenpflichtig sind. Klärung nur noch mit Institutszugang (Phase 3).</td>
+</tr>
+<tr>
+<td>12</td>
+<td><strong>Abgleich Teil B</strong> mit KDIGO, S3 Adipositaschirurgie, DGVS-Leitlinien, ESE 2025, ESPEN; die „(V)“-Zitate der Positivliste am Original prüfen (seit 03.12.2026 nicht mehr tragend, nur nachrichtlich); Grenzwerte in Tab. 9.1 aus Fachquellen belegen. <strong>Grenzwerte erledigt 03.12.2026:</strong> Herkunft aller 28 Zahlen in , geprüft und als Tab. 9.1a in die Leitlinie geschrieben von  (Teil der mechanischen QK): Fachinformation 4, Primärstudie 1, Referenzwert 2, Empfehlung 14, orientierend 7 (Calcium-Notfallgrenzen, Kontrollintervalle, CKD G4–G5D). Der inhaltliche Abgleich mit Fachleitlinien bleibt für Version 1.1</td>
+</tr>
+<tr>
+<td>14</td>
+<td><strong>Teil B: Anschluss der Evidenz.</strong> Die F5-Recherche beginnt am 01.12.2023 (Stichtag ES2024), ES2024 deckt die Indikationsgruppen aber nicht ab. Je F5-Frage sind Ausgangsleitlinie, Suchzeitraum und Lückenschluss offenzulegen; bei überlappenden Metaanalysen die gemeinsamen großen RCTs kenntlich machen. <strong>Erledigt 03.12.2026:</strong> Kap. 3c. Kein Grad hängt an einer Lücke; Glukokortikoide (1996–2023) gezielt nachgesucht, E40 unverändert.</td>
+</tr>
+<tr>
+<td>15</td>
+<td><strong>Absolute Effekte</strong> je kritischem Endpunkt (Ausgangsrisiko, absolute Differenz, Intervall, Beobachtungszeit) zuerst für die Entscheidungen, bei denen ein anderer Befund das Vorgehen ändern würde (ausgelassene Kontrollen, Altersgrenzen, Gabe, Absetzen). Erledigt, soweit die Studien Ausgangsrisiken berichten: E1 (65 weniger biochemische Rachitis je 1.000, indirekt), E4 (kein Unterschied), E6 (33 weniger Diabetesdiagnosen je 1.000 in 3 Jahren), E7 (850 Stürze weniger je 1.000 Personenjahre), E33 (Hypokalzämie 7,4 %). Nicht berechenbar mangels Ausgangsrisiko u. a. E3a, E9a/E9b, E31 (EtD-Tabellen).</td>
+</tr>
+<tr>
+<td>13a</td>
+<td><strong>Volltexte, die noch fehlen</strong> (nicht frei in PMC; Stand 03.12.2026). Vorrangig, weil sie A- oder B-Empfehlungen tragen (geprüft am 03.12.2026: 39279646, 42704968, 41744130, 31949032, 41183312, 31838550, 39077939). <strong>Für die Herausgebenden nicht beschaffbar</strong> (Stand 03.12.2026; Aussagen beruhen auf dem Abstract): 37802169, 40096917 (E4), 37694730 (E20a), 41615438 (E33), 42693174 (E35), 42640164 (E15a). Weitere: 22509879, 24564040, 26122859, 32675268, 33356446, 33742199, 33762518, 34271597, 36579768, 38614927, 38726565, 39138889, 39556468, 39900049, 40973107, 41342520, 41701309, 41832392, 42508809; nur Abstract in PMC: 26745253, 28401116, 36018731, 37131103, 38997531, 39351881, 40089990</td>
+</tr>
+<tr>
+<td>13</td>
+<td>Volltextprüfungen offener Einzelaussagen: 31838550 (25(OH)D als Prädiktor); 39279646 und 38698349 erledigt. Erledigt am 03.12.2026: 39929761, 41369768, 38217683 sowie aus Punkt 8 38698349, 42161415, 40832852, 39993397, 40806133 (Aussage, Verzerrungsrisiko, COI; siehe QK-Protokoll). 39077939 am 03.12.2026 im Volltext nachgeprüft</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h3 id="53-nachrangig-nach-der-erstveroffentlichung-moglich">5.3 Nachrangig, nach der Erstveröffentlichung möglich</h3>
+<ul>
+<li>Kostenverifikation (EBM GOP 32413, GOÄ, Marktpreise); Kap. 8 ist als vorläufig gekennzeichnet</li>
+<li>ESPED-Anfrage zur Rachitisinzidenz in Deutschland</li>
+<li>reproduzierbare Nachrecherche Risikogruppen (Suchstrategie nicht archiviert)</li>
+<li>Qualitätsindikatoren definieren und pilotieren: Anteil 25(OH)D-Bestimmungen ohne Indikation der Positivliste; Anteil Pflegeheimbewohner mit täglicher Gabe; Anteil Patienten mit 20.000 IE/Woche ohne Indikation</li>
+</ul>
+<h2 id="6-gultigkeit-und-aktualisierung">6 Gültigkeit und Aktualisierung</h2>
+<ul>
+<li><strong>Gültigkeit:</strong> 3 Jahre ab Verabschiedung (Vorschlag). Spätestens dann wird die Leitlinie vollständig überarbeitet; bis dahin gilt sie, sofern keine Änderung nach den folgenden Regeln nötig ist.</li>
+<li><strong>Jährliche Update-Recherche:</strong> dieselben Suchanfragen () mit <code>date_from</code> = letzter Stichtag, Screening und COI-Erfassung per Skript (, , ). Das Ergebnis wird im Report dokumentiert (Treffer, Einschlüsse, Konsequenz).</li>
+<li><strong>Was eine Änderung vor Ablauf auslöst:</strong> neue Evidenz, die (a) einen Empfehlungsgrad, (b) eine Sicherheitsaussage (Dosis, Grenzwert, Notfall, Kontraindikation) oder (c) eine Zahl als falsch erweist; außerdem geänderte Fachinformationen oder Rote-Hand-Briefe zu den genannten Arzneimitteln sowie Änderungen der AM-RL Anlage I oder des § 34 SGB V. Alles andere wird für die nächste Gesamtüberarbeitung gesammelt.</li>
+<li><strong>Verfahren einer Änderung:</strong> Vorschlag mit Primärliteratur, Entscheidung der Leitliniengruppe, Eintrag in Versionsgeschichte und QK-Protokoll, neue Versionsnummer. Vor jeder Veröffentlichung müssen die deterministischen Prüfungen fehlerfrei laufen:  (alle PMIDs mit Metadaten),  (Empfehlungs-IDs, Verweise, alle zitierten PMIDs im Recherchebestand, Tab. 9.1 gegen die Belegdatei über ).</li>
+<li><strong>Zuständig für die Aktualisierung:</strong> <em>[durch die Herausgebenden festzulegen]</em>.</li>
+</ul>
+<h2 id="7-verantwortlichkeiten-und-finanzierung">7 Verantwortlichkeiten und Finanzierung</h2>
+<ul>
+<li><strong>Herausgebende:</strong> <em>[durch die Herausgebenden festzulegen]</em></li>
+<li><strong>Verantwortliche Redaktion und Koordination:</strong> <em>[durch die Herausgebenden festzulegen]</em></li>
+<li><strong>Leitliniengruppe, Mandate, Patientenvertretung:</strong> offen (Kap. 5.1 Punkt 2)</li>
+<li><strong>Finanzierung und Unabhängigkeit:</strong> <em>[durch die Herausgebenden festzulegen: Finanzierungsquelle, Einfluss der Geldgeber auf Inhalte, Kosten der KI-Nutzung]</em></li>
+<li><strong>Interessenerklärungen der Beteiligten:</strong> offen (Kap. 5.1 Punkt 3); die COI der Primärstudien stehen getrennt davon in den COI-Registern (Kap. 4).</li>
+</ul>
+<h2 id="8-umgang-mit-ki-unterstutzung">8 Umgang mit KI-Unterstützung</h2>
+<p><strong>Eingesetzt:</strong> große Sprachmodelle von Anthropic (Claude) mit Skripten für die PubMed-Schnittstelle; für den Praxistest zusätzlich ein kleineres Modell derselben Familie. Die im Projektverlauf verwendeten Modellversionen sind nicht vollständig protokolliert; die Qualitätskontrolle 1.0 lief mit Claude Opus 5.5.</p>
+<p><strong>Arbeitsteilung</strong></p>
+<div class="breit" tabindex="0" role="region" aria-label="Tabelle">
+<table>
+<thead>
+<tr>
+<th>Aufgabe</th>
+<th>KI</th>
+<th>Mensch (Herausgebende)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Fragestellung, Leitprinzip (geringster Eingriff), Richtungsentscheidungen</td>
+<td>–</td>
+<td>entscheidet</td>
+</tr>
+<tr>
+<td>Suche, Screening, Extraktion, COI-Erfassung</td>
+<td>führt aus, per Skript reproduzierbar</td>
+<td>Stichproben, Entscheidungen bei Unklarheit</td>
+</tr>
+<tr>
+<td>Volltextprüfung der tragenden Studien</td>
+<td>liest und gleicht Zahlen ab</td>
+<td>beschafft nicht frei verfügbare Volltexte</td>
+</tr>
+<tr>
+<td>Evidenzsynthese, EtD-Tabellen, Textentwurf</td>
+<td>formuliert</td>
+<td>prüft</td>
+</tr>
+<tr>
+<td>Empfehlungsgrade</td>
+<td>schlägt vor, begründet mit Primärliteratur</td>
+<td><strong>entscheidet</strong>; jede Gradänderung ist im QK-Protokoll mit Datum vermerkt</td>
+</tr>
+<tr>
+<td>Gutachten und Praxistest</td>
+<td>KI-Gutachten in getrennten Sitzungen; Praxistest mit 14 Fallvignetten</td>
+<td>entscheidet über die Übernahme jeder Kritik</td>
+</tr>
+<tr>
+<td>Freigabe zur Konsultation</td>
+<td>–</td>
+<td>entscheidet</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Kontrollen gegen typische KI-Fehler</strong></p>
+<ul>
+<li><strong>Fremdbewertungen:</strong> Grade und Evidenzsicherheit beruhen nur auf geprüfter Primärliteratur; Bewertungen anderer Leitlinien stehen nur nachrichtlich (Kap. 0). So wird verhindert, dass fehlerhafte Fremdbewertungen ungeprüft übernommen werden.</li>
+<li><strong>Deterministische Prüfungen:</strong> Alle zitierten PMIDs werden maschinell gegen den Recherchebestand abgeglichen; jede Zahl in Tab. 9.1 muss in einer Belegdatei mit Quelle stehen (Kap. 6). Die Skripte brechen bei Abweichungen ab.</li>
+<li><strong>Volltextprüfung:</strong> Die vorrangigen tragenden Studien der A- und B-Empfehlungen wurden im Volltext geprüft (Aussage, Zahlen, Verzerrungsrisiko, COI). Sechs davon waren nicht beschaffbar; weitere zitierte Studien liegen nur als Abstract vor. Beide Gruppen sind in Kap. 5.2 Punkt 13a aufgeführt, in den Evidenzprofilen der EtD-Tabellen als „Abs.“ gekennzeichnet.</li>
+<li><strong>Kennzeichnung unsicherer Quellen:</strong> Angaben, die ein Abrufprogramm aus einer Verlagsseite nur zusammengefasst und nicht wörtlich wiedergegeben hat, sind im COI-Register als „nicht wörtlich geprüft“ vermerkt.</li>
+<li><strong>Keine Gleichsetzung mit menschlicher Prüfung:</strong> Die KI-Zweitsichtung (Kap. 5.2 Punkt 9) wird nicht als Doppelscreening ausgewiesen; der KI-Praxistest ersetzt nicht den Verständlichkeitstest in Praxen (Kap. 5.1 Punkt 7); KI-Gutachten ersetzen nicht die externe Begutachtung (Punkt 4).</li>
+</ul>
+<p><strong>Grenzen:</strong> Fehlzitate oder Fehlübertragungen bleiben trotz der Kontrollen möglich, vor allem bei Aussagen, die nur auf Abstracts beruhen. Werte und Präferenzen in den EtD-Tabellen sind Annahmen und müssen mit der Patientenvertretung geprüft werden.</p>
+<p><strong>Daten und Rechte:</strong> Es wurden keine Patientendaten verarbeitet. Verlags-PDFs, die für die Volltextprüfung vorlagen, liegen nur projektintern vor und werden nicht weitergegeben.</p>
+<p><strong>Verantwortung:</strong> Die inhaltliche Verantwortung liegt bei den Herausgebenden, nicht bei der KI.</p></main></div><footer class="fuss"><div class="fuss-in"><p>Fassung 1.0 · formell keine S2e-Leitlinie · nicht verabschiedet · nicht im AWMF-Register · eingefroren am 03.12.2026 · Lizenz CC BY-NC-ND 4.0</p><p><a href="index.html">Startseite</a> · <a href="methodik.html">Methodik und Evidenz</a></p></div></footer><script>(()=>{const l=[...document.querySelectorAll('.toc a')];if(!l.length||!('IntersectionObserver'in window))return;
+const m=new Map(l.map(a=>[decodeURIComponent(a.hash.slice(1)),a]));let cur=null;
+const io=new IntersectionObserver(es=>{for(const e of es){if(e.isIntersecting&&m.has(e.target.id)){if(cur)cur.removeAttribute('aria-current');cur=m.get(e.target.id);cur.setAttribute('aria-current','location');}}},{rootMargin:'-15% 0px -75% 0px'});
+m.forEach((a,id)=>{const h=document.getElementById(id);if(h)io.observe(h);});})();</script></body></html>

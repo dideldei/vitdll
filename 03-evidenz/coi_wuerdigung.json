@@ -1,0 +1,272 @@
+{
+ "_hinweis": "Manuelle Prüfung der automatischen COI-Einstufung. 'final' überschreibt die Automatik; 'wuerdigung' beschreibt, wie der COI in der Evidenzbewertung berücksichtigt wird. Richtung: Bei einem Hersteller-COI wäre eine Verzerrung zugunsten positiver Ergebnisse zu erwarten. Ein Nullbefund trotz COI spricht daher gegen relevante Verzerrung in diese Richtung.",
+ "41599971": {
+  "final": "gering",
+  "wuerdigung": "D-Health: Viatris-/AstraZeneca-Förderung ausdrücklich für themenfremde Studien; Ebeling: Osteoporose-Industrie. Trial öffentlich finanziert (NHMRC). Nullbefund. Keine Abwertung."
+ },
+ "40096917": {
+  "final": "gering",
+  "wuerdigung": "D-Health Krebsinzidenz: Osteoporose-Industrie bei einem Autor, öffentlich finanziert, Nullbefund. Keine Abwertung."
+ },
+ "39621103": {
+  "final": "moderat",
+  "wuerdigung": "FIND: Reisekostenunterstützung durch Abiogen (Vitamin-D-Hersteller) bei einem Autor; 'Nordic' = Nordic Nutrition Recommendations (kein Industrie-COI). Öffentlich finanziert. Nullbefund → keine Abwertung."
+ },
+ "41531181": {
+  "final": "moderat",
+  "wuerdigung": "FIND (Stürze): wie 39621103. Nullbefund → keine Abwertung."
+ },
+ "42704968": {
+  "final": "moderat",
+  "wuerdigung": "FIND (Frakturen): wie 39621103. Befund eher ungünstig für Vitamin D (1600 IE/d HR 1,40) → kein Hinweis auf herstellerfreundliche Verzerrung. [Volltextprüfung 03.12.2026] Förderung durch Forschungsrat Finnland und Stiftungen; ein Autor (Virtanen) Reisekostenerstattung durch Abiogen Pharma; eine Autorin in NNR 2023 und EFSA-UL-Vorarbeiten. Befund (mehr Frakturen unter 1.600 IE/d) gegen das Herstellerinteresse, keine Abwertung. Frakturen waren ein Nebenendpunkt (Primärendpunkte: KV-Erkrankung, Krebs)."
+ },
+ "40243375": {
+  "final": "moderat",
+  "wuerdigung": "FIND (Demenz): wie 39621103. Nullbefund."
+ },
+ "41506003": {
+  "final": "moderat",
+  "wuerdigung": "FIND (Depression): wie 39621103. Positiver Trend nur in verlängerter Nachbeobachtung (sekundär) → nicht empfehlungsleitend verwendet."
+ },
+ "42024385": {
+  "final": "moderat",
+  "wuerdigung": "D2d-Genetik: Pittas Reisekosten Abiogen. Explorative Subgruppe (ApaI) → nur als Hypothese, nicht empfehlungsleitend."
+ },
+ "39565152": {
+  "final": "hoch",
+  "wuerdigung": "DO-HEALTH (Sarkopenie): Kofinanzierung u. a. DSM, Nestec, Streuli, Pfizer, Roche. Nullbefund → keine herstellerfreundliche Verzerrung erkennbar; Ergebnis verwendet."
+ },
+ "40492704": {
+  "final": "hoch",
+  "wuerdigung": "DO-HEALTH (Wirbelfrakturen): Industrie-Kofinanzierung (DSM, Nestec) und Autoren-COI. Nullbefund für Vitamin D → verwendet, keine Abwertung."
+ },
+ "38113446": {
+  "final": "hoch",
+  "wuerdigung": "VITAL (Atemwegsinfekte): Pharmavite (Lieferant Studienmedikation), Quest Diagnostics (25(OH)D-Labor). Nullbefund → verwendet. [v0.4, Regel M8] Quest Diagnostics (Testanbieter): Befund ohne Testbezug → keine Richtungswirkung."
+ },
+ "39488682": {
+  "final": "hoch",
+  "wuerdigung": "VITAL-Biomarker: Autoren bei Quest Diagnostics angestellt (Labortests). Fragestellung nicht empfehlungsrelevant → nur Kontext."
+ },
+ "39993397": {
+  "final": "hoch",
+  "wuerdigung": "Jolliffe/Martineau-MA (ARI): Forschungsförderung durch Vitamin-D-Hersteller (Pharma Nord, DSM, Cytoplan, Thornton & Ross). Ergebnis Nullbefund (OR 0,94; KI bis 1,00) → verwendet; frühere positive Version (2021) gleicher Gruppe kritisch gewertet. [Volltextprüfung 03.12.2026] PMC-Volltext. Gesamt OR 0,94 (0,88–1,00; p = 0,057). Subgruppen positiv: 1–15 J. OR 0,74 (0,60–0,92), tägliche Gabe 0,84, 400–1.000 IE 0,70; laut Autoren aber keine Effektmodifikation, Funnel-Asymmetrie (Egger p = 0,002). Die positiven Subgruppen gehen in Richtung des Hersteller-COI und werden nicht verwendet."
+ },
+ "38048799": {
+  "final": "hoch",
+  "wuerdigung": "Mongolei-RCT: Martineau-COI (Pharma Nord u. a.); öffentlich finanziert (NIH). Nullbefund → verwendet."
+ },
+ "38477739": {
+  "final": "hoch",
+  "wuerdigung": "ViDiKids: wie 38048799. Nullbefund → verwendet."
+ },
+ "39345832": {
+  "final": "hoch",
+  "wuerdigung": "ViDiKids: wie 38048799. Nullbefund."
+ },
+ "39345833": {
+  "final": "hoch",
+  "wuerdigung": "Mongolei: wie 38048799. Nullbefund."
+ },
+ "39306330": {
+  "final": "hoch",
+  "wuerdigung": "MAVIDOS (Knochendichte Kind, post hoc): Vortragshonorare/Reisekosten Nestlé, Thornton & Ross; Konsortium mit Nestlé-Förderung. Positiver post-hoc-Befund → Abwertung um eine Stufe (Publikations-/Interpretationsbias möglich); 13-J.-Follow-up COPSAC (COI: keiner) zeigt keinen anhaltenden Effekt."
+ },
+ "40549003": {
+  "final": "hoch",
+  "wuerdigung": "MAVIDOS (mütterliche BMD): wie 39306330. Nullbefund."
+ },
+ "41802552": {
+  "final": "hoch",
+  "wuerdigung": "MAVIDOS (Mikroarchitektur): wie 39306330. Nullbefund."
+ },
+ "39432764": {
+  "final": "hoch",
+  "wuerdigung": "MA ethnische Unterschiede: finanziert durch GSK Consumer Healthcare, Syndermix, Vitamax (Supplement-Vertrieb). Nur für Dosis-Response-Kontext genutzt; keine Empfehlung darauf gestützt. [v0.4, Regel M8] Befund 'geringeres Ansprechen bei Arabern/Schwarzen' impliziert höheren Dosisbedarf (Interessenrichtung) → abgewertet (⊕◯◯◯)."
+ },
+ "38257146": {
+  "final": "hoch",
+  "wuerdigung": "MA 100.000-IE-Einmaldosis: Autorin bei Polpharma angestellt. Positive Schlussfolgerung für Bolus → nicht verwendet (zudem Krankenhauspopulationen)."
+ },
+ "41369768": {
+  "final": "hoch",
+  "wuerdigung": "RCT Dosierintervalle (Armenien): Koautoren bei Abiogen angestellt (Hersteller hochdosierter Intervallpräparate); Endpunkt nur 25(OH)D. Schlussfolgerung 'Intervalle gleichwertig' → für klinische Endpunkte nicht verwendet; Empfehlung zur täglichen Gabe stützt sich auf unabhängige Evidenz. [Volltextprüfung 03.12.2026] Bestätigt: uneingeschränkter Forschungs-Grant und Sachspende der Präparate durch Abiogen; drei Koautoren Abiogen-Angestellte. Offen (nicht verblindet), Randomisierungsverfahren nicht berichtet, 6 von 60 ausgeschieden. Plateau des 25(OH)D ab Woche 8 in allen Armen; für den Kontrollzeitpunkt verwendet (keine Interessenrichtung), nicht für die Gleichwertigkeit der Schemata."
+ },
+ "42156552": {
+  "final": "hoch",
+  "wuerdigung": "Prävalenz-Screening Nordengland: finanziert von BetterYou (Vitamin-D-Spray-Hersteller). Nur Prävalenzkontext, nicht empfehlungsleitend. [v0.4, Regel M8] Prävalenzbefund (hoch) weist in Richtung des Sponsorinteresses (Mangel ↑) → abgewertet; nur Kontext."
+ },
+ "37865222": {
+  "final": "hoch",
+  "wuerdigung": "MA D2 vs. D3: Autor bei Scelta Mushrooms (Vertrieb Vitamin-D2-Pilze) angestellt (COI aus PMC-Volltext). Ergebnis (D3 > D2) läuft der Herstellerrichtung zuwider → verwendet."
+ },
+ "38676447": {
+  "final": "hoch",
+  "wuerdigung": "Konsensus 'Controversies in Vitamin D': Konferenz von Abiogen gefördert. Nur Kontext; Zielwerte nicht übernommen."
+ },
+ "39861407": {
+  "final": "hoch",
+  "wuerdigung": "Grant et al.: langjährige Förderung durch Bio-Tech Pharmacal (Vitamin-D-Hersteller); Empfehlung 4000–6000 IE/d beruht auf Beobachtungsdaten → nicht übernommen."
+ },
+ "41435994": {
+  "final": "hoch",
+  "wuerdigung": "Konsensus metabolische Gesundheit: Abiogen/FAES-Beziehungen. Nur Kontext."
+ },
+ "41886256": {
+  "final": "hoch",
+  "wuerdigung": "Konsensus Immunsystem: Abiogen-Beziehungen; Screening-Empfehlung nicht übernommen."
+ },
+ "42456848": {
+  "final": "hoch",
+  "wuerdigung": "GRIO-Positionspapier Schwangerschaft: zahlreiche Industriebeziehungen (u. a. Viatris, FAES). Narrativ → nur Kontext."
+ },
+ "41887120": {
+  "final": "gering",
+  "wuerdigung": "VIDI: Förderung durch Stiftungen (Novo Nordisk Foundation ist Stiftung, kein Hersteller-COI im Thema). Nullbefund."
+ },
+ "42650916": {
+  "final": "moderat",
+  "wuerdigung": "Methodenvergleich LC-MS/MS vs. CLIA: Autoren bei Laborunternehmen (CDI) angestellt. Methodische Kernaussage (Klassifikationsabweichung zwischen Assays) durch DEQAS/VDSP-Daten gestützt → verwendet."
+ },
+ "38850469": {
+  "final": "moderat",
+  "wuerdigung": "FELAEN-Leitlinie: Pharma-Beziehungen ohne Vitamin-D-Hersteller. Nur Kontext."
+ },
+ "38685317": {
+  "final": "gering",
+  "wuerdigung": "WHO-Auftragsarbeit (Honorar WHO); kein Industrie-COI (COI aus PMC-Volltext)."
+ },
+ "38272846": {
+  "final": "gering",
+  "wuerdigung": "[Volltextprüfung 26.10.2026] NIH-finanziert (R01/U01). Individuelle Disclosures nur als ICMJE-Supplement-PDF beim Verlag, nicht ausgewertet. VITAL-Stammstudie: Pharmavite stellte Prüfpräparat. Nullbefund nach 7 J. → keine Abwertung.",
+  "coi_volltext": "Supported by the NIH (grants R01-AR-059086, K24-AR-066109, U01-CA-138962, R01-CA-138962, R01-AT-011729). Author disclosures are available at https://onlinelibrary.wiley.com/doi/10.1002/art.42811 (Supplement-Formular)."
+ },
+ "40685646": {
+  "final": "keine",
+  "wuerdigung": "[Volltextprüfung 26.10.2026] Verlagsseite: keine Förderung, kein COI.",
+  "coi_volltext": "No financial support was received for this study. The authors declare no conflict of interest."
+ },
+ "39279646": {
+  "final": "keine",
+  "wuerdigung": "[Volltextprüfung 03.12.2026] Volltext (Verlags-PDF): „The authors declare no funding“ und „no known competing financial interests or personal relationships“. COI keine."
+ },
+ "42461330": {
+  "final": "keine",
+  "wuerdigung": "[Volltextprüfung 26.10.2026] preg-D: öffentlich/WHO-EMRO/NIH/MRC finanziert; keine Disclosures.",
+  "coi_volltext": "Funding: Medical Resource Plan AUB, WHO/EMRO EMRPPH, NIH D43 TW009118; C Cooper/NC Harvey: UK MRC, NIHR. Disclosures: The authors have nothing to disclose."
+ },
+ "40973107": {
+  "final": "moderat",
+  "wuerdigung": "[Volltextprüfung 26.10.2026] Ko-Autorin Lanham-New: Research Director D3Tex Ltd (Patente UVB-Textilien gegen Vitamin-D-Mangel) – themennah, aber kein Supplement-Hersteller; zudem SACN/EFSA-Mitglied. Ergebnis (D2 senkt 25(OH)D3) nicht herstellerbegünstigend → keine Abwertung.",
+  "coi_volltext": "Funding: BBSRC BB/X011054/1, BB/X020029/1. Conflicts: ... S.A.L-N. is Research Director of D3Tex Ltd, which holds UK and GCC patents for the use of UVB material for combatting vitamin D deficiency; member SACN, EFSA UL Vitamin D committee."
+ },
+ "38842659": {
+  "final": "keine",
+  "wuerdigung": "[Volltextprüfung 26.10.2026] Verlagsseite (Springer): keine Interessenkonflikte.",
+  "coi_volltext": "The authors declare that they have no known competing financial interests or personal relationships..."
+ },
+ "37418225": {
+  "final": "keine",
+  "wuerdigung": "[Volltextprüfung 26.10.2026] Verlagsseite (Springer): keine Interessenkonflikte; Förderung Taiwan MOST.",
+  "coi_volltext": "The authors declare no competing interests."
+ },
+ "39428613": {
+  "final": "keine",
+  "wuerdigung": "[Volltextprüfung 26.10.2026] Verlagsseite (Wiley): keine Interessenkonflikte.",
+  "coi_volltext": "The author has no conflicts of interest to declare."
+ },
+ "41382333": {
+  "final": "keine",
+  "wuerdigung": "[Volltextprüfung 26.10.2026] Verlagsseite (T&F): keine Interessenkonflikte.",
+  "coi_volltext": "No potential conflict of interest was reported by the authors."
+ },
+ "37428896": {
+  "final": "keine",
+  "wuerdigung": "[Volltextprüfung 26.10.2026] Verlagsseite (OUP): keine externe Förderung, keine Interessen.",
+  "coi_volltext": "Funding. No external funds supported this work. Declaration of interest. The authors have no relevant interests to declare."
+ },
+ "42770385": {
+  "final": "unklar",
+  "wuerdigung": "[COI-Prüfung 03.12.2026] PMC ohne verwertbare COI-Angabe; nicht empfehlungstragend, Verlagsseite nicht geprüft – bleibt unklar. [Volltextprüfung 26.10.2026] nicht abschließend prüfbar – Paywall (OUP, nur Abstract zugänglich). Manuelle Prüfung durch Leitliniengruppe mit Institutszugang erforderlich."
+ },
+ "42721218": {
+  "final": "unklar",
+  "wuerdigung": "[COI-Prüfung 03.12.2026] PMC ohne verwertbare COI-Angabe; nicht empfehlungstragend, Verlagsseite nicht geprüft – bleibt unklar. [Volltextprüfung 26.10.2026] nicht abschließend prüfbar – Bot-Schutz (OUP). Manuelle Prüfung durch Leitliniengruppe mit Institutszugang erforderlich."
+ },
+ "38613445": {
+  "final": "hoch",
+  "wuerdigung": "[Volltextprüfung 26.10.2026] nicht abschließend prüfbar – Bot-Schutz (OUP); DO-HEALTH-Hauptstudie mit Industrie-Kofinanzierung (vgl. 40492704) → vorsorglich wie hoch behandeln, Befund überwiegend null. Manuelle Prüfung durch Leitliniengruppe mit Institutszugang erforderlich."
+ },
+ "39928411": {
+  "final": "unklar",
+  "wuerdigung": "[COI-Prüfung 03.12.2026] PMC ohne verwertbare COI-Angabe; nicht empfehlungstragend, Verlagsseite nicht geprüft – bleibt unklar. [Volltextprüfung 26.10.2026] nicht abschließend prüfbar – Paywall (OUP). Manuelle Prüfung durch Leitliniengruppe mit Institutszugang erforderlich."
+ },
+ "42100929": {
+  "final": "unklar",
+  "wuerdigung": "[COI-Prüfung 03.12.2026] PMC ohne verwertbare COI-Angabe; nicht empfehlungstragend, Verlagsseite nicht geprüft – bleibt unklar. [Volltextprüfung 26.10.2026] nicht abschließend prüfbar – Paywall (OUP). Manuelle Prüfung durch Leitliniengruppe mit Institutszugang erforderlich."
+ },
+ "38072183": {
+  "final": "unklar",
+  "wuerdigung": "[COI-Prüfung 03.12.2026] PMC ohne verwertbare COI-Angabe; nicht empfehlungstragend, Verlagsseite nicht geprüft – bleibt unklar. [Volltextprüfung 26.10.2026] nicht abschließend prüfbar – Bot-Schutz (Elsevier). Manuelle Prüfung durch Leitliniengruppe mit Institutszugang erforderlich."
+ },
+ "38726565": {
+  "final": "unklar",
+  "wuerdigung": "[COI-Prüfung 03.12.2026] PMC ohne Volltext; Verlagsseite nicht zugänglich (Zugriffssperre bzw. Paywall) – bleibt unklar. [Volltextprüfung 26.10.2026] nicht abschließend prüfbar – Bot-Schutz (AAP). Manuelle Prüfung durch Leitliniengruppe mit Institutszugang erforderlich."
+ },
+ "38141736": {
+  "final": "unklar",
+  "wuerdigung": "[COI-Prüfung 03.12.2026] PMC ohne verwertbare COI-Angabe; nicht empfehlungstragend, Verlagsseite nicht geprüft – bleibt unklar. [Volltextprüfung 26.10.2026] nicht abschließend prüfbar – Bot-Schutz (Elsevier). Manuelle Prüfung durch Leitliniengruppe mit Institutszugang erforderlich."
+ },
+ "41665043": {
+  "final": "unklar",
+  "wuerdigung": "[COI-Prüfung 03.12.2026] PMC ohne verwertbare COI-Angabe; nicht empfehlungstragend, Verlagsseite nicht geprüft – bleibt unklar. [Volltextprüfung 26.10.2026] nicht abschließend prüfbar – Paywall (Ovid/LWW). Manuelle Prüfung durch Leitliniengruppe mit Institutszugang erforderlich."
+ },
+ "40891477": {
+  "final": "unklar",
+  "wuerdigung": "[COI-Prüfung 03.12.2026] PMC ohne verwertbare COI-Angabe; nicht empfehlungstragend, Verlagsseite nicht geprüft – bleibt unklar. [Volltextprüfung 26.10.2026] nicht abschließend prüfbar – Bot-Schutz (Minerva). Manuelle Prüfung durch Leitliniengruppe mit Institutszugang erforderlich."
+ },
+ "40037889": {
+  "final": "unklar",
+  "wuerdigung": "[COI-Prüfung 03.12.2026] PMC ohne verwertbare COI-Angabe; nicht empfehlungstragend, Verlagsseite nicht geprüft – bleibt unklar. [Volltextprüfung 26.10.2026] nicht abschließend prüfbar – Zugriff verweigert (HTTP 403). Manuelle Prüfung durch Leitliniengruppe mit Institutszugang erforderlich."
+ },
+ "39810891": {
+  "final": "unklar",
+  "wuerdigung": "[COI-Prüfung 03.12.2026] PMC ohne verwertbare COI-Angabe; nicht empfehlungstragend, Verlagsseite nicht geprüft – bleibt unklar. [Volltextprüfung 26.10.2026] nicht abschließend prüfbar – PMC-Volltext ohne COI-Abschnitt. Manuelle Prüfung durch Leitliniengruppe mit Institutszugang erforderlich."
+ },
+ "39770462": {
+  "final": "hoch",
+  "wuerdigung": "Autoren mit Honoraren von Pharma Patent KFT (Vitamin-D-Präparate). Befund 'Loading-Dosis sicher und wirksam' in Interessenrichtung → abgewertet; Endpunkt nur 25(OH)D; nicht empfehlungsleitend."
+ },
+ "42567908": {
+  "final": "keine",
+  "wuerdigung": "Keine COI erklärt. Formulierungsvergleich (liposomal etc.) mit Fraktursignal p = 0,059 – Surrogat-Hauptendpunkt, Einzelstudie; nicht empfehlungsleitend."
+ },
+ "39929761": {
+  "final": "gering",
+  "wuerdigung": "[Volltextprüfung 03.12.2026] Präparat als Sachspende von Cipla (Hersteller), keine weitere Finanzierung; COI-Erklärung „None“. Befund (niedriger PTH-Wendepunkt) ohne erkennbare Interessenrichtung. Keine Abwertung. Einschränkungen: nur 16 Säuglinge mit erhöhtem PTH, Messmethode im Text uneinheitlich angegeben."
+ },
+ "38698349": {
+  "final": "keine",
+  "wuerdigung": "[Volltextprüfung 03.12.2026] PMC-Volltext. Zahlen bestätigt (RR 0,85; täglich 0,78; ≤ 50 nmol/l 0,69; > 50 nmol/l kein Effekt). 35 RCTs, RoB2, I² 11 %; Egger-Test mit Hinweis auf Publikationsbias, nur englischsprachige Studien. Keine Förderung, keine Interessenkonflikte."
+ },
+ "42161415": {
+  "final": "keine",
+  "wuerdigung": "[Volltextprüfung 03.12.2026] PMC-Volltext. Vitamin D allein: Frakturen RR 1,00, Stürze RR 1,01, Hüftfraktur RR 1,13 (1,00–1,27), jeweils hohe Sicherheit (GRADE). 87 % zu Hause lebend, 73 % ohne hohes Risiko bestätigt. Keine Förderung; Autoren ohne Industriebeziehungen."
+ },
+ "40832852": {
+  "final": "gering",
+  "wuerdigung": "[Volltextprüfung 03.12.2026] PMC-Volltext. Vitamin D: Sturzrate RaR 0,63 (0,46–0,86; I² 72 %; 5 RCTs; moderat), Anteil Gestürzter RR 0,99 (0,90–1,08; moderat); Teilnehmende mit niedrigem Ausgangsspiegel; Einschluss ≥ 65 J., mittleres Alter 83,6 J. Zwei Autoren sind Prüfer eingeschlossener Studien (nicht von ihnen bewertet); keine Herstellerbeziehungen."
+ },
+ "39077939": {
+  "final": "keine",
+  "wuerdigung": "[Volltextprüfung 03.12.2026] In PMC nur Abstract und Laienzusammenfassung der Fassung 2024 verfügbar. Nach Ausschluss von 20 Studien wegen Zweifeln an der Vertrauenswürdigkeit: Präeklampsie, GDM, Frühgeburt sehr unsicher; niedriges Geburtsgewicht RR 0,69 (0,44–1,08) und schwere postpartale Blutung (1 Studie) niedrige Sicherheit. COI-Angaben im Volltext noch nicht geprüft. [Volltextprüfung 03.12.2026, Verlags-PDF] Bestätigt. Declarations: Palacios und Kostiuk „none known“; Cuthbert und Weeks über ein CIFF-finanziertes Projekt der Universität Liverpool, ohne bekannte Konflikte. COI keine."
+ },
+ "40806133": {
+  "final": "gering",
+  "wuerdigung": "[Volltextprüfung 03.12.2026] PMC-Volltext. 56 % der Erstbestimmungen ohne erkennbare Indikation, obwohl Adipositas und geringe Sonnenexposition als Indikation galten (nach Positivliste dieser Leitlinie also eher mehr); Sensitivitätsanalyse mit Komorbidität 32 %. NHMRC-gefördert; keine Herstellerbeziehungen."
+ },
+ "41183312": {
+  "final": "",
+  "wuerdigung": "[Volltextprüfung 03.12.2026, Autorenmanuskript vor Satz] Förderung Hashemite University; keine konkurrierenden Interessen. 9 RCTs, n = 114.379."
+ }
+}

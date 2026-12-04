@@ -1,0 +1,6 @@
+## Einordnung
+
+- **Kappa F1–F4 0,37 (mäßig), F5 0,56 (moderat).** Die Abweichungen gehen fast nur in eine Richtung: Die Zweitsichtung hat 48 Arbeiten in den beiden Stichproben eingeschlossen, die die Erstsichtung ausgeschlossen hatte, umgekehrt nur 10. Hauptursache ist der Ausschlussgrund E3 („nur Surrogat ohne Dosisfrage“): Die Zweitsichtung hat Dosisstudien mit 25(OH)D als einzigem Endpunkt als Dosisfrage (F2-DOS) gewertet. Für die Leitlinie ist das ohne Folge, weil 25(OH)D als Surrogat nicht entscheidungstragend ist (Report Kap. 1).
+- **F5:** Die Erstsichtung hat nur Titel gesichtet; die Kriterien der Zweitsichtung sind nachträglich formuliert (`zweitscreening/kriterien.md`). Kappa misst hier die Übereinstimmung mit diesen Kriterien.
+- **„Design unklar“ (F5):** 16 von 111 wären nach Titel und Abstract relevant gewesen; keine davon ändert eine Empfehlung (überwiegend Thyreoidektomie-Protokolle und Mangelhäufigkeit, die bestehende Aussagen stützen).
+- **Grenzen:** KI gegen KI-gestützte Erstsichtung, kein menschliches Doppelscreening. Die Zweitsichtung erfolgte durch fünf Agenten (Claude Sonnet) ohne Zugriff auf die Erstentscheidungen; ein Agent hatte vier Datensätze zunächst ausgelassen und nachgetragen.

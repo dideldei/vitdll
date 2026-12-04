@@ -1,0 +1,600 @@
+{
+ "F1-F4": [
+  {
+   "pmid": "37308074",
+   "erst": "aus",
+   "zweit": {
+    "e": "ein",
+    "g": "F3-TEST"
+   }
+  },
+  {
+   "pmid": "37976630",
+   "erst": "aus",
+   "zweit": {
+    "e": "ein",
+    "g": "F1-CA"
+   }
+  },
+  {
+   "pmid": "38160221",
+   "erst": "aus",
+   "zweit": {
+    "e": "ein",
+    "g": "F2-DOS"
+   }
+  },
+  {
+   "pmid": "38206398",
+   "erst": "aus",
+   "zweit": {
+    "e": "ein",
+    "g": "F1-DM"
+   }
+  },
+  {
+   "pmid": "38467003",
+   "erst": "ein",
+   "zweit": {
+    "e": "aus",
+    "g": "E4"
+   }
+  },
+  {
+   "pmid": "38552276",
+   "erst": "aus",
+   "zweit": {
+    "e": "ein",
+    "g": "F1-FALL"
+   }
+  },
+  {
+   "pmid": "38814276",
+   "erst": "aus",
+   "zweit": {
+    "e": "ein",
+    "g": "F4-SAFE"
+   }
+  },
+  {
+   "pmid": "38999892",
+   "erst": "aus",
+   "zweit": {
+    "e": "ein",
+    "g": "F2-DOS"
+   }
+  },
+  {
+   "pmid": "39136085",
+   "erst": "aus",
+   "zweit": {
+    "e": "ein",
+    "g": "F1-ARI"
+   }
+  },
+  {
+   "pmid": "39421597",
+   "erst": "aus",
+   "zweit": {
+    "e": "ein",
+    "g": "F1-DM"
+   }
+  },
+  {
+   "pmid": "39450108",
+   "erst": "aus",
+   "zweit": {
+    "e": "ein",
+    "g": "F1-DEP"
+   }
+  },
+  {
+   "pmid": "39599585",
+   "erst": "aus",
+   "zweit": {
+    "e": "ein",
+    "g": "F2-DOS"
+   }
+  },
+  {
+   "pmid": "40270966",
+   "erst": "aus",
+   "zweit": {
+    "e": "ein",
+    "g": "F1-T1D"
+   }
+  },
+  {
+   "pmid": "40499784",
+   "erst": "aus",
+   "zweit": {
+    "e": "ein",
+    "g": "F2-DOS"
+   }
+  },
+  {
+   "pmid": "40582869",
+   "erst": "aus",
+   "zweit": {
+    "e": "ein",
+    "g": "F2-DOS"
+   }
+  },
+  {
+   "pmid": "40684074",
+   "erst": "ein",
+   "zweit": {
+    "e": "aus",
+    "g": "E2"
+   }
+  },
+  {
+   "pmid": "40871642",
+   "erst": "ein",
+   "zweit": {
+    "e": "aus",
+    "g": "E2"
+   }
+  },
+  {
+   "pmid": "41129483",
+   "erst": "aus",
+   "zweit": {
+    "e": "ein",
+    "g": "F1-SS"
+   }
+  },
+  {
+   "pmid": "41302641",
+   "erst": "aus",
+   "zweit": {
+    "e": "ein",
+    "g": "F1-MUSK"
+   }
+  },
+  {
+   "pmid": "41382333",
+   "erst": "ein",
+   "zweit": {
+    "e": "aus",
+    "g": "E4"
+   }
+  },
+  {
+   "pmid": "41502833",
+   "erst": "aus",
+   "zweit": {
+    "e": "ein",
+    "g": "F3-TEST"
+   }
+  },
+  {
+   "pmid": "41541626",
+   "erst": "aus",
+   "zweit": {
+    "e": "ein",
+    "g": "F2-DOS"
+   }
+  },
+  {
+   "pmid": "41689927",
+   "erst": "aus",
+   "zweit": {
+    "e": "ein",
+    "g": "F2-DOS"
+   }
+  },
+  {
+   "pmid": "41720868",
+   "erst": "aus",
+   "zweit": {
+    "e": "ein",
+    "g": "F1"
+   }
+  },
+  {
+   "pmid": "41731803",
+   "erst": "aus",
+   "zweit": {
+    "e": "ein",
+    "g": "F2-DOS"
+   }
+  },
+  {
+   "pmid": "41892496",
+   "erst": "ein",
+   "zweit": {
+    "e": "aus",
+    "g": "E4"
+   }
+  },
+  {
+   "pmid": "41910786",
+   "erst": "aus",
+   "zweit": {
+    "e": "ein",
+    "g": "F3-TEST"
+   }
+  },
+  {
+   "pmid": "41978289",
+   "erst": "aus",
+   "zweit": {
+    "e": "ein",
+    "g": "F1"
+   }
+  },
+  {
+   "pmid": "42156552",
+   "erst": "ein",
+   "zweit": {
+    "e": "aus",
+    "g": "E2"
+   }
+  },
+  {
+   "pmid": "42261719",
+   "erst": "aus",
+   "zweit": {
+    "e": "ein",
+    "g": "F1"
+   }
+  },
+  {
+   "pmid": "42324182",
+   "erst": "aus",
+   "zweit": {
+    "e": "ein",
+    "g": "LL"
+   }
+  },
+  {
+   "pmid": "42367170",
+   "erst": "aus",
+   "zweit": {
+    "e": "ein",
+    "g": "F2-DOS"
+   }
+  },
+  {
+   "pmid": "42451125",
+   "erst": "aus",
+   "zweit": {
+    "e": "ein",
+    "g": "LL"
+   }
+  },
+  {
+   "pmid": "42588083",
+   "erst": "aus",
+   "zweit": {
+    "e": "ein",
+    "g": "F1"
+   }
+  },
+  {
+   "pmid": "42659412",
+   "erst": "aus",
+   "zweit": {
+    "e": "ein",
+    "g": "F2-DOS"
+   }
+  },
+  {
+   "pmid": "42716471",
+   "erst": "aus",
+   "zweit": {
+    "e": "ein",
+    "g": "F2-DOS"
+   }
+  },
+  {
+   "pmid": "42746921",
+   "erst": "aus",
+   "zweit": {
+    "e": "ein",
+    "g": "F1"
+   }
+  },
+  {
+   "pmid": "42817826",
+   "erst": "aus",
+   "zweit": {
+    "e": "ein",
+    "g": "F2-DOS"
+   }
+  }
+ ],
+ "F5": [
+  {
+   "pmid": "37408329",
+   "erst": "aus",
+   "zweit": {
+    "e": "ein",
+    "g": "I3"
+   }
+  },
+  {
+   "pmid": "38378358",
+   "erst": "aus",
+   "zweit": {
+    "e": "ein",
+    "g": "I4"
+   }
+  },
+  {
+   "pmid": "38396280",
+   "erst": "aus",
+   "zweit": {
+    "e": "ein",
+    "g": "I2"
+   }
+  },
+  {
+   "pmid": "38435430",
+   "erst": "aus",
+   "zweit": {
+    "e": "ein",
+    "g": "I1"
+   }
+  },
+  {
+   "pmid": "38477199",
+   "erst": "aus",
+   "zweit": {
+    "e": "ein",
+    "g": "I2"
+   }
+  },
+  {
+   "pmid": "38594090",
+   "erst": "aus",
+   "zweit": {
+    "e": "ein",
+    "g": "I1"
+   }
+  },
+  {
+   "pmid": "39160464",
+   "erst": "aus",
+   "zweit": {
+    "e": "ein",
+    "g": "I3"
+   }
+  },
+  {
+   "pmid": "39397040",
+   "erst": "aus",
+   "zweit": {
+    "e": "ein",
+    "g": "I3"
+   }
+  },
+  {
+   "pmid": "39599636",
+   "erst": "aus",
+   "zweit": {
+    "e": "ein",
+    "g": "I1"
+   }
+  },
+  {
+   "pmid": "39833519",
+   "erst": "aus",
+   "zweit": {
+    "e": "ein",
+    "g": "I1"
+   }
+  },
+  {
+   "pmid": "39882304",
+   "erst": "aus",
+   "zweit": {
+    "e": "ein",
+    "g": "I4"
+   }
+  },
+  {
+   "pmid": "40040862",
+   "erst": "ein",
+   "zweit": {
+    "e": "aus",
+    "g": "A3"
+   }
+  },
+  {
+   "pmid": "41085842",
+   "erst": "aus",
+   "zweit": {
+    "e": "ein",
+    "g": "I1"
+   }
+  },
+  {
+   "pmid": "41125947",
+   "erst": "ein",
+   "zweit": {
+    "e": "aus",
+    "g": "A3"
+   }
+  },
+  {
+   "pmid": "41137448",
+   "erst": "aus",
+   "zweit": {
+    "e": "ein",
+    "g": "I6"
+   }
+  },
+  {
+   "pmid": "41712492",
+   "erst": "aus",
+   "zweit": {
+    "e": "ein",
+    "g": "I5"
+   }
+  },
+  {
+   "pmid": "41845396",
+   "erst": "aus",
+   "zweit": {
+    "e": "ein",
+    "g": "I1"
+   }
+  },
+  {
+   "pmid": "42700010",
+   "erst": "ein",
+   "zweit": {
+    "e": "aus",
+    "g": "A2"
+   }
+  },
+  {
+   "pmid": "42746921",
+   "erst": "ein",
+   "zweit": {
+    "e": "aus",
+    "g": "A1"
+   }
+  },
+  {
+   "pmid": "42749567",
+   "erst": "aus",
+   "zweit": {
+    "e": "ein",
+    "g": "I3"
+   }
+  }
+ ],
+ "F5-U": [
+  {
+   "pmid": "38179878",
+   "erst": "aus",
+   "zweit": {
+    "e": "ein",
+    "g": "I1"
+   }
+  },
+  {
+   "pmid": "38922369",
+   "erst": "aus",
+   "zweit": {
+    "e": "ein",
+    "g": "I5"
+   }
+  },
+  {
+   "pmid": "39438412",
+   "erst": "aus",
+   "zweit": {
+    "e": "ein",
+    "g": "I2"
+   }
+  },
+  {
+   "pmid": "39586905",
+   "erst": "aus",
+   "zweit": {
+    "e": "ein",
+    "g": "I5"
+   }
+  },
+  {
+   "pmid": "39613653",
+   "erst": "aus",
+   "zweit": {
+    "e": "ein",
+    "g": "I5"
+   }
+  },
+  {
+   "pmid": "39636417",
+   "erst": "aus",
+   "zweit": {
+    "e": "ein",
+    "g": "I5"
+   }
+  },
+  {
+   "pmid": "39752967",
+   "erst": "aus",
+   "zweit": {
+    "e": "ein",
+    "g": "I5"
+   }
+  },
+  {
+   "pmid": "39765200",
+   "erst": "aus",
+   "zweit": {
+    "e": "ein",
+    "g": "I5"
+   }
+  },
+  {
+   "pmid": "40362670",
+   "erst": "aus",
+   "zweit": {
+    "e": "ein",
+    "g": "I5"
+   }
+  },
+  {
+   "pmid": "40633692",
+   "erst": "aus",
+   "zweit": {
+    "e": "ein",
+    "g": "I5"
+   }
+  },
+  {
+   "pmid": "40985090",
+   "erst": "aus",
+   "zweit": {
+    "e": "ein",
+    "g": "I5"
+   }
+  },
+  {
+   "pmid": "41243114",
+   "erst": "aus",
+   "zweit": {
+    "e": "ein",
+    "g": "I6"
+   }
+  },
+  {
+   "pmid": "41704483",
+   "erst": "aus",
+   "zweit": {
+    "e": "ein",
+    "g": "I5"
+   }
+  },
+  {
+   "pmid": "41763939",
+   "erst": "aus",
+   "zweit": {
+    "e": "ein",
+    "g": "I3"
+   }
+  },
+  {
+   "pmid": "42336710",
+   "erst": "aus",
+   "zweit": {
+    "e": "ein",
+    "g": "I5"
+   }
+  },
+  {
+   "pmid": "42384099",
+   "erst": "aus",
+   "zweit": {
+    "e": "ein",
+    "g": "I1"
+   }
+  }
+ ]
+}

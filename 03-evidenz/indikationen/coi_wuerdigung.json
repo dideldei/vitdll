@@ -1,0 +1,195 @@
+{
+ "_hinweis": "Manuelle COI-Würdigung F5 Indikationsgruppen. Gleiche Regeln wie Hauptregister.",
+ "39987904": {
+  "final": "hoch",
+  "wuerdigung": "8 Autoren Angestellte/Berater von OPKO Health (Hersteller ERC-Calcifediol, Rayaldee). Befund: Zusatz aktiver Vitamin-D-Analoga verschlechtert eGFR – stützt indirekt ERC-Monotherapie (herstellerfreundlich) → Abwertung; nur als Sicherheitssignal für aktive Analoga verwendet."
+ },
+ "40466630": {
+  "final": "hoch",
+  "wuerdigung": "OPKO-Angestellte; Pilot-RCT, positiver Befund für ERC → Abwertung um eine Stufe; ERC in Deutschland nicht zugelassen → nicht empfehlungsleitend."
+ },
+ "39191216": {
+  "final": "hoch",
+  "wuerdigung": "OPKO-Angestellte; post-hoc-Assoziation iPTH-Senkung/eGFR → Abwertung; nicht empfehlungsleitend."
+ },
+ "39141187": {
+  "final": "hoch",
+  "wuerdigung": "Institutionelle Forschungsförderung durch FitForMe (Bariatrie-Multivitamine). Positiver Befund für spezialisierte Präparate → Abwertung; Kernaussage (hohe Mangelprävalenz in der Schwangerschaft nach MBS) durch unabhängige Kohorte 41882297 gestützt."
+ },
+ "39875204": {
+  "final": "moderat",
+  "wuerdigung": "ERA/ESPN-Konsensus: Förderung CSL Vifor; Autoren mit Beziehungen u. a. Viatris/Mylan, Amgen, Kyowa Kirin. Zielwert > 75 nmol/l konsensbasiert → nicht übernommen ohne Endpunktevidenz; Warnung vor Megadosen übernommen."
+ },
+ "40581321": {
+  "final": "moderat",
+  "wuerdigung": "Hypopara-Best-Practice: Bilezikian Abiogen-Berater; Ascendis/Amolyt (PTH-Analoga) – betrifft PTH-Therapie, nicht Vitamin D. Für Vitamin-D-Aussagen (Ausgleich eines Mangels) keine Abwertung."
+ },
+ "40794165": {
+  "final": "moderat",
+  "wuerdigung": "DACH-Konsensus Hypoparathyreoidismus: Ascendis/Amgen u. a.; Industrie betrifft PTH-Ersatz. Vitamin-D-Aussagen konsistent mit ESE."
+ },
+ "40576884": {
+  "final": "moderat",
+  "wuerdigung": "Hellenische Empfehlungen: Amgen u. a.; keine Vitamin-D-Hersteller."
+ },
+ "41231236": {
+  "final": "moderat",
+  "wuerdigung": "[COI-Prüfung 03.12.2026] Supplementtabelle 1 (Verlagsseite): mehrere Autorinnen und Autoren mit Beratungs- bzw. Prüfarzttätigkeit für Takeda/Shire, Ascendis Pharma und Amolyt Pharma (Hersteller von PTH-Ersatzpräparaten); kein Vitamin-D-Hersteller. Nur nachrichtlich verwendet. ESE-Leitlinie 2025: COI nur in Supplementtabelle; Methodik (GRADE) hochwertig. Volltextprüfung offen."
+ },
+ "40089990": {
+  "final": "moderat",
+  "wuerdigung": "Calcitriol nach NTx: ein Autor Abiogen/Fresenius; NIH-finanziert; Befund ungünstig für Calcitriol (Hyperkalzämie) → keine Abwertung."
+ },
+ "39978583": {
+  "final": "hoch",
+  "wuerdigung": "GRIO-Position täglich vs. intermittierend: Autoren u. a. Viatris, DiaSorin (25(OH)D-Assays), Roche Diagnostics. Empfehlung 'täglich als Regel' gegen Herstellerinteresse an Hochdosis → verwendet; Zielwert 30–60 ng/ml nicht übernommen."
+ },
+ "39556468": {
+  "final": "moderat",
+  "wuerdigung": "ECTS-GIOP: Osteoporose-Industrie (Amgen, Lilly, UCB, Theramex). Vitamin-D-Empfehlung als Basismaßnahme unabhängig von Industrieinteresse → verwendet."
+ },
+ "40706735": {
+  "final": "gering",
+  "wuerdigung": "Ein Autor mit CED-Pharma (Janssen, AbbVie u. a.), themenfremd zu Vitamin D; VA/NIH-finanziert."
+ },
+ "40725540": {
+  "final": "gering",
+  "wuerdigung": "Takeda/Baxter/ProventBio – themenfremd."
+ },
+ "37750930": {
+  "final": "moderat",
+  "wuerdigung": "Amgen-Vortragshonorare (Denosumab-Hersteller); Befund (Hypokalzämierisiko, Vitamin-D-Mangel als Risikofaktor) nicht herstellerbegünstigend → verwendet."
+ },
+ "39351881": {
+  "final": "gering",
+  "wuerdigung": "Cochrane: ein Autor Beziehungen zu Chirurgie-Medizintechnik (themenfremd)."
+ },
+ "38217683": {
+  "final": "keine",
+  "wuerdigung": "[Volltextprüfung 03.12.2026] Förderung NIH (R01DA031095, R01DK090317); COI-Erklärung: keine Interessenkonflikte. Präparat handelsüblich (CVS). Offene, nicht kontrollierte Studie bei Zirrhose; Auswertung nur der 48 von 65 Teilnehmenden mit selbstberichteter Einnahme ≥ 80 %. Keine Abwertung wegen COI; Evidenzsicherheit wegen Design ⊕◯◯◯."
+ },
+ "37665480": {
+  "final": "hoch",
+  "wuerdigung": "[Volltextprüfung 03.12.2026] Konferenz durch uneingeschränkte Förderung von Abiogen Pharma unterstützt; Erstautor Berater für Abiogen und Takeda, weitere Autoren mit Forschungsgeldern bzw. Beiratstätigkeit für Abiogen, Amgen, Diasorin u. a. Befund (≥ 2.000 IE/d besser als < 2.000 IE/d) in Richtung des Herstellerinteresses an höher dosierten Präparaten → Abwertung um eine Stufe (⊕◯◯◯)."
+ },
+ "41744130": {
+  "final": "keine",
+  "wuerdigung": "[Volltextprüfung 03.12.2026] Funding: „nothing to report“; Conflicts of Interest: „no conflicts of interest“. COI keine."
+ },
+ "37991712": {
+  "final": "unklar",
+  "wuerdigung": "[COI-Prüfung 03.12.2026] PMC ohne verwertbare COI-Angabe; nicht empfehlungstragend, Verlagsseite nicht geprüft – bleibt unklar."
+ },
+ "38057017": {
+  "final": "unklar",
+  "wuerdigung": "[COI-Prüfung 03.12.2026] PMC ohne verwertbare COI-Angabe; nicht empfehlungstragend, Verlagsseite nicht geprüft – bleibt unklar."
+ },
+ "38614927": {
+  "final": "unklar",
+  "wuerdigung": "[COI-Prüfung 03.12.2026] PMC ohne Volltext; Verlagsseite nicht zugänglich (Zugriffssperre bzw. Paywall) – bleibt unklar."
+ },
+ "38710656": {
+  "final": "unklar",
+  "wuerdigung": "[COI-Prüfung 03.12.2026] PMC ohne verwertbare COI-Angabe; nicht empfehlungstragend, Verlagsseite nicht geprüft – bleibt unklar."
+ },
+ "39030449": {
+  "final": "unklar",
+  "wuerdigung": "[COI-Prüfung 03.12.2026] PMC ohne verwertbare COI-Angabe; nicht empfehlungstragend, Verlagsseite nicht geprüft – bleibt unklar."
+ },
+ "39306086": {
+  "final": "unklar",
+  "wuerdigung": "[COI-Prüfung 03.12.2026] PMC ohne verwertbare COI-Angabe; nicht empfehlungstragend, Verlagsseite nicht geprüft – bleibt unklar."
+ },
+ "41928655": {
+  "final": "unklar",
+  "wuerdigung": "[COI-Prüfung 03.12.2026] PMC ohne verwertbare COI-Angabe; nicht empfehlungstragend, Verlagsseite nicht geprüft – bleibt unklar."
+ },
+ "41936529": {
+  "final": "unklar",
+  "wuerdigung": "[COI-Prüfung 03.12.2026] PMC ohne Volltext; Verlagsseite nicht zugänglich (Zugriffssperre bzw. Paywall) – bleibt unklar."
+ },
+ "36017738": {
+  "final": "unklar",
+  "wuerdigung": "[COI-Prüfung 03.12.2026] PMC ohne verwertbare COI-Angabe; nicht empfehlungstragend, Verlagsseite nicht geprüft – bleibt unklar."
+ },
+ "36579768": {
+  "final": "keine",
+  "wuerdigung": "[COI-Prüfung 03.12.2026] Verlagsseite (OUP, Open Access): Conflicts of interest „None“, Funding „None“ (aus der Seitenzusammenfassung, nicht wörtlich geprüft)."
+ },
+ "38276922": {
+  "final": "unklar",
+  "wuerdigung": "[COI-Prüfung 03.12.2026] PMC ohne verwertbare COI-Angabe; nicht empfehlungstragend, Verlagsseite nicht geprüft – bleibt unklar."
+ },
+ "39051315": {
+  "final": "unklar",
+  "wuerdigung": "[COI-Prüfung 03.12.2026] PMC ohne verwertbare COI-Angabe; nicht empfehlungstragend, Verlagsseite nicht geprüft – bleibt unklar."
+ },
+ "39549930": {
+  "final": "unklar",
+  "wuerdigung": "[COI-Prüfung 03.12.2026] PMC ohne verwertbare COI-Angabe; nicht empfehlungstragend, Verlagsseite nicht geprüft – bleibt unklar."
+ },
+ "39864017": {
+  "final": "unklar",
+  "wuerdigung": "[COI-Prüfung 03.12.2026] PMC ohne verwertbare COI-Angabe; nicht empfehlungstragend, Verlagsseite nicht geprüft – bleibt unklar."
+ },
+ "39460688": {
+  "final": "keine",
+  "wuerdigung": "[COI-Prüfung 03.12.2026] PMC-Volltext: „no funding, financial relationships, or conflicts of interest to disclose“."
+ },
+ "39818299": {
+  "final": "unklar",
+  "wuerdigung": "[COI-Prüfung 03.12.2026] PMC ohne verwertbare COI-Angabe; nicht empfehlungstragend, Verlagsseite nicht geprüft – bleibt unklar."
+ },
+ "40264388": {
+  "final": "unklar",
+  "wuerdigung": "[COI-Prüfung 03.12.2026] PMC ohne verwertbare COI-Angabe; nicht empfehlungstragend, Verlagsseite nicht geprüft – bleibt unklar."
+ },
+ "41342520": {
+  "final": "unklar",
+  "wuerdigung": "[COI-Prüfung 03.12.2026] PMC ohne Volltext; Verlagsseite nicht zugänglich (Zugriffssperre bzw. Paywall) – bleibt unklar."
+ },
+ "39138889": {
+  "final": "unklar",
+  "wuerdigung": "[COI-Prüfung 03.12.2026] PMC ohne Volltext; Verlagsseite nicht zugänglich (Zugriffssperre bzw. Paywall) – bleibt unklar."
+ },
+ "34581546": {
+  "final": "unklar",
+  "wuerdigung": "[COI-Prüfung 03.12.2026] PMC ohne Volltext; Verlagsseite nicht zugänglich (Zugriffssperre bzw. Paywall) – bleibt unklar."
+ },
+ "42508809": {
+  "final": "keine",
+  "wuerdigung": "[COI-Prüfung 03.12.2026] Verlagsseite (OUP): keine Interessenkonflikte, keine externe Förderung (aus der Seitenzusammenfassung, nicht wörtlich geprüft)."
+ },
+ "38015240": {
+  "final": "unklar",
+  "wuerdigung": "[COI-Prüfung 03.12.2026] PMC ohne verwertbare COI-Angabe; nicht empfehlungstragend, Verlagsseite nicht geprüft – bleibt unklar."
+ },
+ "38874038": {
+  "final": "unklar",
+  "wuerdigung": "[COI-Prüfung 03.12.2026] PMC ohne verwertbare COI-Angabe; nicht empfehlungstragend, Verlagsseite nicht geprüft – bleibt unklar."
+ },
+ "38980968": {
+  "final": "unklar",
+  "wuerdigung": "[COI-Prüfung 03.12.2026] PMC ohne verwertbare COI-Angabe; nicht empfehlungstragend, Verlagsseite nicht geprüft – bleibt unklar."
+ },
+ "39576658": {
+  "final": "unklar",
+  "wuerdigung": "[COI-Prüfung 03.12.2026] PMC ohne Volltext; Verlagsseite nicht zugänglich (Zugriffssperre bzw. Paywall) – bleibt unklar."
+ },
+ "40412099": {
+  "final": "unklar",
+  "wuerdigung": "[COI-Prüfung 03.12.2026] PMC ohne verwertbare COI-Angabe; nicht empfehlungstragend, Verlagsseite nicht geprüft – bleibt unklar."
+ },
+ "40461092": {
+  "final": "unklar",
+  "wuerdigung": "[COI-Prüfung 03.12.2026] PMC ohne verwertbare COI-Angabe; nicht empfehlungstragend, Verlagsseite nicht geprüft – bleibt unklar."
+ },
+ "40516032": {
+  "final": "unklar",
+  "wuerdigung": "[COI-Prüfung 03.12.2026] PMC ohne verwertbare COI-Angabe; nicht empfehlungstragend, Verlagsseite nicht geprüft – bleibt unklar."
+ },
+ "42226400": {
+  "final": "unklar",
+  "wuerdigung": "[COI-Prüfung 03.12.2026] PMC ohne verwertbare COI-Angabe; nicht empfehlungstragend, Verlagsseite nicht geprüft – bleibt unklar."
+ }
+}

@@ -1,0 +1,961 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Testindikation – Vitamin-D-Leitlinie</title><meta name="description" content="Vitamin D: Prävention, Testung und hausärztliche Versorgung bei Indikationsgruppen. Fassung 1.0 · formell keine S2e-Leitlinie · nicht verabschiedet · nicht im AWMF-Register · eingefroren am 03.12.2026."><style>
+:root{--paper:#fff;--ink:#151515;--ink2:#4b4b48;--rule:#cdcdc8;--rule2:#e6e6e1;--link:#1b3d63;--link-h:#0c2340;
+--serif:Charter,"Bitstream Charter","Sitka Text",Cambria,"Iowan Old Style","Noto Serif",Georgia,serif;
+--sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;--measure:40rem;--rn:4.25rem}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-padding-top:5.5rem}
+body{margin:0;background:var(--paper);color:var(--ink);font:1.0625rem/1.58 var(--serif);font-kerning:normal;text-rendering:optimizeLegibility}
+::selection{background:#d6e0ea;color:var(--ink)}
+a{color:var(--link);text-decoration-thickness:.06em;text-underline-offset:.18em}a:hover{color:var(--link-h);text-decoration-thickness:.1em}
+:focus-visible{outline:2px solid var(--link);outline-offset:3px}
+.skip{position:absolute;left:1rem;top:-4rem;background:var(--ink);color:#fff;padding:.5rem .9rem;font:600 .9rem var(--sans);z-index:9}.skip:focus{top:.6rem}.skip:hover{color:#fff}
+/* Kopf */
+.kopf{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--ink)}
+.kopf-in{max-width:76rem;margin:auto;padding:.7rem 1.25rem .65rem;display:flex;flex-wrap:wrap;align-items:baseline;gap:.35rem 2rem}
+.marke{font:700 1.05rem/1.2 var(--serif);color:var(--ink);text-decoration:none;letter-spacing:.005em;margin-right:auto}
+.marke span{font:400 .8rem var(--sans);color:var(--ink2);margin-left:.6rem;letter-spacing:0}
+.hauptnav{display:flex;flex-wrap:wrap;gap:.2rem 1.35rem;font:500 .875rem/1.4 var(--sans)}
+.hauptnav a{color:var(--ink2);text-decoration:none;padding:.15rem 0;border-bottom:2px solid transparent}
+.hauptnav a:hover{color:var(--ink);border-bottom-color:var(--rule)}
+.hauptnav a[aria-current]{color:var(--ink);border-bottom-color:var(--ink)}
+/* Seite */
+.seite{max-width:76rem;margin:auto;padding:2.25rem 1.25rem 4rem}
+.mit-toc{display:grid;grid-template-columns:14.5rem minmax(0,1fr);gap:0 2.5rem}
+.toc{position:sticky;top:4.6rem;align-self:start;max-height:calc(100vh - 5.5rem);overflow:auto;font:.8125rem/1.4 var(--sans);padding:.2rem .5rem 1rem 0;scrollbar-width:thin;scrollbar-color:var(--rule) transparent}
+.toc h2{font:700 .875rem var(--serif);color:var(--ink);margin:0 0 .6rem;border:0;padding:0}
+.toc ol{list-style:none;margin:0;padding:0}.toc li{margin:0}.toc ol ol{padding-left:.8rem;margin:.1rem 0 .3rem}
+.toc a{display:block;color:var(--ink2);text-decoration:none;padding:.18rem 0 .18rem .6rem;border-left:1px solid var(--rule2)}
+.toc a:hover{color:var(--ink);border-left-color:var(--ink2)}.toc a[aria-current]{color:var(--ink);font-weight:600;border-left:2px solid var(--ink);padding-left:calc(.6rem - 1px)}
+.toc-mobil{display:none}
+/* Satzspalte mit Randspalte */
+.text{display:grid;grid-template-columns:var(--rn) minmax(0,var(--measure)) minmax(0,1fr);min-width:0}
+.text>*{grid-column:2}.text>.breit,.text>pre{grid-column:2/4}
+.text h1{font:700 2rem/1.15 var(--serif);font-size:clamp(1.75rem,1.2rem + 1.6vw,2.35rem);letter-spacing:-.012em;margin:0 0 1.2rem;text-wrap:balance}
+.text h1:not(:first-of-type){margin-top:3.2rem;padding-top:1rem;border-top:3px double var(--ink);font-size:1.6rem}
+.text>.pdf-hinweis{margin:-.4rem 0 1.6rem;font:500 .875rem/1.4 var(--sans)}
+.text h2{font:700 1.4rem/1.25 var(--serif);margin:2.8rem 0 .8rem;padding-top:.55rem;border-top:1px solid var(--ink);text-wrap:balance}
+.text h3{font:700 1.1rem/1.3 var(--serif);margin:2rem 0 .5rem}
+.text h4{font:600 .95rem var(--sans);margin:1.4rem 0 .4rem}
+.text p,.text ul,.text ol{margin:0 0 .8rem}.text li{margin:.15rem 0}.text li>p{margin:.2rem 0}
+.text strong{font-weight:700}
+blockquote{margin:1.3rem 0;padding:.75rem 0 .7rem;border-top:2px solid var(--ink);border-bottom:1px solid var(--rule)}
+blockquote p{margin:.3rem 0}blockquote>:first-child{margin-top:0}blockquote>:last-child{margin-bottom:0}
+blockquote.empf{position:relative;background:none;padding:.85rem 0 .8rem;border-top:1px solid var(--ink);border-bottom:1px solid var(--rule)}
+blockquote.empf+blockquote.empf{border-top:0;margin-top:-1.2rem}
+.empf-kopf{position:relative}.empf .empf-kopf:not(:first-child){margin-top:1.1rem;padding-top:.8rem;border-top:1px solid var(--rule)}
+.rn{position:absolute;left:calc(-1 * var(--rn));top:.12rem;width:calc(var(--rn) - .9rem);text-align:right;font:700 .875rem/1.2 var(--sans);color:var(--ink);text-decoration:none;font-variant-numeric:tabular-nums}
+.rn:hover{text-decoration:underline}.empf .empf-kopf:not(:first-child) .rn{top:.92rem}
+.breit{overflow-x:auto;margin:1.1rem 0 1.3rem;scrollbar-width:thin;scrollbar-color:var(--rule) transparent}
+table{border-collapse:collapse;width:100%;font:.84rem/1.42 var(--sans);font-variant-numeric:tabular-nums}
+th,td{padding:.42rem .6rem;text-align:left;vertical-align:top;border-bottom:1px solid var(--rule2)}
+thead th{border-bottom:1.5px solid var(--ink);border-top:1.5px solid var(--ink);font-weight:600;background:none}
+tbody tr:last-child td{border-bottom:1px solid var(--ink)}
+code{font:.86em/1.4 ui-monospace,"Cascadia Mono",Consolas,monospace}
+pre{border-top:1px solid var(--ink);border-bottom:1px solid var(--rule);padding:.8rem 0;overflow-x:auto;font-size:.82rem;line-height:1.4}pre code{background:none;padding:0}
+hr{border:0;border-top:1px solid var(--rule);margin:2rem 0}
+/* Fuß */
+.fuss{border-top:1px solid var(--ink);font:.8125rem/1.55 var(--sans);color:var(--ink2)}
+.fuss-in{max-width:76rem;margin:auto;padding:1.2rem 1.25rem 2.5rem;display:flex;flex-wrap:wrap;gap:.4rem 2rem;justify-content:space-between}
+.fuss a{color:var(--ink2)}.fuss p{margin:0}
+/* Startseite und Übersicht */
+.titelblatt{padding:1rem 0 2rem;border-bottom:3px double var(--ink);margin-bottom:2.4rem}
+.titelblatt h1{font:700 4rem/1 var(--serif);font-size:clamp(2.6rem,1.6rem + 4vw,4.4rem);letter-spacing:-.025em;margin:0 0 .9rem}
+.titelblatt .untertitel{font:400 clamp(1.2rem,1rem + .8vw,1.55rem)/1.3 var(--serif);margin:0 0 1.1rem;max-width:34ch;text-wrap:balance}
+.titelblatt .status{font:500 .875rem/1.5 var(--sans);color:var(--ink2);margin:0}
+.register{list-style:none;margin:0 0 2.6rem;padding:0;border-top:1px solid var(--ink);max-width:52rem}
+.register li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.3rem 2rem;align-items:baseline;padding:1rem 0 1.05rem;border-bottom:1px solid var(--rule)}
+.register h3{font:700 1.2rem/1.2 var(--serif);margin:0}.register h3 a{color:var(--ink);text-decoration:none}.register h3 a:hover{text-decoration:underline}
+.register .beschr{grid-column:1;margin:.2rem 0 0;color:var(--ink2)}
+.register .wege{grid-column:2;grid-row:1/3;display:flex;gap:1.1rem;font:600 .875rem/1.3 var(--sans);white-space:nowrap;align-self:center}
+.register .wege a{padding:.45rem 0}
+.register .wege small{font-weight:400;color:var(--ink2)}
+.zweispaltig{display:grid;grid-template-columns:minmax(0,var(--measure)) minmax(0,1fr);gap:0 3.5rem}
+.kernsaetze ol{padding-left:1.3rem;margin:0}.kernsaetze li{margin:0 0 .7rem}
+.verzeichnis h3{font:italic 400 1.05rem var(--serif);color:var(--ink2);margin:1.6rem 0 .35rem}
+.verzeichnis ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule)}
+.verzeichnis li{padding:.5rem 0;border-bottom:1px solid var(--rule2)}
+.verzeichnis li a{font-weight:700}.verzeichnis li span{display:block;font-size:.875rem;color:var(--ink2)}
+.abschnitt-titel{font:700 1.6rem/1.2 var(--serif);margin:0 0 1rem;padding-top:.55rem;border-top:1px solid var(--ink)}.titelblatt+.abschnitt-titel{border-top:0;padding-top:0}
+.hinweis{font:.9375rem/1.5 var(--serif);color:var(--ink2)}
+@media (max-width:68rem){.mit-toc{display:block}.toc{display:none}
+.toc-mobil{display:block;margin:0 0 1.6rem;border-top:1px solid var(--ink);border-bottom:1px solid var(--rule);font:.875rem/1.4 var(--sans)}
+.toc-mobil summary{cursor:pointer;padding:.7rem 0;font-weight:600;list-style:none;display:flex;align-items:center;gap:.6rem}.toc-mobil summary::-webkit-details-marker{display:none}.toc-mobil summary::before{content:"";width:.45rem;height:.45rem;border-right:1.5px solid var(--ink);border-bottom:1.5px solid var(--ink);transform:rotate(-45deg);transition:transform .15s ease-out}.toc-mobil[open] summary::before{transform:rotate(45deg)}
+.toc-mobil ol{list-style:none;margin:0 0 .8rem;padding:0}.toc-mobil ol ol{padding-left:1rem}.toc-mobil a{display:block;padding:.3rem 0;color:var(--ink2)}
+.zweispaltig{display:block}}
+@media (max-width:44rem){.kopf{position:static}.text{display:block}.rn{position:static;display:inline-block;width:auto;margin:0 .5rem .2rem 0;padding:.05rem .4rem;border:1px solid var(--ink);font-size:.8rem}
+.register li{grid-template-columns:1fr}.register .wege{grid-column:1;grid-row:auto;margin-top:.5rem;flex-wrap:wrap}
+.seite{padding-top:1.4rem}.marke span{display:block;margin:.15rem 0 0}}
+/* Kurzfassungen: serifenlos, für den Druck auf je zwei Seiten abgestimmt */
+body.kitteltasche,body.patienteninfo{font-family:var(--sans)}
+body.kitteltasche .text h1,body.kitteltasche .text h2,body.kitteltasche .text h3,body.patienteninfo .text h1,body.patienteninfo .text h2,body.patienteninfo .text h3{font-family:var(--sans)}
+@media print{.kopf,.fuss,.toc,.toc-mobil,.skip,.pdf-hinweis{display:none!important}
+body{background:var(--paper);color:var(--ink);font-size:10.5pt}.seite{max-width:none;padding:0}.mit-toc{display:block}
+.text{display:block}.rn{position:static;display:inline;margin-right:.4em;font-size:inherit;color:var(--ink)}
+.breit{overflow:visible}table{font-size:9pt}blockquote{background:none}a{color:var(--ink);text-decoration:none}
+h2{break-after:avoid}tr,blockquote{break-inside:avoid}pre{font-size:7.5pt;white-space:pre}
+body.kitteltasche{font-size:7.1pt;line-height:1.22}body.kitteltasche table{font-size:6.8pt;margin:.25rem 0}body.kitteltasche td,body.kitteltasche th{padding:1px 3px}body.kitteltasche .text h1{font-size:12pt;margin:0}body.kitteltasche .text h2{font-size:9.5pt;margin:.5rem 0 .2rem;padding-top:.15rem}body.kitteltasche p,body.kitteltasche ol,body.kitteltasche ul{margin:.2rem 0}body.kitteltasche .breit{margin:.25rem 0}
+body.patienteninfo{font-size:9.4pt;line-height:1.35}body.patienteninfo .text h1{font-size:15pt;margin:0 0 .3rem}body.patienteninfo .text h2{font-size:11.5pt;margin:.7rem 0 .2rem;padding-top:.15rem}body.patienteninfo table{font-size:8.8pt}body.patienteninfo td{padding:3px 5px}body.patienteninfo p,body.patienteninfo ul{margin:.25rem 0}body.patienteninfo .breit{margin:.3rem 0}}
+@media print{body.kitteltasche .text h2,body.patienteninfo .text h2{border-top:0;padding-top:0}body.kitteltasche th,body.patienteninfo th{padding:2px 4px}body.patienteninfo th{padding:3px 5px}body.kitteltasche thead th,body.patienteninfo thead th{border-width:1px}body.kitteltasche blockquote,body.patienteninfo blockquote{padding:.3rem .55rem;margin:.35rem 0}body.patienteninfo .text h1{margin-bottom:.2rem}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@page{margin:11mm}
+</style></head><body class="testindikation"><a class="skip" href="#inhalt">Zum Inhalt springen</a><header class="kopf"><div class="kopf-in"><a class="marke" href="index.html">Vitamin D<span>Leitlinie · Fassung 1.0</span></a><nav class="hauptnav" aria-label="Hauptnavigation"><a href="leitlinie.html">Leitlinie</a><a href="kitteltasche.html">Kitteltasche</a><a href="patienteninfo.html">Patienteninformation</a><a href="literatur.html">Literatur</a><a href="methodik.html" aria-current=page>Methodik und Evidenz</a></nav></div></header><div class="seite mit-toc"><nav class="toc" aria-label="Inhalt dieser Seite"><h2>Inhalt</h2><ol><li><a href="#0-kernaussagen">0 Kernaussagen</a></li><li><a href="#1-methodik">1 Methodik</a></li><li><a href="#2-inventar-testindikationen-in-leitlinien-positionspapieren-und-bei-kostentragern">2 Inventar: Testindikationen in Leitlinien, Positionspapieren und bei Kostenträgern</a></li><li><a href="#3-querschnittsevidenz-zum-test-selbst">3 Querschnittsevidenz zum Test selbst</a><ol><li><a href="#31-uberdiagnostik-und-kaskaden-beobachtungsstudien">3.1 Überdiagnostik und Kaskaden (Beobachtungsstudien)</a></li><li><a href="#32-deimplementierung-was-wirkt">3.2 Deimplementierung: was wirkt</a></li><li><a href="#33-diagnostische-aussagekraft">3.3 Diagnostische Aussagekraft</a></li></ol></li><li><a href="#4-evidenz-je-kandidaten-indikation-kurzfassung">4 Evidenz je Kandidaten-Indikation (Kurzfassung)</a><ol><li><a href="#41-unspezifische-beschwerden">4.1 Unspezifische Beschwerden</a></li><li><a href="#42-muskuloskelettal">4.2 Muskuloskelettal</a></li><li><a href="#43-laborkonstellationen">4.3 Laborkonstellationen</a></li><li><a href="#44-malabsorption-und-bariatrie">4.4 Malabsorption und Bariatrie</a></li><li><a href="#45-ckd">4.5 CKD</a></li><li><a href="#46-medikamente">4.6 Medikamente</a></li><li><a href="#47-kontrollen">4.7 Kontrollen</a></li><li><a href="#48-hochdosis-und-calcifediol-selbstmedikation">4.8 Hochdosis- und Calcifediol-Selbstmedikation</a></li><li><a href="#49-schwangerschaft-kinder-ohne-symptome-adipositas-dunkle-haut-pflegeheim">4.9 Schwangerschaft, Kinder ohne Symptome, Adipositas, dunkle Haut, Pflegeheim</a></li><li><a href="#410-patientenwunsch">4.10 Patientenwunsch</a></li></ol></li><li><a href="#5-entscheidungstabelle">5 Entscheidungstabelle</a></li><li><a href="#6-formulierungsvorschlag-e14e15">6 Formulierungsvorschlag E14/E15</a></li><li><a href="#7-limitationen-und-offene-punkte">7 Limitationen und offene Punkte</a></li></ol></nav><main id="inhalt" class="text"><details class="toc-mobil"><summary>Inhalt dieser Seite</summary><ol><li><a href="#0-kernaussagen">0 Kernaussagen</a></li><li><a href="#1-methodik">1 Methodik</a></li><li><a href="#2-inventar-testindikationen-in-leitlinien-positionspapieren-und-bei-kostentragern">2 Inventar: Testindikationen in Leitlinien, Positionspapieren und bei Kostenträgern</a></li><li><a href="#3-querschnittsevidenz-zum-test-selbst">3 Querschnittsevidenz zum Test selbst</a><ol><li><a href="#31-uberdiagnostik-und-kaskaden-beobachtungsstudien">3.1 Überdiagnostik und Kaskaden (Beobachtungsstudien)</a></li><li><a href="#32-deimplementierung-was-wirkt">3.2 Deimplementierung: was wirkt</a></li><li><a href="#33-diagnostische-aussagekraft">3.3 Diagnostische Aussagekraft</a></li></ol></li><li><a href="#4-evidenz-je-kandidaten-indikation-kurzfassung">4 Evidenz je Kandidaten-Indikation (Kurzfassung)</a><ol><li><a href="#41-unspezifische-beschwerden">4.1 Unspezifische Beschwerden</a></li><li><a href="#42-muskuloskelettal">4.2 Muskuloskelettal</a></li><li><a href="#43-laborkonstellationen">4.3 Laborkonstellationen</a></li><li><a href="#44-malabsorption-und-bariatrie">4.4 Malabsorption und Bariatrie</a></li><li><a href="#45-ckd">4.5 CKD</a></li><li><a href="#46-medikamente">4.6 Medikamente</a></li><li><a href="#47-kontrollen">4.7 Kontrollen</a></li><li><a href="#48-hochdosis-und-calcifediol-selbstmedikation">4.8 Hochdosis- und Calcifediol-Selbstmedikation</a></li><li><a href="#49-schwangerschaft-kinder-ohne-symptome-adipositas-dunkle-haut-pflegeheim">4.9 Schwangerschaft, Kinder ohne Symptome, Adipositas, dunkle Haut, Pflegeheim</a></li><li><a href="#410-patientenwunsch">4.10 Patientenwunsch</a></li></ol></li><li><a href="#5-entscheidungstabelle">5 Entscheidungstabelle</a></li><li><a href="#6-formulierungsvorschlag-e14e15">6 Formulierungsvorschlag E14/E15</a></li><li><a href="#7-limitationen-und-offene-punkte">7 Limitationen und offene Punkte</a></li></ol></details><h1 id="operationalisierte-indikationsliste-zur-25ohd-bestimmung">Operationalisierte Indikationsliste zur 25(OH)D-Bestimmung</h1>
+<p>Stand: 26.10.2026 · Arbeitsstand für E14/E15 des Entwurfs () · Rohdaten: <code>suchanfragen.json</code>, <code>treffer.jsonl</code> (580 eindeutige PubMed-Treffer, 12 Suchanfragen, 2010–10/2026)</p>
+<h2 id="0-kernaussagen">0 Kernaussagen</h2>
+<ol>
+<li><strong>Leitlinien nennen fast nie Testindikationen, die auf Outcome-Evidenz beruhen.</strong> Alle konkreten Listen (ES2011, KDIGO, Bariatrie, Hypopara, NICE CKS, DVO) sind Expertenkonsens. Kein RCT vergleicht für irgendeine Gruppe „Test-and-treat“ mit „empirischer Gabe“ (ES2024, Fragen 12–14: ⊕◯◯◯).</li>
+<li>Ein Test ist nur dann sinnvoll, wenn <strong>eines von drei Kriterien</strong> erfüllt ist:<ul>
+<li><strong>(I) Differenzialdiagnose:</strong> Das Ergebnis klärt eine bereits vorhandene Laborauffälligkeit oder einen klinischen Befund (Hypo-/Hyperkalzämie, Hypophosphatämie, erhöhte knöcherne AP, erhöhtes PTH, Rachitis- oder Osteomalazie-Verdacht).</li>
+<li><strong>(II) Dosissteuerung:</strong> Eine niedrige Standarddosis reicht erwartbar nicht aus, und Unter- wie Überdosierung schaden messbar (Malabsorption, Bariatrie, CKD G3–5D, Hypoparathyreoidismus, therapeutische Hochdosis).</li>
+<li><strong>(III) Sicherheit:</strong> Es besteht Verdacht auf Intoxikation, oder vor einer Therapie mit relevantem Hypokalzämie-Risiko ist eine empirische Gabe nicht möglich oder nicht ausreichend.</li>
+</ul>
+</li>
+<li>Gilt keines davon, ist die <strong>empirische Gabe der Tagesbedarfsdosis (800–1000 IE/d)</strong> billiger und risikoärmer; vergleichende Endpunktstudien fehlen, die Gleichwertigkeit ist eine Annahme (Kategorie B). Bei unspezifischen Beschwerden ist der Test nicht indiziert (Kategorie C).</li>
+<li><strong>Real-World-Daten:</strong> 56–76 % aller Tests erfolgen ohne Indikation, 25–58 % sind Wiederholungstests. Nicht indizierte Tests lösen Versorgungskaskaden aus. Erstattungsbeschränkungen und Peer-Feedback senken das Testvolumen wirksam, reine Information kaum (Abschnitt 3).</li>
+</ol>
+<h2 id="1-methodik">1 Methodik</h2>
+<ul>
+<li><strong>Inventar</strong> (Abschnitt 2): Leitlinien und Positionspapiere aus dem Projekt (ES2024-Volltext, Entwurf v0.2 mit DVO, KVB und BfR) plus Fachwissen. <strong>Der Wortlaut externer Leitlinien, die nicht im Projekt liegen, ist sinngemäß wiedergegeben und mit „(V)“ markiert. Vor einer Übernahme in die Leitlinie muss er am Original verifiziert werden.</strong></li>
+<li><strong>PubMed</strong> über , 12 Suchanfragen: T1 Test-Utilization/Low-value Care, T2 Deimplementierungs-Interventionen, T3 Müdigkeit/Schmerz/Fibromyalgie, T4 Haarausfall, T5 Bariatrie, T6 Antiresorptiva und Hypokalzämie, T7 Wiederholungstests, T8 Assay-Variabilität, T9 Rachitis/AP, T10 CKD, T11 Depression, T12 Intoxikation/Hyperkalzämie. Zeitraum 2010–10/2026, damit auch Versorgungsforschung vor dem Projektzeitraum erfasst ist.</li>
+<li><strong>Ausschluss:</strong> Fallberichte, Editorials, Kommentare und reine Übersichten ohne Daten. Narrative Übersichten sind nur als Kontext genannt.</li>
+<li><strong>Gelesen:</strong> 55 Abstracts mit COI-Feld und Förderangaben.</li>
+<li><strong>COI-Würdigung:</strong> „k. A.“ heißt, dass PubMed kein COI-Feld enthält. Das ist kein Beleg für fehlende Interessenkonflikte. Herstellerförderung oder -beteiligung ist ausdrücklich vermerkt.</li>
+<li><strong>Evidenzsicherheit</strong> (GRADE-angelehnt) bezieht sich auf die Frage, <strong>ob das Testergebnis patientenrelevante Outcomes verbessert</strong>, nicht auf die Prävalenz eines Mangels:<ul>
+<li>⊕⊕⊕◯ moderat</li>
+<li>⊕⊕◯◯ niedrig</li>
+<li>⊕◯◯◯ sehr niedrig</li>
+<li><strong>K</strong> = Expertenkonsens, aber pathophysiologisch zwingend (z. B. Differenzialdiagnose der Hyperkalzämie)</li>
+</ul>
+</li>
+<li><strong>Nicht geleistet:</strong> Volltext-Screening und systematische Seitenrecherche zu Saisonalität. Für AGA und ECCO liegt kein Primärdokument vor (Abschnitt 7).</li>
+</ul>
+<h2 id="2-inventar-testindikationen-in-leitlinien-positionspapieren-und-bei-kostentragern">2 Inventar: Testindikationen in Leitlinien, Positionspapieren und bei Kostenträgern</h2>
+<div class="breit" tabindex="0" role="region" aria-label="Tabelle">
+<table>
+<thead>
+<tr>
+<th>Quelle</th>
+<th>Genannte Testindikationen (Wortlaut/sinngemäß)</th>
+<th>Evidenzbasis der Quelle</th>
+<th>COI-Hinweis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Endocrine Society 2024</strong> (Demay et al., PMID 38828931; Volltext )</td>
+<td>Gegen Routinetest bei &lt; 50 J., 50–74 J., ≥ 75 J., Schwangeren, Adipositas, dunkler Haut („suggest against routine 25(OH)D testing“, 2 ⊕◯◯◯). Nicht anwendbar bei „established indications for 25(OH)D testing (eg, hypocalcemia)“ und bei Erkrankungen, „known to negatively impact vitamin D physiology“. <strong>Keine Positivliste.</strong></td>
+<td>Systematische Reviews, GRADE; für Screening-Fragen kein RCT</td>
+<td>COI-Management nach ES-Policy; Panel-COI im Volltext offengelegt (siehe Projekt-COI-Register)</td>
+</tr>
+<tr>
+<td><strong>Endocrine Society 2011</strong> (Holick et al., JCEM 2011;96:1911, PMID 21646368)</td>
+<td>„Screening“ nur bei Risiko: Rachitis, Osteomalazie, Osteoporose, CKD, Leberinsuffizienz, Malabsorption (CF, CED, M. Crohn, bariatrische OP, Strahlenenteritis), Hyperparathyreoidismus, Medikamente (Antikonvulsiva, Glukokortikoide, HIV-Medikamente, Antimykotika, Colestyramin), Afroamerikaner/Hispanics, Schwangere/Stillende, Ältere mit Stürzen oder atraumatischen Frakturen, Adipositas (BMI &gt; 30), granulomatöse Erkrankungen, einige Lymphome (V)</td>
+<td>Überwiegend Expertenmeinung; „Risikogruppe = Testindikation“ ohne Outcome-Daten. Von ES2024 für Schwangere, Adipositas, dunkle Haut und Ältere <strong>ausdrücklich zurückgenommen</strong></td>
+<td>Erstautor mit umfangreichen Industrie- und Laborbeziehungen (in der Publikation offengelegt). Hohes Bias-Risiko für Testausweitung</td>
+</tr>
+<tr>
+<td><strong>USPSTF 2021</strong> (JAMA 2021;325:1436)</td>
+<td>Screening asymptomatischer Erwachsener: <strong>I-Statement</strong> (Evidenz unzureichend) (V)</td>
+<td>Systematischer Review, kein Nutzen- oder Schadensnachweis</td>
+<td>gering</td>
+</tr>
+<tr>
+<td><strong>NICE CKS „Vitamin D deficiency in adults“</strong> (V)</td>
+<td>Testen bei Symptomen oder Zeichen von Osteomalazie/Mangel; bei Knochenerkrankung, wenn eine Korrektur vor spezifischer Therapie nötig ist (z. B. vor Zoledronat/Denosumab); bei Erkrankungen, deren Therapie den Status braucht. <strong>Asymptomatische Risikopersonen nicht testen, sondern supplementieren.</strong> Kontrolle nicht routinemäßig; ggf. Calcium nach 1 Monat Aufsättigung</td>
+<td>Konsens (NOS-Leitfaden 2013/2020)</td>
+<td>gering</td>
+</tr>
+<tr>
+<td><strong>DVO-Leitlinie Osteoporose 2023</strong> (S3)</td>
+<td>Basislabor; 25(OH)D „in ausgewählten Fällen“ (B), gezielt bei Hypo- oder Hyperkalzämie (aus Entwurf v0.2)</td>
+<td>Konsens innerhalb der S3</td>
+<td>DVO-COI-Tabelle (projektintern)</td>
+</tr>
+<tr>
+<td><strong>KDIGO CKD-MBD 2017</strong> (Update 4.1.x) (V)</td>
+<td>CKD G3a–G5D: 25(OH)D „might be measured“, Wiederholung nach Ausgangswert und Intervention (2C); Mangel wie in der Allgemeinbevölkerung behandeln</td>
+<td>2C, Surrogate (PTH)</td>
+<td>KDIGO-COI-Policy</td>
+</tr>
+<tr>
+<td><strong>ESE-Leitlinie Hypoparathyreoidismus</strong> (2022, Update 2025) (V)</td>
+<td>25(OH)D bestimmen und &gt; 50 nmol/L halten, Kontrolle im Verlauf (bei aktivem D-Hormon)</td>
+<td>Konsens, sehr niedrige Evidenz</td>
+<td>ESE-Deklaration; einzelne Autoren mit Beziehungen zu Herstellern von PTH-Analoga</td>
+</tr>
+<tr>
+<td><strong>Bariatrie: ASMBS 2019/2020, BOMSS 2020</strong> (V)</td>
+<td>Präoperativ bestimmen; postoperativ nach 3, 6 und 12 Monaten, dann jährlich; Dosis nach Spiegel titrieren (3000–6000 IE/d)</td>
+<td>Kohorten/Konsens</td>
+<td>Fachgesellschaft; teilweise Industrieförderung der Gesellschaften</td>
+</tr>
+<tr>
+<td><strong>Internationaler PHPT-Workshop 2022</strong> (Bilezikian et al., JBMR 2022) (V)</td>
+<td>Bei pHPT 25(OH)D bestimmen und auf &gt; 50–75 nmol/L anheben (beeinflusst die Interpretation des PTH und die Indikation zur OP)</td>
+<td>Kohorten, kleine RCTs</td>
+<td>Autoren teils mit Industriebezug (Takeda/Ascendis)</td>
+</tr>
+<tr>
+<td><strong>Global Consensus Nutritional Rickets 2016</strong> (Munns et al., JCEM 2016; PMID 26745253)</td>
+<td>Rachitis-Diagnose: Anamnese, Klinik, Ca/P/AP/PTH/25(OH)D <strong>plus Röntgen</strong>. Kein Screening gesunder Kinder; Prophylaxe ohne Test</td>
+<td>Konsens, Beobachtungsstudien</td>
+<td>mehrere Autoren mit Industriebezug (offengelegt)</td>
+</tr>
+<tr>
+<td><strong>ESPGHAN/AGA/ECCO (CED, Zöliakie, CF)</strong> (V)</td>
+<td>Periodische Bestimmung bei CED mit Risikofaktoren (Steroide, Resektion), bei Zöliakie bei Diagnose, bei CF jährlich (CF Foundation/ECFS)</td>
+<td>Konsens</td>
+<td>nicht geprüft</td>
+</tr>
+<tr>
+<td><strong>Choosing Wisely USA (ASCP 2013), Choosing Wisely Canada, smarter medicine CH; „Klug entscheiden“ (DGIM/DGE)</strong> (V)</td>
+<td>„Don’t order population-based screening for vitamin D deficiency“; Kanada: nicht bei geringem Risiko testen. „Klug entscheiden“ (Endokrinologie): keine Bestimmung bei asymptomatischen Personen ohne Risikofaktoren</td>
+<td>Konsens, Versorgungsdaten</td>
+<td>gering</td>
+</tr>
+<tr>
+<td><strong>Belgian Bone Club 2024</strong> (PMC11313844) (V, Volltext nicht geprüft)</td>
+<td>Testen nur bei Risikopersonen, bei denen das Ergebnis die Therapie ändert (Osteoporose vor Therapie, Malabsorption, CKD, Hyperparathyreoidismus, Medikamente); ansonsten empirische Gabe bei Älteren und Pflegeheimbewohnern</td>
+<td>Konsens + Literaturreview</td>
+<td>Autoren mit Industriebezug (Knochenmedikamente) – zu prüfen</td>
+</tr>
+<tr>
+<td><strong>KBV/KVB 02/2026 (GKV, EBM 32413)</strong></td>
+<td>Kassenleistung <strong>nur bei hinreichendem Verdacht</strong> auf Mangel (Beispiel Niereninsuffizienz); chronische Erkrankung allein (z. B. Asthma) kein Grund; Patientenwunsch = IGeL (aus Entwurf v0.2)</td>
+<td>Abrechnungsregel</td>
+<td>–</td>
+</tr>
+<tr>
+<td><strong>BfR-FAQ 12/2025</strong></td>
+<td>Keine Routine-Bestimmung bei Gesunden; Supplement-Höchstmengen</td>
+<td>Risikobewertung</td>
+<td>–</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Befund zum Inventar:</strong> Die Listen haben zwei Logiken. ES2011 und Teile der Fachgesellschaften gehen nach dem Muster „Risikogruppe → testen“. NICE, ES2024, Choosing Wisely und die KVB gehen nach dem Muster „Risikogruppe → empirisch geben; testen nur, wenn das Ergebnis etwas ändert“. Die zweite Logik ist mit dem Leitprinzip (geringstes Risiko, geringster Ressourcenverbrauch) konsistent und wird hier übernommen.</p>
+<h2 id="3-querschnittsevidenz-zum-test-selbst">3 Querschnittsevidenz zum Test selbst</h2>
+<h3 id="31-uberdiagnostik-und-kaskaden-beobachtungsstudien">3.1 Überdiagnostik und Kaskaden (Beobachtungsstudien)</h3>
+<div class="breit" tabindex="0" role="region" aria-label="Tabelle">
+<table>
+<thead>
+<tr>
+<th>PMID</th>
+<th>Studie</th>
+<th>Ergebnis</th>
+<th>COI</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>40806133</td>
+<td>Kohorte Queensland 2025, n = 35 250</td>
+<td>56 % der Ersttests ohne Indikation; 58 % mit Wiederholungstest, davon 56 % nach Normalbefund; nur 2/3 der Mangelfälle kontrolliert</td>
+<td>NHMRC; ein Autor mit Beraterhonorar (nicht themenbezogen)</td>
+</tr>
+<tr>
+<td>39900049</td>
+<td>Querschnitt Argentinien 2025</td>
+<td>66 % (95 % KI 60–72) ohne rechtfertigende Indikation</td>
+<td>k. A.</td>
+</tr>
+<tr>
+<td>33246469</td>
+<td>Querschnitt Schweiz 2020, n = 200 000</td>
+<td>Testrate 14 → 20 %; ca. 90 Mio. CHF/Jahr</td>
+<td>keine; Swiss Medical Board</td>
+</tr>
+<tr>
+<td>35998953</td>
+<td>Triple-Bottom-Line-Analyse Australien 2022</td>
+<td>76,5 % der Tests ohne Nettonutzen; &gt; 87 Mio. AUD, ca. 29–42 t CO₂e</td>
+<td>keine</td>
+</tr>
+<tr>
+<td>32675268</td>
+<td>Kohorte USA 2020</td>
+<td>Nach nicht indizierten Tests 85 verschiedene Versorgungspfade, 1,6 Folgeleistungen pro Patient → <strong>Kaskade</strong></td>
+<td>keine</td>
+</tr>
+<tr>
+<td>34271597</td>
+<td>Irland 2021</td>
+<td>25 % retestet, 12 % &lt; 3 Monate, 57 % der Retests bei Normalbefund</td>
+<td>k. A.</td>
+</tr>
+<tr>
+<td>37197895</td>
+<td>Pädiatrie Victoria 2023</td>
+<td>Testvolumen 30-fach gestiegen, Anteil niedriger Werte unverändert; Kontrolle bei Mangel nur in 3,9 %</td>
+<td>keine</td>
+</tr>
+<tr>
+<td>26217398</td>
+<td>Primärversorgung UK 2015</td>
+<td>11-facher Anstieg; Trefferquote pro Test sinkt</td>
+<td>k. A.</td>
+</tr>
+<tr>
+<td>42145024</td>
+<td>Barcelona 2026, 185 604 Tests</td>
+<td>+54 % Tests; Werte &gt; 100 ng/mL mehr als verdoppelt; 4,3 % davon hyperkalzämisch, überwiegend unter <strong>Calcifediol</strong>-Kurzintervallgaben → „overdiagnosed and oversupplemented“</td>
+<td>keine; öffentliche Förderung</td>
+</tr>
+<tr>
+<td>40871642 / 29346630</td>
+<td>Korea 2025 (n = 1,2 Mio.) / USA 2018</td>
+<td>Werte &gt; 100 ng/mL 0,1 %, symptomatische Toxizität selten (4 von 73 779 Patienten), meist Dosierfehler bei Tropfen</td>
+<td>keine / k. A.</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>→ Zusammengenommen belegen diese Studien mit ⊕⊕⊕◯, dass breites Testen ohne Indikation häufig ist und Folgekosten, Kaskaden und iatrogene Hochdosierung erzeugt.</p>
+<h3 id="32-deimplementierung-was-wirkt">3.2 Deimplementierung: was wirkt</h3>
+<div class="breit" tabindex="0" role="region" aria-label="Tabelle">
+<table>
+<thead>
+<tr>
+<th>PMID</th>
+<th>Design</th>
+<th>Ergebnis</th>
+<th>COI</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>42640164</td>
+<td><strong>RCT</strong> (NEJM Evid 2026), 1816 Hausärzte</td>
+<td>Peer-Comparison-Brief: −3,7 Tests/100 Patienten (95 % KI −5,4 bis −1,9)</td>
+<td>k. A.</td>
+</tr>
+<tr>
+<td>34407963</td>
+<td><strong>Cluster-RCT</strong> NL 2021</td>
+<td>Schulung + Benchmarking: −23 %; Patienteninformation zusätzlich −10 % (OR 0,88)</td>
+<td>k. A.</td>
+</tr>
+<tr>
+<td>36018731</td>
+<td><strong>Cluster-RCT</strong> 2022</td>
+<td>Interruptive EHR-Alerts allein: kein Effekt</td>
+<td>keine</td>
+</tr>
+<tr>
+<td>41088073</td>
+<td>ITS Schweiz 2025</td>
+<td>Choosing Wisely: −6 %; <strong>Erstattungsbeschränkung: −58 %</strong></td>
+<td>keine</td>
+</tr>
+<tr>
+<td>28401116</td>
+<td>Alberta 2017</td>
+<td>Indikationsbindung durch die Provinz: −91 %, nachhaltig</td>
+<td>keine</td>
+</tr>
+<tr>
+<td>37131103</td>
+<td>Safety-Net-System USA 2023</td>
+<td>Pflicht-Indikation + Alert: −44/−46 %; 3-Monats-Retests −61 %</td>
+<td>keine</td>
+</tr>
+<tr>
+<td>28339692</td>
+<td>CDS USA 2017</td>
+<td>74 → 24 Tests/1000; Anteil angemessener Tests 56 → 70 %</td>
+<td>k. A.</td>
+</tr>
+<tr>
+<td>40520653 / 38361736</td>
+<td>Labor-Demand-Management Kroatien 2024/25</td>
+<td>Ablehnung nicht indizierter Aufträge; Folgetestrate 15 → 5 %; <strong>Grenzwert 50 statt 75 nmol/L</strong> senkt „Mangel“-Diagnosen von &gt; 70 auf &lt; 50 %</td>
+<td>keine</td>
+</tr>
+<tr>
+<td>41314418</td>
+<td>3 sequenzielle Interventionen 2026</td>
+<td>Passive Information wirkungslos; Wegfall von Reflex-Tests und Entscheidungshilfe wirksam</td>
+<td>keine</td>
+</tr>
+<tr>
+<td>33356446</td>
+<td>UK 2021</td>
+<td>Richtlinienänderung: Effekt nach 2 Jahren verpufft</td>
+<td>k. A.</td>
+</tr>
+<tr>
+<td>42899624</td>
+<td>Übersicht Schweiz 2026</td>
+<td>Restriktion wirkt, erodiert aber; Information wirkt gering, aber dauerhaft; multimodale Ansätze brauchen Monitoring</td>
+<td>keine</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>→ ⊕⊕⊕◯ (zwei RCTs, Cluster-RCT, mehrere ITS): Eine <strong>operationalisierte Indikationsliste</strong> auf dem Laborauftrag, kombiniert mit Erstattungsbindung (KVB) und Peer-Feedback, ist wirksam. Ein Informationstext allein reicht nicht. Das stützt den Nutzen der Positiv-/Negativliste in Abschnitt 6.</p>
+<h3 id="33-diagnostische-aussagekraft">3.3 Diagnostische Aussagekraft</h3>
+<ul>
+<li><strong>Assay-Variabilität:</strong><ul>
+<li>VDSP-Ringversuch: Nur ca. 50 % der Immunoassays erfüllen das VDSP-Kriterium (≤ 5 % Bias) (34435207; Koautoren sind Herstellermitarbeiter, NIH-gefördert).</li>
+<li>Drei Immunoassays gegen LC-MS/MS zeigen systematische Über- bzw. Unterschätzung und unterschiedliche Fehlklassifikation an 30/50/75 nmol/L (42796968; COI „keine“, aber <strong>Förderung durch Beckman Coulter</strong>).</li>
+<li>25(OH)D2 wird von einzelnen Assays nur zu 44–52 % erfasst. Das ist relevant unter Ergocalciferol-Therapie (33636826).</li>
+<li>Projektintern: bis 33 % Bias (42650916).</li>
+</ul>
+</li>
+<li><strong>Grenzwert-Abhängigkeit:</strong> Je nach Schwelle (75 vs. 50 vs. 30 nmol/L) werden 70 %, 50 % oder 10 % als „mangelhaft“ klassifiziert (40520653). Ein Einzelwert nahe der Schwelle ist damit kaum entscheidungsrelevant.</li>
+<li><strong>Saisonalität:</strong> Sommer- und Winterwerte unterscheiden sich in Mitteleuropa typischerweise um 20–30 nmol/L (nicht systematisch recherchiert, Evidenzlücke). Ein Spätsommerwert überschätzt den Winterstatus.</li>
+<li><strong>Vortestwahrscheinlichkeit:</strong> Bei unselektierten Erwachsenen in Deutschland liegt ein Wert &lt; 30 nmol/L bei ca. 15 % vor (RKI-Daten, siehe Entwurf). Der positive prädiktive Wert eines „niedrigen“ Einzelwerts für einen behandlungsbedürftigen Mangel ist gering, für Osteomalazie sehr gering. Klinisch relevante Mangelzustände (Rachitis, Osteomalazie) gehen fast immer mit Veränderungen von <strong>AP, Ca, P und PTH</strong> einher (42865399, 33762518, 20724326). Diese Basislaborwerte sind die besseren Filter.</li>
+</ul>
+<p><strong>Konsequenz:</strong> Ein Test, der nur bestätigt, dass eine Prophylaxe sinnvoll wäre, ist immer schlechter als die Prophylaxe selbst. Ein Test lohnt nur bei hoher Vortestwahrscheinlichkeit für einen schweren Mangel, bei Dosissteuerung oder bei Intoxikationsverdacht.</p>
+<h2 id="4-evidenz-je-kandidaten-indikation-kurzfassung">4 Evidenz je Kandidaten-Indikation (Kurzfassung)</h2>
+<h3 id="41-unspezifische-beschwerden">4.1 Unspezifische Beschwerden</h3>
+<p><strong>Schmerz und Fibromyalgie</strong></p>
+<ul>
+<li>Metaanalyse 2025 (41156485): SMD −0,85 für Schmerz. Kleine, heterogene RCTs, breite KI. COI keine, öffentliche Förderung.</li>
+<li>Ältere, chronischer Schmerz, RCT (30401610): kein Effekt, <strong>auch nicht bei Ausgangswert &lt; 20 ng/mL</strong>.</li>
+<li>Dovid-RCT Primärversorgung Frankreich (36737404, Letter): kein Nutzen. Stiftungsförderung.</li>
+<li>Metaanalyse 2017 zu chronischem unspezifischem Schmerz (26861032): kein konsistenter Effekt.</li>
+<li>→ Der Ausgangswert modifiziert den Effekt nicht. Der Test ändert das Management nicht.</li>
+</ul>
+<p><strong>Depression</strong></p>
+<ul>
+<li>Metaanalyse 2024 (37852593): Effekt nur bei 25(OH)D &gt; 50 nmol/L, <strong>nicht</strong> bei Mangel. Ein niedriger Wert identifiziert also gerade nicht die Responder.</li>
+<li>FIND-RCT (41506003; Autoren mit Reisekosten von Abiogen) und VITAL-DEP (37378490): keine Prävention.</li>
+<li>RCT bei Mangel (32945627): keine Wirkung auf Depression.</li>
+<li>→ C.</li>
+</ul>
+<p><strong>Müdigkeit, ME/CFS</strong></p>
+<ul>
+<li>Einziger positiver RCT (41683343): Post-COVID/Post-Vakzin, offen, n = 85, japanische Fachgesellschaft für Impfkomplikationen als Förderer → hohes Bias-Risiko. Nicht generalisierbar.</li>
+<li>→ C.</li>
+</ul>
+<p><strong>Haarausfall</strong></p>
+<ul>
+<li>Nur Fall-Kontroll-Assoziationen (32772238, 29241789, 29633370): OR 4,1, I² &gt; 80 %.</li>
+<li>Therapiestudien mit <strong>topischem bzw. intraläsionalem</strong> Vitamin D (40814988) sind spiegelunabhängig.</li>
+<li>→ C.</li>
+</ul>
+<p><strong>Infektanfälligkeit</strong></p>
+<ul>
+<li>IPD-Metaanalysen (projektintern, Evidenzsynthese): kleiner Effekt täglicher Gaben, nicht spiegelstratifiziert verwertbar.</li>
+<li>→ C (bzw. Prophylaxe nach E-Empfehlungen, ohne Test).</li>
+</ul>
+<h3 id="42-muskuloskelettal">4.2 Muskuloskelettal</h3>
+<p><strong>Osteoporose-Basisdiagnostik</strong></p>
+<ul>
+<li>DVO: „in ausgewählten Fällen“.</li>
+<li>Ohne Ca-, P- oder AP-Auffälligkeit und ohne Malabsorptionshinweis ändert der Wert nichts: Calcium + 800–1000 IE/d sind ohnehin Standard → <strong>B</strong>.</li>
+<li>Mit Auffälligkeit → <strong>A</strong>.</li>
+</ul>
+<p><strong>Vor Antiresorptiva</strong></p>
+<ul>
+<li>Denosumab-Hypokalzämie in 6–7 % der Fälle, schwer in ca. 1 % (37750930, 31838550).</li>
+<li>Prädiktoren sind <strong>Ausgangs-Calcium und Kreatinin/eGFR</strong> (31838550: 25(OH)D <em>kein</em> unabhängiger Prädiktor; 37750930: Insuffizienz als Risikofaktor; Autor mit Amgen-Honoraren).</li>
+<li>Weitere Risikofaktoren: CKD (36970786), PPI/H2-Blocker (42419924), hoher Knochenumsatz (27980413).</li>
+<li>→ Calcium, Kreatinin und Albumin sind Pflicht. 25(OH)D ist <strong>A nur bei</strong> eGFR &lt; 30, Malabsorption, Hypokalzämie oder hohem Umsatz/Tumorpatienten. Sonst <strong>B</strong>: empirische Gabe von ≥ 800–1000 IE/d (bzw. Aufsättigung) ab 2 Wochen vor der Erstgabe.</li>
+<li>Orale Bisphosphonate → B.</li>
+</ul>
+<p><strong>Stürze/Ältere ≥ 75 J.</strong></p>
+<ul>
+<li>ES2024 empfiehlt empirische Gabe → B.</li>
+</ul>
+<p><strong>Kinder mit Beinfehlstellung</strong></p>
+<ul>
+<li>Genu varum bis ca. 2 J. und Genu valgum 3–7 J. sind physiologisch → C.</li>
+<li>Pathologisch (progredient, asymmetrisch, nach dem 2. Lj. persistierend, Kleinwuchs, Metaphysenauftreibung, Risiko durch fehlende Prophylaxe, vegane/Migranten-Ernährung) → <strong>A</strong> im Rachitis-Panel (AP, Ca, P, PTH, 25(OH)D, Röntgen).</li>
+<li>AP korreliert mit dem Schweregrad (33762518). AP + P als Case-Finding-Filter sind spezifisch (42865399). AP als Screening hat bei voll gestillten Kindern ohne Prophylaxe einen PPV von 40 % (20724326).</li>
+<li><strong>Isolierter 25(OH)D-Wert ohne AP/P ist nicht ausreichend:</strong> Phosphopenische Rachitiden (XLH) haben normale Werte.</li>
+</ul>
+<p><strong>Erhöhte AP</strong></p>
+<ul>
+<li>Erst Isoenzym oder GGT zur Herkunftsklärung. Knöcherne AP ohne andere Erklärung (Fraktur, Wachstum, M. Paget) → A.</li>
+</ul>
+<h3 id="43-laborkonstellationen">4.3 Laborkonstellationen</h3>
+<ul>
+<li><strong>Hypokalzämie, Hypophosphatämie, erhöhtes PTH</strong> → A (K). ES2024 nennt Hypokalzämie explizit.</li>
+<li><strong>Hyperkalzämie</strong> → A (K): 25(OH)D bei supprimiertem PTH; 1,25(OH)₂D bei Verdacht auf granulomatöse Erkrankung oder Lymphom; CYP24A1.</li>
+<li>Vitamin-D-Toxizität macht in Hyperkalzämie-Kohorten bis 20 % aus (42245902; Indien, Megadosen i. m.). In Europa ist Calcifediol der Treiber (42145024).</li>
+</ul>
+<h3 id="44-malabsorption-und-bariatrie">4.4 Malabsorption und Bariatrie</h3>
+<ul>
+<li>Bariatrie-Kohorten zeigen hohe präoperative Mangelraten bei Untertestung (26942421).</li>
+<li>Postoperativ führt die Standarddosis (&lt; 800 IE) nicht zur Korrektur (29288249).</li>
+<li>Präoperativer Mangel ist mit Osteopenie und Osteoporose assoziiert (41936529: OR 2,0–2,5, absolute Differenz 1 %, Frakturen nicht erhöht).</li>
+<li>→ <strong>A</strong> für Dosistitration; Evidenz für Outcome-Nutzen ⊕◯◯◯.</li>
+<li>Analog: Zöliakie bei Diagnose, CED mit Resektion/Steroiden, exokrine Pankreasinsuffizienz, CF, Kurzdarm, cholestatische Lebererkrankung.</li>
+</ul>
+<h3 id="45-ckd">4.5 CKD</h3>
+<ul>
+<li>Metaanalyse von 128 RCTs (37356648): Vitamin-D-Therapie senkt PTH/AP, <strong>keine</strong> Senkung der Mortalität, Frakturen unsicher.</li>
+<li>Nativ-D wirkt auf PTH inkonsistent (33895867).</li>
+<li>→ Kategorie <strong>A (Leitlinienkonsens KDIGO, GKV-Beispiel)</strong> ab G3b bzw. bei erhöhtem PTH, da das Ergebnis Teil der PTH-Interpretation ist (sekundärer HPT: nutritiv vs. renal). Patientenrelevanter Nutzen ⊕◯◯◯.</li>
+<li>G1–G3a ohne PTH-Erhöhung → B.</li>
+</ul>
+<h3 id="46-medikamente">4.6 Medikamente</h3>
+<ul>
+<li>Enzyminduzierende Antiepileptika, Rifampicin, Langzeit-Glukokortikoide, Efavirenz, Colestyramin/Orlistat, Azole: Datenlage nur zu Spiegelsenkung.</li>
+<li>Standard ist die empirische Prophylaxe, ggf. höher dosiert (1000–2000 IE/d) → <strong>B</strong>.</li>
+<li>A bei Knochenschmerzen, AP-Erhöhung, Frakturen oder Hypokalzämie.</li>
+</ul>
+<h3 id="47-kontrollen">4.7 Kontrollen</h3>
+<ul>
+<li>Unter Prophylaxedosis ≤ 2000 IE/d → <strong>C</strong>. 57 % der Retests erfolgen bei Normalbefund, 12 % vor 3 Monaten (34271597, 40806133). Gezielte Retest-Beschränkung reduziert solche Tests um 48–61 % (37131103).</li>
+<li>Nach therapeutischer Hochdosis (Osteomalazie, Malabsorption, Bariatrie, CKD, Hypoparathyreoidismus) → <strong>A</strong>, frühestens nach 8–12 Wochen (Steady State), mit derselben Methode.</li>
+</ul>
+<h3 id="48-hochdosis-und-calcifediol-selbstmedikation">4.8 Hochdosis- und Calcifediol-Selbstmedikation</h3>
+<ul>
+<li>Toxizität ist selten und korreliert schlecht mit dem Spiegel (29346630).</li>
+<li>Erster Schritt ist <strong>Calcium</strong>. 25(OH)D ist A bei Hyperkalzämie, Nierenfunktionsverschlechterung oder Intoxikationssymptomen, bei Säuglingen/Kindern nach Dosierfehler sowie bei Dosen ≥ 10 000 IE/d über Wochen oder bei Calcifediol im Kurzintervall.</li>
+<li>Bei 4000 IE/d ohne Symptome → Dosis reduzieren statt testen (C).</li>
+</ul>
+<h3 id="49-schwangerschaft-kinder-ohne-symptome-adipositas-dunkle-haut-pflegeheim">4.9 Schwangerschaft, Kinder ohne Symptome, Adipositas, dunkle Haut, Pflegeheim</h3>
+<ul>
+<li>ES2024: gegen Routinetest, empirische Prophylaxe → B bzw. C.</li>
+</ul>
+<h3 id="410-patientenwunsch">4.10 Patientenwunsch</h3>
+<ul>
+<li>Kein medizinischer Grund → C. GKV: IGeL (KVB 02/2026).</li>
+<li>Informationsmaterial für Patienten verstärkt den Effekt der Deimplementierung (34407963). Patienten-Arzt-Beziehung bleibt erhalten (34991573, Mixed Methods).</li>
+</ul>
+<h2 id="5-entscheidungstabelle">5 Entscheidungstabelle</h2>
+<p>Kategorien:</p>
+<ul>
+<li><strong>A</strong> – Test indiziert, das Ergebnis ändert das Management</li>
+<li><strong>B</strong> – Test entbehrlich, empirische Gabe ist gleich gut und billiger</li>
+<li><strong>C</strong> – Test nicht indiziert</li>
+<li><strong>D</strong> – unklar</li>
+</ul>
+<p>Evidenzsicherheit bezieht sich auf den Nutzen der testbasierten Strategie.</p>
+<div class="breit" tabindex="0" role="region" aria-label="Tabelle">
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Situation</th>
+<th>Kat.</th>
+<th>Begründung</th>
+<th>Evidenzsicherheit</th>
+<th>Quellen (PMID/DOI)</th>
+<th>COI-Hinweis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Klinischer Verdacht auf Rachitis (Skelettdeformität, Auftreibungen, Gedeihstörung, hypokalzämische Krampfanfälle)</td>
+<td><strong>A</strong></td>
+<td>Differenzialdiagnose nutritiv vs. phosphopenisch vs. VDDR; Dosis und Kontrolle</td>
+<td>K (⊕⊕◯◯ diagnostisch)</td>
+<td>26745253; 42865399; 33762518; 24564040</td>
+<td>Konsens mit Industriebezug einzelner Autoren; Studien ohne COI</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Kind mit Beinfehlstellung, <strong>pathologisch</strong> (progredient, asymmetrisch, &gt; 2 J. persistierendes Genu varum, Kleinwuchs, Risikoernährung/keine Prophylaxe)</td>
+<td><strong>A</strong></td>
+<td>Nur als Panel AP + Ca + P + PTH + 25(OH)D + Röntgen</td>
+<td>⊕⊕◯◯</td>
+<td>33762518; 20724326; 42865399</td>
+<td>k. A. / keine</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Kind mit <strong>physiologischer</strong> Beinachse (Genu varum &lt; 2 J., Genu valgum 3–7 J., symmetrisch)</td>
+<td><strong>C</strong></td>
+<td>Normvariante; Prophylaxe gemäß Alter</td>
+<td>K</td>
+<td>26745253</td>
+<td>–</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Verdacht auf Osteomalazie (Knochenschmerz mit Druckschmerz, proximale Myopathie, Looser-Zonen, Watschelgang)</td>
+<td><strong>A</strong></td>
+<td>Diagnose und Dosis (Hochdosis), Verlaufskontrolle</td>
+<td>K</td>
+<td>21646368; NICE CKS (V)</td>
+<td>ES2011: Erstautor mit COI</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Erhöhte AP (knöchern, ungeklärt)</td>
+<td><strong>A</strong></td>
+<td>Mangel als behandelbare Ursache; zuvor Herkunft klären (GGT/Isoenzym)</td>
+<td>⊕⊕◯◯</td>
+<td>42865399; 20724326</td>
+<td>keine</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Hypokalzämie</td>
+<td><strong>A</strong></td>
+<td>ES2024-Beispiel einer etablierten Indikation; Ursachenabklärung zusammen mit PTH und Mg</td>
+<td>K</td>
+<td>38828931</td>
+<td>–</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Hypophosphatämie oder erhöhtes PTH (sekundärer HPT)</td>
+<td><strong>A</strong></td>
+<td>Nutritiv vs. renal vs. FGF23; Therapiewahl</td>
+<td>K</td>
+<td>26745253; 33895867</td>
+<td>keine</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Primärer Hyperparathyreoidismus</td>
+<td><strong>A</strong></td>
+<td>Mangel verfälscht PTH und verstärkt Knochenverlust; Repletion vor OP-Entscheidung</td>
+<td>⊕◯◯◯</td>
+<td>PHPT-Workshop 2022 (V)</td>
+<td>Workshop-Autoren teils mit Industriebezug</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Hyperkalzämie (ungeklärt)</td>
+<td><strong>A</strong></td>
+<td>25(OH)D bei supprimiertem PTH; 1,25(OH)₂D bei Granulom/Lymphom; Intoxikation erkennen</td>
+<td>K / ⊕⊕◯◯</td>
+<td>42245902; 42145024; 29346630</td>
+<td>keine / k. A.</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Verdacht auf Intoxikation (≥ 10 000 IE/d über Wochen, Calcifediol im Kurzintervall, Dosierfehler bei Kindern, Symptome)</td>
+<td><strong>A</strong></td>
+<td>Zuerst Calcium und Kreatinin; Spiegel zur Steuerung der Karenz</td>
+<td>⊕⊕◯◯</td>
+<td>42145024; 40871642; 29346630; 36932749</td>
+<td>keine</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Selbstmedikation 1000–4000 IE/d ohne Symptome</td>
+<td><strong>C</strong></td>
+<td>Unterhalb UL bzw. an der UL; Beratung/Dosisreduktion statt Test</td>
+<td>K</td>
+<td>BfR 12/2025; 40871642</td>
+<td>–</td>
+</tr>
+<tr>
+<td>12</td>
+<td>Malabsorption: Zöliakie (bei Diagnose), CED mit Resektion/Steroiden, exokrine Pankreasinsuffizienz, CF, Kurzdarm, cholestatische Lebererkrankung</td>
+<td><strong>A</strong></td>
+<td>Standarddosis oft unzureichend; Titration</td>
+<td>⊕◯◯◯</td>
+<td>21646368; CF/ECCO (V)</td>
+<td>ES2011 COI</td>
+</tr>
+<tr>
+<td>13</td>
+<td>Bariatrische OP (präoperativ, postoperativ nach 3, 6, 12 Monaten, dann jährlich)</td>
+<td><strong>A</strong></td>
+<td>Titration nötig (&lt; 800 IE unwirksam); Mangel mit Osteopenie assoziiert</td>
+<td>⊕◯◯◯ (Outcome); ⊕⊕◯◯ (Spiegel)</td>
+<td>29288249; 26942421; 41936529</td>
+<td>k. A.</td>
+</tr>
+<tr>
+<td>14</td>
+<td>CKD G3b–G5D oder CKD mit erhöhtem PTH</td>
+<td><strong>A</strong></td>
+<td>Teil der CKD-MBD-Diagnostik; GKV-Beispiel; Mortalitätsnutzen nicht belegt</td>
+<td>⊕◯◯◯</td>
+<td>KDIGO 2017 (V); 37356648; 33895867</td>
+<td>keine</td>
+</tr>
+<tr>
+<td>15</td>
+<td>CKD G1–G3a ohne PTH-Erhöhung</td>
+<td><strong>B</strong></td>
+<td>Prophylaxe wie Allgemeinbevölkerung</td>
+<td>⊕◯◯◯</td>
+<td>37356648</td>
+<td>–</td>
+</tr>
+<tr>
+<td>16</td>
+<td>Hypoparathyreoidismus (Therapie mit aktivem D-Hormon)</td>
+<td><strong>A</strong></td>
+<td>Zielwert &gt; 50 nmol/L; Wechselwirkung mit Calcitriol-Dosis</td>
+<td>K</td>
+<td>ESE 2022/2025 (V)</td>
+<td>ESE-Autoren teils mit Industriebezug</td>
+</tr>
+<tr>
+<td>17</td>
+<td>Granulomatöse Erkrankung (Sarkoidose) <strong>vor</strong> geplanter Supplementierung</td>
+<td><strong>D</strong></td>
+<td>Hyperkalzämie-Risiko; Ca/Kalziurie wichtiger als 25(OH)D; 1,25(OH)₂D ggf. aussagekräftiger</td>
+<td>⊕◯◯◯</td>
+<td>21646368</td>
+<td>ES2011 COI</td>
+</tr>
+<tr>
+<td>18</td>
+<td>Osteoporose-Basisdiagnostik <strong>ohne</strong> Ca-, P- oder AP-Auffälligkeit und ohne Malabsorptionshinweis</td>
+<td><strong>B</strong></td>
+<td>Calcium + 800–1000 IE/d sind ohnehin Standard</td>
+<td>⊕◯◯◯</td>
+<td>DVO 2023; 38828931</td>
+<td>–</td>
+</tr>
+<tr>
+<td>19</td>
+<td>Osteoporose <strong>mit</strong> Auffälligkeit (Hypokalzämie, AP↑, PTH↑, Frakturen trotz Therapie, Malabsorption)</td>
+<td><strong>A</strong></td>
+<td>Sekundäre Ursache, Osteomalazie-Ausschluss</td>
+<td>K</td>
+<td>DVO 2023</td>
+<td>–</td>
+</tr>
+<tr>
+<td>20</td>
+<td>Vor oralem Bisphosphonat</td>
+<td><strong>B</strong></td>
+<td>Empirische Co-Medikation</td>
+<td>K</td>
+<td>NICE CKS/NOS (V)</td>
+<td>–</td>
+</tr>
+<tr>
+<td>21</td>
+<td>Vor Denosumab/Zoledronat, <strong>ohne</strong> Risikofaktor</td>
+<td><strong>B</strong></td>
+<td>Pflicht: Ca, Kreatinin, Albumin; empirische Gabe ≥ 2 Wochen vor Erstgabe; 25(OH)D nicht unabhängig prädiktiv</td>
+<td>⊕⊕◯◯</td>
+<td>31838550; 37750930; 42419924</td>
+<td>37750930: Autor mit Amgen-Honoraren</td>
+</tr>
+<tr>
+<td>22</td>
+<td>Vor Denosumab/Zoledronat <strong>mit</strong> eGFR &lt; 30, Malabsorption, Hypokalzämie, hohem Umsatz oder Tumordosis</td>
+<td><strong>A</strong></td>
+<td>Schwere Hypokalzämie vermeiden; Repletion vor Erstgabe</td>
+<td>⊕⊕◯◯</td>
+<td>36970786; 37750930; 27980413</td>
+<td>gemischt</td>
+</tr>
+<tr>
+<td>23</td>
+<td>Stürze, Gebrechlichkeit, ≥ 75 J., Pflegeheim</td>
+<td><strong>B</strong></td>
+<td>Empirisch 800 IE/d täglich (E7)</td>
+<td>⊕⊕◯◯</td>
+<td>38828931</td>
+<td>–</td>
+</tr>
+<tr>
+<td>24</td>
+<td>Medikamente (enzyminduzierende Antiepileptika, Rifampicin, Langzeit-Glukokortikoide, Efavirenz, Colestyramin, Orlistat, Azole) ohne Symptome</td>
+<td><strong>B</strong></td>
+<td>Prophylaxe ggf. 1000–2000 IE/d</td>
+<td>⊕◯◯◯</td>
+<td>21646368</td>
+<td>ES2011 COI</td>
+</tr>
+<tr>
+<td>25</td>
+<td>Wie 24 <strong>mit</strong> Knochenschmerz, Frakturen, AP↑ oder Hypokalzämie</td>
+<td><strong>A</strong></td>
+<td>Osteomalazie-Abklärung</td>
+<td>K</td>
+<td>–</td>
+<td>–</td>
+</tr>
+<tr>
+<td>26</td>
+<td>Schwangerschaft/Stillzeit ohne Symptome</td>
+<td><strong>C</strong></td>
+<td>ES2024: gegen Routinetest; Prophylaxe (E9)</td>
+<td>⊕◯◯◯</td>
+<td>38828931</td>
+<td>–</td>
+</tr>
+<tr>
+<td>27</td>
+<td>Säuglinge und gesunde Kinder/Jugendliche</td>
+<td><strong>C</strong></td>
+<td>Prophylaxe ohne Test</td>
+<td>⊕⊕◯◯</td>
+<td>26745253; 37197895</td>
+<td>keine</td>
+</tr>
+<tr>
+<td>28</td>
+<td>Adipositas, dunkle Haut, wenig Sonne, Veganer (asymptomatisch)</td>
+<td><strong>B</strong></td>
+<td>Risikofaktor → empirische Prophylaxe, kein Test</td>
+<td>⊕◯◯◯</td>
+<td>38828931 (Q13/14)</td>
+<td>–</td>
+</tr>
+<tr>
+<td>29</td>
+<td>Müdigkeit/Erschöpfung, auch ME/CFS</td>
+<td><strong>C</strong></td>
+<td>Kein spiegelstratifizierter Nutzen; positiver RCT mit hohem Bias-Risiko</td>
+<td>⊕◯◯◯</td>
+<td>41683343</td>
+<td>Förderung durch Impfkomplikations-Fachgesellschaft</td>
+</tr>
+<tr>
+<td>30</td>
+<td>Diffuse Schmerzen/Fibromyalgie</td>
+<td><strong>C</strong></td>
+<td>Ausgangswert modifiziert den Effekt nicht; Metaanalyse heterogen</td>
+<td>⊕◯◯◯</td>
+<td>41156485; 30401610; 36737404; 26861032</td>
+<td>keine / k. A.</td>
+</tr>
+<tr>
+<td>31</td>
+<td>Depression/Angst</td>
+<td><strong>C</strong></td>
+<td>Effekt, wenn überhaupt, bei &gt; 50 nmol/L; Prävention negativ</td>
+<td>⊕⊕◯◯</td>
+<td>37852593; 41506003; 37378490; 32945627</td>
+<td>41506003: Reisekosten von Abiogen</td>
+</tr>
+<tr>
+<td>32</td>
+<td>Infektanfälligkeit</td>
+<td><strong>C</strong></td>
+<td>Allenfalls Prophylaxe gemäß Altersgruppe</td>
+<td>⊕⊕◯◯</td>
+<td>Projekt-Evidenzsynthese</td>
+<td>–</td>
+</tr>
+<tr>
+<td>33</td>
+<td>Haarausfall (diffus, Alopecia areata)</td>
+<td><strong>C</strong></td>
+<td>Nur Fall-Kontroll-Assoziation; Therapie spiegelunabhängig</td>
+<td>⊕◯◯◯</td>
+<td>32772238; 29241789; 40814988</td>
+<td>k. A. / keine</td>
+</tr>
+<tr>
+<td>34</td>
+<td>Chronische Erkrankung ohne Bezug zum D-Stoffwechsel (Asthma, Diabetes, Hypertonie, MS, Tumor allgemein)</td>
+<td><strong>C</strong></td>
+<td>KVB: kein Grund; ES2024</td>
+<td>⊕◯◯◯</td>
+<td>38828931; KVB 02/2026</td>
+<td>–</td>
+</tr>
+<tr>
+<td>35</td>
+<td>Patientenwunsch/Check-up</td>
+<td><strong>C</strong></td>
+<td>IGeL; Patienteninformation hilft</td>
+<td>⊕⊕⊕◯ (Deimplementierung)</td>
+<td>34407963; 42640164; 34991573</td>
+<td>k. A.</td>
+</tr>
+<tr>
+<td>36</td>
+<td>Kontrolle unter Prophylaxedosis (≤ 2000 IE/d)</td>
+<td><strong>C</strong></td>
+<td>Kein Steuerungsbedarf; häufigste Überversorgung</td>
+<td>⊕⊕⊕◯ (Überversorgung)</td>
+<td>34271597; 37131103; 40806133</td>
+<td>keine / k. A.</td>
+</tr>
+<tr>
+<td>37</td>
+<td>Kontrolle nach therapeutischer Hochdosis (Indikation A)</td>
+<td><strong>A</strong></td>
+<td>Nach ≥ 8–12 Wochen, dieselbe Methode, Saison beachten</td>
+<td>K</td>
+<td>NICE CKS (V)</td>
+<td>–</td>
+</tr>
+<tr>
+<td>38</td>
+<td>Wiederholung &lt; 3 Monate nach Therapiebeginn</td>
+<td><strong>C</strong></td>
+<td>Kein Steady State</td>
+<td>K</td>
+<td>37131103; 34271597</td>
+<td>–</td>
+</tr>
+<tr>
+<td>39</td>
+<td>Vor elektiven Operationen (Wirbelsäulen-, Fußchirurgie)</td>
+<td><strong>D</strong></td>
+<td>Nur Assoziationsstudien (z. B. 41066612, 41836141), kein Interventionsnachweis</td>
+<td>⊕◯◯◯</td>
+<td>41066612; 41836141</td>
+<td>gemischt</td>
+</tr>
+<tr>
+<td>40</td>
+<td>Athleten/Rekruten (Stressfrakturen)</td>
+<td><strong>D</strong></td>
+<td>Assoziation ja; RCT mit Gabe ohne Spiegelsteuerung (41978289) → eher B</td>
+<td>⊕⊕◯◯</td>
+<td>42226402; 41978289</td>
+<td>gemischt</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2 id="6-formulierungsvorschlag-e14e15">6 Formulierungsvorschlag E14/E15</h2>
+<blockquote class="empf">
+<p class="empf-kopf" id="E14"><a class="rn" href="#E14" aria-hidden="true" tabindex="-1">E14</a><strong>E14 ⇓⇓ (A)</strong> – Bei Personen ohne eine der in Tabelle 6.0 (Positivliste) genannten Indikationen <strong>soll keine</strong> 25(OH)D-Bestimmung erfolgen. Das gilt für das Screening, vor oder während einer präventiven Supplementierung (≤ 2000 IE/d) und für die Abklärung unspezifischer Beschwerden. Zugehörigkeit zu einer Risikogruppe (Alter, Schwangerschaft, Adipositas, dunkle Haut, geringe Sonnenexposition, Pflegeheim, vegane Ernährung) begründet eine <strong>empirische Prophylaxe</strong>, keine Bestimmung.</p>
+<p><em>Evidenz:</em> kein RCT zeigt Nutzen einer testbasierten Strategie (ES2024, ⊕◯◯◯). 56–76 % der Bestimmungen erfolgen ohne Indikation, mit Folgekaskaden (40806133, 35998953, 32675268; ⊕⊕⊕◯). Assay- und Saisonvariabilität (34435207, 42796968). Indikationsgebundene Anforderung reduziert Überdiagnostik ohne Qualitätsverlust (42640164, 34407963, 28401116; ⊕⊕⊕◯).</p>
+<p class="empf-kopf" id="E15"><a class="rn" href="#E15" aria-hidden="true" tabindex="-1">E15</a><strong>E15 ⇑⇑ (A, Expertenkonsens)</strong> – Eine 25(OH)D-Bestimmung <strong>soll</strong> erfolgen, wenn das Ergebnis die Diagnose, die Dosis oder die Sicherheit einer Behandlung ändert. Das sind ausschließlich die Situationen der Positivliste.</p>
+</blockquote>
+<p><strong>Tabelle 6.0 – Positivliste (Bestimmung indiziert)</strong></p>
+<ol>
+<li><strong>Klinischer Verdacht auf Rachitis oder Osteomalazie:</strong> Skelettdeformität, pathologische Beinachse, Knochenschmerz, proximale Myopathie, hypokalzämischer Krampfanfall. Immer zusammen mit Ca, P, AP und PTH.</li>
+<li><strong>Laborauffälligkeit:</strong> Hypokalzämie, Hypophosphatämie, ungeklärt erhöhte (knöcherne) AP, erhöhtes PTH, primärer Hyperparathyreoidismus.</li>
+<li><strong>Ungeklärte Hyperkalzämie oder Verdacht auf Vitamin-D-Intoxikation:</strong> Dosierfehler, ≥ 10 000 IE/d über Wochen, Calcifediol in kurzen Intervallen, Hyperkalzämie-Symptome. Zuerst Calcium und Kreatinin.</li>
+<li><strong>Malabsorption und bariatrische Operation:</strong> Zöliakie bei Diagnose, CED mit Resektion oder Steroidtherapie, exokrine Pankreasinsuffizienz, CF, Kurzdarm, cholestatische Lebererkrankung; vor und nach bariatrischer OP (3, 6, 12 Monate, dann jährlich).</li>
+<li><strong>CKD G3b–G5D oder CKD mit erhöhtem PTH;</strong> Hypoparathyreoidismus unter aktivem Vitamin D.</li>
+<li><strong>Vor Denosumab oder Zoledronat bei erhöhtem Hypokalzämie-Risiko:</strong> eGFR &lt; 30, Malabsorption, Ausgangs-Hypokalzämie, hoher Knochenumsatz, onkologische Dosierung.</li>
+<li><strong>Osteoporose oder Medikation mit Wirkung auf den D-Stoffwechsel <em>mit</em> Zusatzbefund</strong> (Hypokalzämie, AP↑, PTH↑, Frakturen unter Therapie).</li>
+<li><strong>Verlaufskontrolle nur nach therapeutischer Hochdosis</strong> in einer der Situationen 1–7: frühestens nach 8–12 Wochen, mit derselben Methode und unter Berücksichtigung der Jahreszeit.</li>
+</ol>
+<p><strong>Tabelle 6.0b – Negativliste (keine Bestimmung)</strong></p>
+<ul>
+<li><strong>Empirische Prophylaxe statt Test</strong> (Kategorie B):<ul>
+<li>Ältere ≥ 75 J., Stürze, Pflegeheim</li>
+<li>Schwangere und Stillende</li>
+<li>Säuglinge, Kinder und Jugendliche</li>
+<li>Adipositas, dunkle Haut, geringe Sonnenexposition, vegane Ernährung</li>
+<li>Osteoporose-Basisdiagnostik ohne Zusatzbefund</li>
+<li>Vor oralen Bisphosphonaten</li>
+<li>Vor Denosumab/Zoledronat ohne Risikofaktor: hier aber Calcium und Kreatinin bestimmen</li>
+<li>Medikamente, die den D-Stoffwechsel beeinflussen, ohne klinische Zeichen</li>
+<li>CKD G1–G3a ohne PTH-Erhöhung</li>
+</ul>
+</li>
+<li><strong>Nicht indiziert</strong> (Kategorie C):<ul>
+<li>Müdigkeit/Erschöpfung, diffuse Schmerzen/Fibromyalgie, Depression/Angst, Infektanfälligkeit, Haarausfall</li>
+<li>Chronische Erkrankungen ohne Bezug zum Vitamin-D-Stoffwechsel (z. B. Asthma, Diabetes, Hypertonie)</li>
+<li>Check-up oder Patientenwunsch (IGeL)</li>
+<li>Kontrollen unter Prophylaxedosis bis 2000 IE/d</li>
+<li>Wiederholung innerhalb von 3 Monaten</li>
+<li>Asymptomatische Selbstmedikation bis 4000 IE/d (Beratung statt Test)</li>
+</ul>
+</li>
+<li><strong>Unklar, Einzelfallentscheidung</strong> (Kategorie D): Sarkoidose vor Supplementierung, präoperativ vor elektiven Knochen-OPs, Leistungssportler.</li>
+</ul>
+<blockquote class="empf">
+<p class="empf-kopf" id="E15a"><a class="rn" href="#E15a" aria-hidden="true" tabindex="-1">E15a</a><strong>E15a ⇑ (B)</strong> – Bei Anforderung <strong>sollte</strong> die Indikation aus der Positivliste auf dem Laborauftrag angegeben werden. Labore und Praxisverwaltungssysteme <strong>sollten</strong> eine indikationsgebundene Anforderung (Auswahlliste statt Freitext, kein Reflex- oder Profiltest) und eine Sperre für Wiederholungen &lt; 3 Monate umsetzen. <em>Evidenz:</em> 37131103, 28339692, 41314418, 40520653 (⊕⊕◯◯–⊕⊕⊕◯). Information allein ist unwirksam (36018731, 33356446).</p>
+</blockquote>
+<p><strong>Hinweis zur Konsistenz:</strong> Diese Fassung ersetzt den bisherigen E15-Spiegelpunkt „Osteoporose-Basisdiagnostik in ausgewählten Fällen“ durch die operationalisierten Punkte 6 und 7. Das DVO-Kriterium „ausgewählte Fälle“ wird so konkretisiert. Positivliste Punkt 5 ist mit dem GKV-Beispiel „Niereninsuffizienz“ (KVB) vereinbar.</p>
+<h2 id="7-limitationen-und-offene-punkte">7 Limitationen und offene Punkte</h2>
+<ul>
+<li>Mit „(V)“ markierte Leitlinienpassagen (NICE CKS, KDIGO, ESE, ASMBS/BOMSS, PHPT-Workshop, Belgian Bone Club, Choosing Wisely, „Klug entscheiden“, AGA/ECCO/CF) sind sinngemäß wiedergegeben. Wortlaut, Jahr und Empfehlungsgrad müssen vor der Konsentierung am Original geprüft werden. Die Zuordnung von „Klug entscheiden“ zur DGIM-Endokrinologie ist besonders unsicher.</li>
+<li>Für keine A-Indikation gibt es Outcome-RCTs („test vs. no test“). Die A-Kategorie beruht auf diagnostischer Logik (K) und Surrogaten.</li>
+<li>Saisonalität wurde nicht systematisch recherchiert. Schwellenwerte bei Antiresorptiva sind nicht validiert.</li>
+<li>COI-Angaben stammen nur aus PubMed. Ein Volltext-Abgleich (wie im Projekt-COI-Register) steht für die neuen PMIDs aus.</li>
+<li>Die Grenze „≥ 10 000 IE/d“ für Intoxikationsverdacht ist eine pragmatische Konsensschwelle (10-fache Tagesbedarfsdosis, 2,5-fache UL), keine evidenzbasierte.</li>
+</ul></main></div><footer class="fuss"><div class="fuss-in"><p>Fassung 1.0 · formell keine S2e-Leitlinie · nicht verabschiedet · nicht im AWMF-Register · eingefroren am 03.12.2026 · Lizenz CC BY-NC-ND 4.0</p><p><a href="index.html">Startseite</a> · <a href="methodik.html">Methodik und Evidenz</a></p></div></footer><script>(()=>{const l=[...document.querySelectorAll('.toc a')];if(!l.length||!('IntersectionObserver'in window))return;
+const m=new Map(l.map(a=>[decodeURIComponent(a.hash.slice(1)),a]));let cur=null;
+const io=new IntersectionObserver(es=>{for(const e of es){if(e.isIntersecting&&m.has(e.target.id)){if(cur)cur.removeAttribute('aria-current');cur=m.get(e.target.id);cur.setAttribute('aria-current','location');}}},{rootMargin:'-15% 0px -75% 0px'});
+m.forEach((a,id)=>{const h=document.getElementById(id);if(h)io.observe(h);});})();</script></body></html>

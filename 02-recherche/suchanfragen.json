@@ -1,0 +1,12 @@
+{
+  "_hinweis": "Stichtag = Ende der Evidenzsuche der Quelle #1 (ES2024: Suche aktualisiert Dezember 2023). Publikationsdatum ab 2023/12/01.",
+  "date_from": "2023/12/01",
+  "date_to": "2026/10/26",
+  "queries": {
+    "A_SR_MA_Supplementierung": "(\"Vitamin D\"[mh] OR Cholecalciferol[mh] OR Ergocalciferols[mh] OR \"vitamin D\"[tiab] OR cholecalciferol[tiab] OR ergocalciferol[tiab]) AND (supplement*[tiab] OR \"Dietary Supplements\"[mh] OR dose[tiab] OR dosing[tiab] OR dosage[tiab]) AND (\"systematic review\"[pt] OR \"meta-analysis\"[pt] OR \"systematic review\"[ti] OR \"meta-analysis\"[ti] OR \"umbrella review\"[ti]) NOT (animals[mh] NOT humans[mh])",
+    "B_RCT_Supplementierung": "(\"Vitamin D\"[mh] OR Cholecalciferol[mh] OR Ergocalciferols[mh] OR \"vitamin D\"[ti] OR cholecalciferol[ti] OR ergocalciferol[ti]) AND (supplement*[tiab] OR \"Dietary Supplements\"[mh] OR dose[tiab] OR dosing[tiab]) AND (\"randomized controlled trial\"[pt] OR randomized[ti] OR randomised[ti] OR \"placebo-controlled\"[ti]) NOT (animals[mh] NOT humans[mh])",
+    "C_Testung_Screening": "(\"25-hydroxyvitamin D\"[tiab] OR \"25(OH)D\"[tiab] OR \"vitamin D status\"[tiab] OR \"vitamin D deficiency\"[ti]) AND (screening[tiab] OR testing[tiab] OR \"test utilization\"[tiab] OR overuse[tiab] OR \"low-value\"[tiab] OR \"cost-effectiveness\"[tiab] OR \"Cost-Benefit Analysis\"[mh]) AND (\"randomized controlled trial\"[pt] OR \"systematic review\"[pt] OR \"meta-analysis\"[pt] OR \"Cohort Studies\"[mh] OR cohort[tiab] OR \"economic evaluation\"[tiab] OR \"cost-effectiveness\"[ti]) NOT (animals[mh] NOT humans[mh])",
+    "D_Sicherheit_Hochdosis": "(\"Vitamin D\"[mh] OR cholecalciferol[tiab] OR \"vitamin D\"[ti]) AND (toxicity[tiab] OR hypercalcemia[tiab] OR hypercalcaemia[tiab] OR \"kidney stones\"[tiab] OR nephrolithiasis[tiab] OR falls[ti] OR \"high-dose\"[ti] OR bolus[ti] OR \"adverse events\"[tiab]) AND (\"randomized controlled trial\"[pt] OR \"systematic review\"[pt] OR \"meta-analysis\"[pt] OR \"Cohort Studies\"[mh]) NOT (animals[mh] NOT humans[mh])",
+    "E_Leitlinien_Konsensus": "(\"Vitamin D\"[mh] OR \"vitamin D\"[ti]) AND (\"practice guideline\"[pt] OR guideline[pt] OR \"consensus\"[ti] OR \"position statement\"[ti] OR recommendation*[ti])"
+  }
+}

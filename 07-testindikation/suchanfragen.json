@@ -1,0 +1,14 @@
+{"date_from": "2010/01/01", "date_to": "2026/10/26", "queries": {
+"T1_utilization": "(\"25-hydroxyvitamin D\"[tiab] OR \"vitamin D test*\"[tiab] OR \"vitamin D screening\"[tiab]) AND (overuse[tiab] OR \"low-value\"[tiab] OR inappropriate[tiab] OR utilization[tiab] OR \"test ordering\"[tiab])",
+"T2_intervention": "(\"vitamin D\"[tiab]) AND (test*[tiab]) AND (\"clinical decision support\"[tiab] OR \"order restriction\"[tiab] OR \"de-implementation\"[tiab] OR \"Choosing Wisely\"[tiab] OR \"demand management\"[tiab] OR \"laboratory stewardship\"[tiab])",
+"T3_fatigue_pain": "(\"vitamin D\"[ti]) AND (fatigue[ti] OR fibromyalgia[ti] OR \"chronic pain\"[ti] OR \"musculoskeletal pain\"[ti]) AND (randomized controlled trial[pt] OR meta-analysis[pt])",
+"T4_hairloss": "(\"vitamin D\"[ti]) AND (alopecia[ti] OR \"hair loss\"[ti] OR telogen[ti])",
+"T5_bariatric": "(\"vitamin D\"[ti]) AND (bariatric[ti] OR \"gastric bypass\"[ti] OR sleeve[ti]) AND (deficiency[tiab]) AND (cohort[tiab] OR prospective[tiab])",
+"T6_antiresorptive": "(\"vitamin D\"[tiab]) AND (zoledron*[ti] OR denosumab[ti] OR bisphosphonate*[ti]) AND (hypocalcemia[ti] OR hypocalcaemia[ti])",
+"T7_monitoring": "(\"25-hydroxyvitamin D\"[tiab]) AND (\"repeat testing\"[tiab] OR \"follow-up testing\"[tiab] OR \"retesting\"[tiab] OR \"repeat measurement*\"[tiab])",
+"T8_assay": "(\"25-hydroxyvitamin D\"[ti]) AND (immunoassay*[ti] OR standardi*[ti] OR \"Vitamin D Standardization\"[tiab]) AND (bias[tiab] OR variability[tiab])",
+"T9_rickets_alp": "(\"nutritional rickets\"[ti] OR (rickets[ti] AND \"alkaline phosphatase\"[tiab])) AND (diagnos*[tiab] OR screening[tiab])",
+"T10_ckd": "(\"vitamin D\"[ti] OR cholecalciferol[ti]) AND (\"chronic kidney disease\"[ti] OR CKD[ti]) AND (\"parathyroid hormone\"[tiab]) AND (randomized controlled trial[pt] OR meta-analysis[pt])",
+"T11_depression": "(\"vitamin D\"[ti]) AND (depress*[ti]) AND (meta-analysis[pt] OR randomized controlled trial[pt]) AND (\"baseline\"[tiab] OR deficien*[tiab])",
+"T12_hypercalcemia": "(\"vitamin D\"[ti]) AND (intoxication[ti] OR toxicity[ti] OR hypercalcemia[ti] OR hypercalcaemia[ti]) AND (case series[tiab] OR cohort[tiab] OR retrospective[tiab])"
+}}
