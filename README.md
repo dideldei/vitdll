@@ -52,4 +52,4 @@ Wie die Dokumente gebaut und geprüft werden und was nicht im Repository liegt: 
 
 ## Lizenz
 
-Leitlinieninhalte: [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.de). Zitiervorschlag: „Vitamin D: Prävention, Testung und hausärztliche Versorgung bei Indikationsgruppen. Fassung 1.0, Stand 03.12.2026.“ Für die Skripte ist noch keine Lizenz festgelegt.
+Leitlinieninhalte: [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.de). Zitiervorschlag: „Vitamin D: Prävention, Testung und hausärztliche Versorgung bei Indikationsgruppen. Fassung 1.0, Stand 03.12.2026.“ Skripte in [`tools/`](tools/): [MIT-Lizenz](tools/LICENSE).
