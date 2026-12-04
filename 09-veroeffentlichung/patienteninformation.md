@@ -74,7 +74,7 @@ Das können Zeichen von zu viel Calcium im Blut sein. Hören Sie dann mit allen 
 
 ---
 *Diese Information ersetzt kein ärztliches Gespräch.*
-*Quelle: Leitlinie „Vitamin D: Prävention, Testung und hausärztliche Versorgung bei Indikationsgruppen“, Fassung 1.0 (Stand 03.12.2026). Die Leitlinie ist noch nicht verabschiedet und kann sich ändern.*
+*Quelle: Leitlinie „Vitamin D: Prävention, Testung und hausärztliche Versorgung bei Indikationsgruppen“, Fassung 1.0 (Stand 03.12.2026). Die Leitlinie ist nicht verabschiedet und kann sich ändern.*
 
 ---
 
