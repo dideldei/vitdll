@@ -1,0 +1,13 @@
+# Stellungnahme zur Rückmeldung vom 05.12.2026
+
+*Gehört zur Leitlinie, Fassung 1.1 (Stand 05.12.2026). Jeder Punkt wurde zuerst daraufhin geprüft, ob die Leitlinie das Kritisierte überhaupt behauptet, dann an der Primärliteratur. Grade ändern sich nur durch Entscheidung der Herausgebenden.*
+
+| Nr. | Einwand | Behauptet die Leitlinie das? | Prüfung | Entscheidung |
+| --- | --- | --- | --- | --- |
+| 1 | Bei Osteoporose keinen 25(OH)D-Spiegel messen. | Nein. Osteoporose-Basisdiagnostik ohne Zusatzbefund steht in der Negativliste (Tab. 7.0b); ein Test ist nur mit Zusatzbefund vorgesehen (Tab. 7.0 Punkt 7). | Übereinstimmung. | keine Änderung |
+| 2 | Nach bariatrischer OP keine Bestimmung, solange Calcium normal ist. | Teilweise. E19 und E20b waren bereits offen (0); E21 sah 25(OH)D regelhaft nach der Titrationslogik vor. | Für ein regelhaftes 25(OH)D-Monitoring ist kein Endpunktnutzen belegt. | übernommen: 25(OH)D nur, wenn nach E20b titriert wird oder PTH bzw. AP auffällig sind; in der Schwangerschaft „kann“ |
+| 3 | Jährliches PTH und AP bei normalem Calcium hinterfragen. | Ja, E21 (B). | Physiologisch nicht ganz stichhaltig: ein sekundärer Hyperparathyreoidismus geht mit normalem Calcium einher und betrifft etwa 40 % ein Jahr nach der OP (41832392). Ein Endpunktnutzen des Monitorings ist aber nicht belegt. | angepasst: E21 B → 0 („kann“) |
+| 4 | Prednisolon ≥ 7,5 mg > 3 Monate: kein Nutzenbeleg für D3 ohne Osteoporose. | Ja, E40 (B). | Berechtigt: Belegt ist nur ein Effekt auf die Knochendichte, kein Frakturnutzen (Cochrane 10796394: 5 RCTs, n = 274). Konsistent mit E39a und E41. | übernommen: E40 B → 0 („kann“); bei Osteoporose oder hohem Frakturrisiko Basistherapie nach DVO |
+| 5 | Niedrige Spiegel bei Frauen aus dem Nahen und Mittleren Osten, besonders verschleierten; Zusammenhang mit diffusen Knochenschmerzen belegt, Linderung durch Substitution nicht. | Die Leitlinie deckt das ab: Verhüllung gehört zum Risikoprofil (Def. 5.2, E3a) mit empirischer Gabe ohne Test (E5); diffuse Schmerzen ohne Druckschmerz sind kein Testanlass (Negativliste), Knochenschmerz mit Druckschmerz ist einer (Tab. 7.0 Punkt 1). | Bestätigt durch ein RCT in genau dieser Population: 251 Erwachsene aus Südasien, dem Nahen Osten und Afrika in Norwegen, D3 über 16 Wochen, 25(OH)D von 27 auf 43–52 nmol/l, kein Effekt auf Schmerz oder Kopfschmerz (25261164). | Beleg 25261164 in der Negativliste ergänzt; häufigere Tests verworfen, weil das Ergebnis die Behandlung nicht ändert (empirische Gabe nach E5) |
+
+Folgestellen angepasst: Tab. 9.1, Kap. 10, Kitteltasche, EtD-Tabellen, Leitlinienreport, Versionsgeschichte, COI-Register (25261164: unklar).

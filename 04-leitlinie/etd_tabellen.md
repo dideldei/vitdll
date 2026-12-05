@@ -1,6 +1,6 @@
-# EtD-Tabellen und Evidenzprofile – Fassung 1.0
+# EtD-Tabellen und Evidenzprofile – Fassung 1.1
 
-*Stand 03.12.2026. Gehört zu `leitlinie_entwurf.md`. Erfüllt den Leitlinienreport Kap. 5.1 Punkt 6 (EtD-Tabelle je Empfehlung), 5.2 Punkt 8 (Evidenzprofile der tragenden Studien) und 5.2 Punkt 15 (absolute Effekte), soweit das ohne die Leitliniengruppe möglich ist.*
+*Stand 05.12.2026. Gehört zu `leitlinie_entwurf.md`. Erfüllt den Leitlinienreport Kap. 5.1 Punkt 6 (EtD-Tabelle je Empfehlung), 5.2 Punkt 8 (Evidenzprofile der tragenden Studien) und 5.2 Punkt 15 (absolute Effekte), soweit das ohne die Leitliniengruppe möglich ist.*
 
 ## 0 Vorgehen und Grenzen
 
@@ -390,7 +390,7 @@ Bei den RoB-2-Bewertungen ändert sich nichts: 41531181 (einige Bedenken) trägt
 | COI | 37665480 **hoch**, Befund in Interessenrichtung → abgewertet; 29288249 unklar. |
 | Abwägung | Startdosis nur durch einen abgewerteten Surrogatbefund gestützt → 0 (Entscheidung der Herausgebenden vom 03.12.2026). |
 
-### E21 ⇑ (B) – jährlich Ca, AP, PTH nach bariatrischer OP; 25(OH)D nach Titrationslogik
+### E21 ⇔ (0) – kann jährlich Ca, AP, PTH nach bariatrischer OP; 25(OH)D nur bei Titration oder Auffälligkeit
 
 | Kriterium | Bewertung |
 | --- | --- |
@@ -399,7 +399,7 @@ Bei den RoB-2-Bewertungen ändert sich nichts: 41531181 (einige Bedenken) trägt
 | Evidenzsicherheit | ⊕⊕◯◯. |
 | Ressourcen | drei Laborwerte jährlich; spart das jährliche 25(OH)D. |
 | COI | 38614927 unklar, übrige keine. |
-| Abwägung | Hohe Häufigkeit eines behandelbaren, sonst unsichtbaren Befunds bei geringem Aufwand → B. Plan des operierenden Zentrums hat Vorrang. |
+| Abwägung | Hohe Häufigkeit eines behandelbaren, sonst unsichtbaren Befunds bei geringem Aufwand, aber kein Endpunktnutzen des Monitorings belegt → 0 (bis Fassung 1.0 B; abgestuft am 05.12.2026 nach Rückmeldung, Entscheidung der Herausgebenden). Plan des operierenden Zentrums hat Vorrang. |
 
 ### E22 ⇔ (0) – Kurzdarm, exokrine Pankreasinsuffizienz; Mukoviszidose nach CF-Zentrum
 
@@ -591,7 +591,7 @@ Bei den RoB-2-Bewertungen ändert sich nichts: 41531181 (einige Bedenken) trägt
 | COI | keine/gering. |
 | Abwägung | Kein Nutzenbeleg, geringer Schaden → 0 für Erwachsene und Kinder. |
 
-### E40 ⇑ (B) – Glukokortikoide ≥ 7,5 mg ≥ 3 Monate: D3 800–1.000 IE + Calcium
+### E40 ⇔ (0) – Glukokortikoide ≥ 7,5 mg ≥ 3 Monate: D3 800–1.000 IE + Calcium
 
 | Kriterium | Bewertung |
 | --- | --- |
@@ -600,7 +600,7 @@ Bei den RoB-2-Bewertungen ändert sich nichts: 41531181 (einige Bedenken) trägt
 | Evidenzsicherheit | ⊕⊕◯◯ (Surrogat, kleine Zahl, alte Suche). |
 | Ressourcen | gering; GKV-Verordnung nur bei voraussichtlich ≥ 6 Monaten (AM-RL Anlage I Nr. 11). |
 | COI | 10796394 keine. |
-| Abwägung | Nutzen nur an der Knochendichte, geringes Risiko und geringe Kosten → B. |
+| Abwägung | Nutzen nur an der Knochendichte, kein Frakturnutzen belegt; geringes Risiko und geringe Kosten → 0, wie E39a und E41 (bis Fassung 1.0 B; abgestuft am 05.12.2026 nach Rückmeldung, Entscheidung der Herausgebenden). |
 
 ### E41 ⇔ (0) – ART (Efavirenz/TDF), Rifampicin, Colestyramin, Orlistat: kann verzichtet werden
 

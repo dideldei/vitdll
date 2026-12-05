@@ -92,5 +92,6 @@ Grundregel: **Der Empfehlungstext (E-Text) ist führend.** Bewertungen anderer L
 - **AWMF-Anmeldung (04.12.2026, Entscheidung der Herausgebenden):** als „nicht vorgesehen“ gekennzeichnet (Report Kap. 5.1 Punkt 1, Statuskasten der Leitlinie).
 - **Aufräumen (04.12.2026):** Prüf-Screenshots und Arbeitsentwurf der Website-Neugestaltung in `_archiv/website_redesign_2026-12-04.zip` archiviert (byte-gleich geprüft).
 - **Frist und „eingefroren“ entfernt (04.12.2026, Entscheidung der Herausgebenden):** Rückmeldefrist und Kontakt-Platzhalter aus Kap. 14.1 entfernt; stattdessen Einladung zu Issues und Pull Requests (Kap. 14.1, Statuskasten, README). Die Kennzeichnung „eingefroren“ aus Leitlinie, Report, README und Website-Generator entfernt.
+- **Rückmeldung vom 05.12.2026 → Fassung 1.1 (Entscheidung der Herausgebenden):** E21 B → 0, E40 B → 0; Beleg 25261164 in der Negativliste ergänzt; Osteoporose-Basisdiagnostik und Schmerzpunkt unverändert. Stellungnahme: `stellungnahme_rueckmeldung_2026-12-05.md`.
 - **Platzhalter für die Herausgebenden:** Verantwortliche, Finanzierung und Zuständigkeit für die Aktualisierung (Report Kap. 6 und 7); Kontakt und Konsultationsfrist, Lizenz (Kap. 14).
 - **Verständlichkeitstest** der Kitteltasche und Patienteninformation in 5–10 Praxen (Report Kap. 5.1 Punkt 7).

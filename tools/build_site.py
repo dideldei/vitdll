@@ -21,7 +21,7 @@ root = Path(sys.argv[1])
 PUBLIC = "--public" in sys.argv
 site = root / ("site_public" if PUBLIC else "site")
 site.mkdir(exist_ok=True)
-STAND = "Fassung 1.0 · formell keine S2e-Leitlinie · nicht verabschiedet · nicht im AWMF-Register"
+STAND = "Fassung 1.1 · formell keine S2e-Leitlinie · nicht verabschiedet · nicht im AWMF-Register"
 
 # (Datei, Quelle, Titel, Bereich, Beschreibung)
 PAGES = [
@@ -247,7 +247,7 @@ def kopf(fn):
            ("literatur.html", "Literatur"), ("methodik.html", "Methodik und Evidenz")]
     links = "".join(f'<a href="{f}"{" aria-current=page" if f == aktiv else ""}>{t}</a>' for f, t in nav)
     return (f'<a class="skip" href="#inhalt">Zum Inhalt springen</a><header class="kopf"><div class="kopf-in">'
-            f'<a class="marke" href="index.html">Vitamin D<span>Leitlinie · Fassung 1.0</span></a>'
+            f'<a class="marke" href="index.html">Vitamin D<span>Leitlinie · Fassung 1.1</span></a>'
             f'<nav class="hauptnav" aria-label="Hauptnavigation">{links}</nav></div></header>')
 
 

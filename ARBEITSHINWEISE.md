@@ -1,8 +1,8 @@
-# Arbeitshinweise – Vitamin-D-Leitlinie (Fassung 1.0)
+# Arbeitshinweise – Vitamin-D-Leitlinie (Fassung 1.1)
 
 Für die Arbeit am Projekt. Der Einstieg für Leserinnen und Leser ist die [README](README.md).
 
-Stand 03.12.2026. **Fassung 1.0**; Änderungen über Issues und Pull Requests (Regeln in Leitlinienreport Kap. 6; abgeschlossene To-do-Liste in `_archiv/qk_1.0_arbeitsdateien.zip`).
+Stand 05.12.2026. **Fassung 1.1**; Änderungen über Issues und Pull Requests (Regeln in Leitlinienreport Kap. 6; abgeschlossene To-do-Liste in `_archiv/qk_1.0_arbeitsdateien.zip`).
 
 ## Aktive Dokumente
 
