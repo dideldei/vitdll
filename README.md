@@ -1,6 +1,6 @@
 # Vitamin D: Prävention, Testung und hausärztliche Versorgung bei Indikationsgruppen
 
-**Fassung 1.0 · Stand 03.12.2026 · nicht verabschiedet · nicht im AWMF-Register · formell keine S2e-Leitlinie**
+**Fassung 1.1 · Stand 05.12.2026 · nicht verabschiedet · nicht im AWMF-Register · formell keine S2e-Leitlinie**
 
 Eine systematisch recherchierte, evidenzbasiert graduierte und KI-gestützt erstellte Leitlinie für die hausärztliche Praxis. Grade und Evidenzsicherheit beruhen nur auf geprüfter Primärliteratur; bei gleichwertiger Evidenz gilt die Option mit dem geringsten Eingriff.
 
@@ -28,7 +28,7 @@ Die fünf Kernsätze stehen am Anfang der [Leitlinie](04-leitlinie/leitlinie_ent
 **Methodik**
 - [Leitlinienreport](04-leitlinie/leitlinienreport.md) – Suche, PRISMA-Fluss, Umgang mit Interessenkonflikten, Gültigkeit, KI-Unterstützung, offene Punkte
 - [EtD-Tabellen](04-leitlinie/etd_tabellen.md) – Abwägung je Empfehlung, Evidenzprofile, AMSTAR-2- und RoB-2-Bewertung
-- [Versionsgeschichte](04-leitlinie/versionsgeschichte.md) · [Stellungnahme zum Gutachten](04-leitlinie/stellungnahme_gutachten_2026-12-03.md) · [KI-Zweitsichtung des Screenings](02-recherche/zweitscreening_bericht.md)
+- [Versionsgeschichte](04-leitlinie/versionsgeschichte.md) · [Stellungnahme zum Gutachten](04-leitlinie/stellungnahme_gutachten_2026-12-03.md) · [Stellungnahme zur Rückmeldung vom 05.12.2026](04-leitlinie/stellungnahme_rueckmeldung_2026-12-05.md) · [KI-Zweitsichtung des Screenings](02-recherche/zweitscreening_bericht.md)
 
 **Evidenz**
 - [Evidenzsynthese Prävention (Teil A)](03-evidenz/evidenzsynthese.md) · [Evidenzsynthese Indikationsgruppen (Teil B)](03-evidenz/indikationen/evidenzsynthese_indikationen.md)
@@ -56,4 +56,4 @@ Wie die Dokumente gebaut und geprüft werden und was nicht im Repository liegt: 
 
 ## Lizenz
 
-Leitlinieninhalte: [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.de). Zitiervorschlag: „Vitamin D: Prävention, Testung und hausärztliche Versorgung bei Indikationsgruppen. Fassung 1.0, Stand 03.12.2026.“ Skripte in [`tools/`](tools/): [MIT-Lizenz](tools/LICENSE).
+Leitlinieninhalte: [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.de). Zitiervorschlag: „Vitamin D: Prävention, Testung und hausärztliche Versorgung bei Indikationsgruppen. Fassung 1.1, Stand 05.12.2026.“ Skripte in [`tools/`](tools/): [MIT-Lizenz](tools/LICENSE).

@@ -1,6 +1,6 @@
 # Vitamin D – Kitteltaschenversion
 
-*Fassung 1.0 (Stand 03.12.2026), nicht verabschiedet. Alle Zahlen aus dem Leitlinienentwurf. Grad: A soll · B sollte · 0 kann. Grenzen in den Tabellen sind Erwachsenenwerte, soweit nicht anders angegeben. IE = Internationale Einheiten Vitamin D3; Dosen gelten pro Tag, sofern kein anderes Intervall genannt ist.*
+*Fassung 1.1 (Stand 05.12.2026), nicht verabschiedet. Alle Zahlen aus dem Leitlinienentwurf. Grad: A soll · B sollte · 0 kann. Grenzen in den Tabellen sind Erwachsenenwerte, soweit nicht anders angegeben. IE = Internationale Einheiten Vitamin D3; Dosen gelten pro Tag, sofern kein anderes Intervall genannt ist.*
 
 **Grundregeln:** D3 täglich (wöchentlich höchstens 7-fache Tagesdosis, Erwachsene 5.600 IE) · Prävention nie > 2.000 IE/d (Säuglinge ≤ 1.000 IE) · **keine Boli** (seltener als wöchentlich oder > 5.600 IE/Gabe) · 20.000 IE/Woche nicht neu beginnen (E8, E11) · vorher Gesamtzufuhr erfragen (E12)
 
@@ -64,7 +64,7 @@ Laborauftrag mit Indikation aus der Positivliste (E15a).
 
 | Gruppe | Gabe | Test | Überweisung / **Notfall** | E |
 | --- | --- | --- | --- | --- |
-| Bariatrische OP | lebenslang D3 + Ca (soll); Start z. B. 2.000 IE, Titration (kann) | Titration; jährlich Ca, PTH, AP; Schwangerschaft: einmal zu Beginn | PTH ↑ trotz ≥ 50, Ca ↓, AP ↑, Schwangerschaft mit Mangel | E19–21 |
+| Bariatrische OP | lebenslang D3 + Ca (soll); Start z. B. 2.000 IE, Titration (kann) | nur bei Titration; kann jährlich Ca, PTH, AP; Schwangerschaft: kann einmal zu Beginn | PTH ↑ trotz ≥ 50, Ca ↓, AP ↑, Schwangerschaft mit Mangel | E19–21 |
 | Kurzdarm, Pankreasinsuff. | nach Titration | kann bei Diagnose | Mangel trotz Titration | E22 |
 | Mukoviszidose | Plan des CF-Zentrums | nach CF-Zentrum | – | E22 |
 | CED mit Resektion, Dünndarm oder Steroiden | 2.000 IE bei Mangel | kann | Mangel trotz Titration | E23 |
@@ -82,7 +82,7 @@ Laborauftrag mit Indikation aus der Positivliste (E15a).
 | Erw.: Verdacht Osteomalazie | ursachenbezogen; nutritiv Tab. 7.1 + Ca | ja + Ca, P, AP, PTH, Krea | Looser-Zonen, Fraktur, Myopathie, kein Ansprechen | E34 |
 | Sarkoidose | nur nach gesonderter Klärung; bei normalem Serum-Ca und normalem Ca/Krea im Spontanurin ≤ 1.000 IE, Ca nach 4–8 Wo.; unklar → fachärztlich | nur wenn Gabe erwogen; ein niedriger Wert allein begründet keine Gabe | Hyperkalzämie, Hyperkalziurie, Stein: **keine Gabe** | E37–38 |
 | Enzyminduz. Antiepileptika | Erw. und Kinder kann (800–1.000 bzw. 400–800) | nein | Fraktur, Knochenschmerz, AP ↑ | E39 |
-| Glukokortikoide ≥ 7,5 mg ≥ 3 Mon. | 800–1.000 IE + Ca (sollte) | nein | Frakturrisiko nach DVO | E40 |
+| Glukokortikoide ≥ 7,5 mg ≥ 3 Mon. | 800–1.000 IE + Ca (kann) | nein | Frakturrisiko nach DVO | E40 |
 | ART (Efavirenz/TDF), Rifampicin, Colestyramin, Orlistat | kann verzichtet werden; auf Wunsch 800–1.000 IE | nein | Fraktur, Knochenschmerz, AP ↑ | E41 |
 
 Immer D3, nie aktive Analoga zum Mangelausgleich (E17); keine Einzeldosen ≥ 100.000 IE (E18).

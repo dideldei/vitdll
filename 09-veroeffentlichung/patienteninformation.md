@@ -1,6 +1,6 @@
 # Vitamin D: Brauche ich das? Brauche ich einen Test?
 
-*Patienteninformation zur Leitlinie „Vitamin D: Prävention, Testung und hausärztliche Versorgung“, Fassung 1.0 · Stand: Dezember 2026*
+*Patienteninformation zur Leitlinie „Vitamin D: Prävention, Testung und hausärztliche Versorgung“, Fassung 1.1 · Stand: Dezember 2026*
 
 > **Das Wichtigste in drei Sätzen**
 > 1. Babys brauchen Vitamin D. Die meisten gesunden Erwachsenen brauchen zur Vorbeugung keine zusätzlichen Vitamin-D-Präparate.
@@ -74,7 +74,7 @@ Das können Zeichen von zu viel Calcium im Blut sein. Hören Sie dann mit allen 
 
 ---
 *Diese Information ersetzt kein ärztliches Gespräch.*
-*Quelle: Leitlinie „Vitamin D: Prävention, Testung und hausärztliche Versorgung bei Indikationsgruppen“, Fassung 1.0 (Stand 03.12.2026). Die Leitlinie ist nicht verabschiedet und kann sich ändern.*
+*Quelle: Leitlinie „Vitamin D: Prävention, Testung und hausärztliche Versorgung bei Indikationsgruppen“, Fassung 1.1 (Stand 05.12.2026). Die Leitlinie ist nicht verabschiedet und kann sich ändern.*
 
 ---
 

@@ -863,3 +863,15 @@ Erzeugt aus PubMed `CoiStatement` und `GrantList` (vollständiger Originaltext),
 - **COI-Erklärung (Original):**
 
 > _keine Angabe in PubMed/PMC_
+
+## PMID 25261164 – COI: **unklar**
+
+- **Titel:** Effect of vitamin D on musculoskeletal pain and headache: A randomized, double-blind, placebo-controlled trial among adult ethnic minorities in Norway.
+- **Autoren:** Knutsen KV, Madar AA, Brekke M, Meyer HE, Natvig B, Mdala I, Lagerløv P · Pain 2014 · DOI: 10.1016/j.pain.2014.09.024
+- **Design / Fragen:** doppelblindes RCT (n = 251), gezielt ergänzt nach Rückmeldung (05.12.2026) / Testindikation
+- **Treffer (Industrie):** –
+- **Förderer (PubMed):** –
+- **Würdigung:** [COI-Prüfung 05.12.2026] Im PubMed-Abstract keine COI-Angabe; gefördert aus öffentlichen Mitteln (Research Support, Non-U.S. Gov't). Volltext nicht geprüft, daher unklar. Befund (kein Effekt) läuft einem Herstellerinteresse zuwider.
+- **COI-Erklärung (Original):**
+
+> _keine Angabe in PubMed/PMC_

@@ -26,7 +26,7 @@ root = Path(sys.argv[1])
 src = root / "04-leitlinie/leitlinie_entwurf.md"
 txt = src.read_text(encoding="utf-8")
 lines = txt.splitlines()
-out = ["# QK mechanisch: Leitlinienentwurf (Fassung 1.0)", ""]
+out = ["# QK mechanisch: Leitlinienentwurf (Fassung 1.1)", ""]
 
 
 def sec(t):

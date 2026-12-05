@@ -1,6 +1,6 @@
-# Leitlinienreport (Methodenreport) – Fassung 1.0
+# Leitlinienreport (Methodenreport) – Fassung 1.1
 
-*Stand 03.12.2026. Gehört zu `leitlinie_entwurf.md` (Fassung 1.0, Stand 03.12.2026). Änderungen: [Versionsgeschichte v0.2–1.0](versionsgeschichte.md) (Originalprotokolle und Gutachten in `_archiv/prozess_v0.2-v0.8.zip`), [Qualitätskontrolle 1.0](aenderungsprotokoll_qk_1.0.md).*
+*Stand 03.12.2026. Gehört zu `leitlinie_entwurf.md` (Fassung 1.1, Stand 05.12.2026). Änderungen: [Versionsgeschichte v0.2–1.0](versionsgeschichte.md) (Originalprotokolle und Gutachten in `_archiv/prozess_v0.2-v0.8.zip`), [Qualitätskontrolle 1.0](aenderungsprotokoll_qk_1.0.md).*
 
 ## 0 Zielklasse und Verfahren (v0.7)
 
@@ -44,6 +44,8 @@ Daraus folgt:
 **Prüfung Teil A auf Fremdbewertungen (03.12.2026):** E1 stützt sich jetzt auf ein RCT (38726565), eine Dosis-Meta-Regression (38685317) und die UK-Surveillance statt auf „weltweit konsentierte Praxis“. Nachrichtlich gekennzeichnet: Dosisherkunft in E3b und E5 (DGE/EFSA), BfR/DVO in E6, ES2024 R6 in E7, DVO zu Calcium, ES2024 R11 und BfR in E8, S3 Hautkrebs in E13, die Schwellen 50 und 125 nmol/l in Tab. 7.1. Die Behandlungsdosis bei < 30 nmol/l ist mit Primärdaten begründet statt mit „DVO, ES2024, Konsens“. E16 hat eine Evidenzzeile. Kein Grad geändert.
 
 **Umgraduierung nach Volltext- und Fremdbewertungsprüfung (03.12.2026):** E20b von B auf 0 (Startdosis nur durch eine abgewertete Metaanalyse mit hohem COI gestützt, 37665480); E30 von B zu Statement (keine Primärstudie zur Gruppe); E39b von B auf 0 (kein Nutzenbeleg, wie E39a); E40 von A auf B (Nutzen nur an der Knochendichte, Cochrane 10796394). E9b (Schwangere mit Risikoprofil) von B auf 0.
+
+**Umgraduierung nach Rückmeldung (05.12.2026, Fassung 1.1):** E21 von B auf 0 (kein Endpunktnutzen des jährlichen Monitorings; 25(OH)D nur bei Titration oder auffälligem PTH/AP); E40 von B auf 0 (nur Knochendichte, kein Frakturnutzen, 10796394). Neu als Beleg der Negativliste: 25261164 (kein Effekt auf diffuse Schmerzen). Begründung je Punkt: [Stellungnahme zur Rückmeldung](stellungnahme_rueckmeldung_2026-12-05.md).
 
 **Umgraduierung nach der formalen RoB-Bewertung (03.12.2026):** E26 von B auf 0. Die tragende Metaanalyse 42293210 (AMSTAR-2 kritisch niedrig) berücksichtigt das Verzerrungsrisiko der eingeschlossenen RCTs nicht; der PTH-Befund ist damit ⊕◯◯◯ (Surrogat). E26 folgt jetzt wie E22, E23 und E28 der Default-Regel (Entscheidung der Herausgebenden).
 
