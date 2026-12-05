@@ -84,7 +84,7 @@ AM-RL (16), AMSTAR-2 (4), AP (46), AP- (2), ART (8), ASMBS (8), ATS (2), AVP (4)
 
 ## 8 Formales
 
-- Zeilen: 741, Zeichen: 107636, Wörter: 14640
+- Zeilen: 741, Zeichen: 107705, Wörter: 14650
 - Doppelte Leerzeichen in Fließtext: Zeilen [14, 15, 16, 17, 18, 102]
 - Zahl ohne Leerzeichen vor Einheit: keine
 - Tausenderschreibweise IE (gemischt?): {'20.000 IE': 12, '1.000 IE': 42, '2.000 IE': 27, '5.600 IE': 4, '1.600 IE': 2, '4.000 IE': 14, '2.900 IE': 1, '3.200 IE': 1, '28.000 IE': 1, '1.400 IE': 1, '10.000 IE': 4, '6.000 IE': 3}
