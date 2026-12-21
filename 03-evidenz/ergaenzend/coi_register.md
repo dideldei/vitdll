@@ -875,3 +875,15 @@ Erzeugt aus PubMed `CoiStatement` und `GrantList` (vollständiger Originaltext),
 - **COI-Erklärung (Original):**
 
 > _keine Angabe in PubMed/PMC_
+
+## PMID 43077409 – COI: **unklar**
+
+- **Titel:** Season of sampling and the relationship of serum 25-hydroxyvitamin D3 with mortality and fracture: A population-based cohort study.
+- **Autoren:** Michaëlsson K, Höijer J, Landberg R, Byberg L, Larsson SC, Svennblad B, Melhus H, Brooke HL · PLoS Med 2026 · DOI: 10.1371/journal.pmed.1005080
+- **Design / Fragen:** zwei populationsbasierte Kohorten (n = 12.301), gezielt ergänzt nach Artikelprüfung (21.12.2026) / Testindikation
+- **Treffer (Industrie):** –
+- **Förderer (PubMed):** –
+- **Würdigung:** [COI-Prüfung 21.12.2026] PMC-Volltext geprüft; im abgerufenen Text keine Angabe zu Interessenkonflikten oder Förderung gefunden, daher unklar. Universitäre Autorengruppe (Uppsala, Chalmers); Befund ohne erkennbare Herstellerrichtung (spricht eher gegen breite Supplementierung).
+- **COI-Erklärung (Original):**
+
+> _keine Angabe im abgerufenen PMC-Text_
