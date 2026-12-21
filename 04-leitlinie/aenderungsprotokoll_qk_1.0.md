@@ -95,6 +95,7 @@ Grundregel: **Der Empfehlungstext (E-Text) ist führend.** Bewertungen anderer L
 - **Rückmeldung vom 05.12.2026 → Fassung 1.1 (Entscheidung der Herausgebenden):** E21 B → 0, E40 B → 0; Beleg 25261164 in der Negativliste ergänzt; Osteoporose-Basisdiagnostik und Schmerzpunkt unverändert. Stellungnahme: `stellungnahme_rueckmeldung_2026-12-05.md`.
 - **Korrektur 05.12.2026:** Satz zum sekundären Hyperparathyreoidismus in E21 und Stellungnahme präzisiert („meist im Normbereich; normales Calcium schließt ihn nicht aus“); 41832392 belegt nur Häufigkeit und AP. Grad unverändert.
 - **Beleg ergänzt (21.12.2026):** 43077409 (Jahreszeit der Blutentnahme) bei E16 und in der Grundlage der Negativliste; kein Grad geändert.
-- **E16 ergänzt (21.12.2026):** Hinweis auf mögliche Störfaktoren bei 43077409 (S1 Appendix, Table B); Beleg 28384800 (ViDA, jahreszeitbereinigte Mangel-Subgruppe ohne Nutzen); kein Grad geändert.
+- **E16 ergänzt (21.12.2026):** Hinweis auf mögliche Störfaktoren bei 43077409 (S1 Appendix, Table B); Beleg 28384800 (ViDA, jahreszeitbereinigte Mangel-Subgruppe ohne Nutzen), danach aus E16 in die Grundlage der Negativliste verschoben (passt zur Frage „testen, um zu behandeln“); kein Grad geändert.
+- **Zählung korrigiert (21.12.2026):** QK und Startseite zählten nur achtstellige PMIDs und übersahen 1331788 (Chapuy 1992); jetzt 146 zitierte PMIDs, wie im Literaturverzeichnis.
 - **Platzhalter für die Herausgebenden:** Verantwortliche, Finanzierung und Zuständigkeit für die Aktualisierung (Report Kap. 6 und 7); Kontakt und Konsultationsfrist, Lizenz (Kap. 14).
 - **Verständlichkeitstest** der Kitteltasche und Patienteninformation in 5–10 Praxen (Report Kap. 5.1 Punkt 7).
