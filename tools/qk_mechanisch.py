@@ -131,7 +131,7 @@ other_docs = "".join((root / f).read_text(encoding="utf-8") for f in [
     "08-referenzwerte/referenzwerte_analyse.md", "01-endocrine-society-2024/literatur.md",
     "03-evidenz/evidenzsynthese.md", "03-evidenz/indikationen/evidenzsynthese_indikationen.md",
     "03-evidenz/ergaenzend/coi_register.md"] if (root / f).exists())
-cited = Counter(re.findall(r"(?<![\d.,])(\d{8})(?!\d|[.,]\d)", txt))  # Satzpunkt nach PMID zulassen, Dezimalzahlen ausschließen
+cited = Counter(re.findall(r"(?<![\d.,])(\d{7,8})(?!\d|[.,]\d)", txt))  # Satzpunkt nach PMID zulassen, Dezimalzahlen ausschließen
 nf, notincl = [], []
 for p in sorted(cited):
     if p not in known and p not in other_docs:

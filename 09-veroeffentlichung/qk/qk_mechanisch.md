@@ -32,7 +32,7 @@ Ohne erkennbare Beschriftung: ['9.1', '7.1']
 
 ## 4 PMIDs gegen Recherchebestand
 
-Zitierte PMIDs: 145. Im Recherchebestand oder Analysen belegt: 145.
+Zitierte PMIDs: 146. Im Recherchebestand oder Analysen belegt: 146.
 
 Nicht im Bestand und in keiner Analyse erwähnt (manuell prüfen): keine
 Im Rohbestand, aber weder eingeschlossen noch in Synthesen/Analysen: keine

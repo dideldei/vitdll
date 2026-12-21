@@ -302,7 +302,7 @@ kern = re.search(r"(?ms)^## Die Leitlinie in fünf Sätzen\n(.*?)(?=^## )", ll).
 kern_html = markdown.markdown(kern, extensions=["sane_lists"])
 n_empf = len(re.findall(r"(?m)^> \*\*E\d+[ab]? [⇑⇓⇔]", ll))
 lit = (root / "04-leitlinie/literaturverzeichnis.md").read_text(encoding="utf-8")
-n_lit = len(re.findall(r"(?m)^\| \d+ \| \[\d{8}\]", lit))
+n_lit = len(re.findall(r"(?m)^\| \d+ \| \[\d{7,8}\]", lit))
 untertitel = "Prävention, Testung und hausärztliche Versorgung bei Indikationsgruppen"
 dok = [("leitlinie.html", "Leitlinie", f"Langfassung mit {n_empf} Empfehlungen: Teil A Prävention, Testung und Absetzen; Teil B Indikationsgruppen", True),
        ("kitteltasche.html", "Kitteltasche", "Zwei Seiten zum Ausdrucken für die Praxis: Dosen, Testanlässe, Warnzeichen", False),
