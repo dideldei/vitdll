@@ -887,3 +887,15 @@ Erzeugt aus PubMed `CoiStatement` und `GrantList` (vollständiger Originaltext),
 - **COI-Erklärung (Original):**
 
 > _keine Angabe im abgerufenen PMC-Text_
+
+## PMID 28384800 – COI: **unklar**
+
+- **Titel:** Effect of Monthly High-Dose Vitamin D Supplementation on Cardiovascular Disease in the Vitamin D Assessment Study : A Randomized Clinical Trial.
+- **Autoren:** Scragg R, Stewart AW, Waayer D, Lawes CMM, Toop L, Sluyter J, Murphy J, Khaw KT, Camargo CA · JAMA Cardiol 2017 · DOI: 10.1001/jamacardio.2017.0175
+- **Design / Fragen:** RCT (n = 5.108), vorab festgelegte Subgruppe mit jahreszeitbereinigtem Mangel, gezielt ergänzt nach Artikelprüfung (21.12.2026) / Testindikation
+- **Treffer (Industrie):** –
+- **Förderer (PubMed):** –
+- **Würdigung:** [COI-Prüfung 21.12.2026] Nur PubMed-Abstract verfügbar (PMC liefert keinen Volltext); keine COI-Angabe, gefördert aus öffentlichen Mitteln (Research Support, Non-U.S. Gov't). Volltext nicht geprüft, daher unklar. Befund (kein Effekt) läuft einem Herstellerinteresse zuwider.
+- **COI-Erklärung (Original):**
+
+> _keine Angabe in PubMed/PMC_
